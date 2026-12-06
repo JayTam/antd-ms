@@ -296,20 +296,25 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                 <span className="ams-hot-row">
                   {'    '}
                   <span className="ams-p">valueType</span>:{' '}
-                  <span className="ams-token">
-                    <span className="ams-s">'</span>
-                    <button
-                      type="button"
-                      className="ams-type-btn"
-                      aria-haspopup="listbox"
-                      aria-expanded={pickerOpen}
-                      aria-controls="ams-type-list"
-                      onClick={() => setPickerOpen((open) => !open)}
-                    >
-                      {valueType}
-                    </button>
-                    <span className="ams-s">'</span>
-                  </span>
+                  <button
+                    type="button"
+                    className={`ams-type-btn${pickerOpen ? ' is-open' : ''}`}
+                    aria-haspopup="listbox"
+                    aria-expanded={pickerOpen}
+                    aria-controls="ams-type-list"
+                    aria-label={`当前 valueType 为 ${valueType}，点击切换`}
+                    onClick={() => setPickerOpen((open) => !open)}
+                  >
+                    <span className="ams-token">
+                      <span className="ams-s">'</span>
+                      <span className="ams-type-value">{valueType}</span>
+                      <span className="ams-s">'</span>
+                    </span>
+                    <span className="ams-type-caret" aria-hidden="true">
+                      ▾
+                    </span>
+                  </button>
+                  <span className="ams-type-hint">点击切换</span>
                   ,
                 </span>
               </div>
@@ -433,20 +438,6 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               </article>
             </div>
           </section>
-        </div>
-
-        <div className="ams-quick" role="group" aria-label="快捷切换 valueType">
-          <span className="ams-quick-label">切换 valueType</span>
-          {VALUE_TYPE_OPTIONS.map((item) => (
-            <button
-              key={item.type}
-              type="button"
-              className={item.type === valueType ? 'ams-chip is-active' : 'ams-chip'}
-              onClick={() => handleSelect(item.type)}
-            >
-              {item.label}
-            </button>
-          ))}
         </div>
       </div>
     </section>
