@@ -4,34 +4,29 @@ import MsTable from '../../../../src/components/MsTable';
 import type { MsTableColumns } from '../../../../src/components/MsTable';
 import MsDescriptions from '../../../../src/components/MsDescriptions';
 import type { MsDescriptionsColumns } from '../../../../src/components/MsDescriptions';
-import MsActions from '../../../../src/components/MsActions';
-import { Button } from 'antd';
 import moment from 'moment';
 import { useMemo, useState } from 'react';
 import './index.less';
 
-export type DemoValueType =
-  | 'select'
-  | 'text'
-  | 'textArea'
-  | 'digit'
-  | 'date'
-  | 'switch'
-  | 'radio'
-  | 'checkbox';
+/**
+ * 交互原则（必须可预期）：
+ * 1. 左侧只改一个 valueType
+ * 2. 右侧三端始终渲染「同一个字段」
+ * 3. 切类型时，字段标题 / 控件形态 / 读展示一起变，并有高亮提示
+ */
 
-type ExtraKind = 'valueEnum' | 'rows' | 'min' | 'suffix';
+export type DemoValueType = 'select' | 'digit' | 'date' | 'radio' | 'text';
+
+type ExtraKind = 'valueEnum' | 'suffix';
 
 type TypeMeta = {
   type: DemoValueType;
   label: string;
-  note: string;
+  /** 一句话告诉用户：这次右侧会变成什么 */
+  expect: string;
   extra?: ExtraKind;
 };
 
-/**
- * 带 status 的 valueEnum：表格 / 描述会渲染 MsStatus 色点，这是中台组件库的关键签名。
- */
 const STATUS_ENUM = {
   running: { text: '运行中', status: 'success' },
   starting: { text: '启动中', status: 'processing' },
@@ -42,51 +37,34 @@ const VALUE_TYPE_OPTIONS: TypeMeta[] = [
   {
     type: 'select',
     label: 'select',
-    note: 'select + status 枚举：表格 / 描述出现 MsStatus 色点，不是纯文本。',
+    expect: '表单变下拉；表格 / 描述出现状态色点',
     extra: 'valueEnum',
-  },
-  {
-    type: 'text',
-    label: 'text',
-    note: '文本字段可开 copyable；描述侧还能挂 editable 铅笔。',
-  },
-  {
-    type: 'textArea',
-    label: 'textArea',
-    note: '多行备注：编辑态 TextArea，读态在表格 / 描述里展开。',
-    extra: 'rows',
   },
   {
     type: 'digit',
     label: 'digit',
-    note: 'digit + suffixRender：读写都会带上 GB 等业务单位。',
+    expect: '表单变数字步进（带 GB）；描述显示 100 GB',
     extra: 'suffix',
   },
   {
     type: 'date',
     label: 'date',
-    note: '日期字段：表单 DatePicker，表格 / 描述自动格式化。',
-  },
-  {
-    type: 'switch',
-    label: 'switch',
-    note: '开关：表单可切换，表格与描述展示开 / 关语义。',
+    expect: '表单变日期选择；表格 / 描述显示日期',
   },
   {
     type: 'radio',
     label: 'radio',
-    note: '单选外露选项；读态仍走同一套 status 枚举色点。',
+    expect: '表单变单选按钮；表格 / 描述仍显示状态文案',
     extra: 'valueEnum',
   },
   {
-    type: 'checkbox',
-    label: 'checkbox',
-    note: '多选勾选；读态展示多个选中项。',
-    extra: 'valueEnum',
+    type: 'text',
+    label: 'text',
+    expect: '表单变单行输入；描述可复制',
   },
 ];
 
-function buildHotColumn(valueType: DemoValueType): MsFormColumnType {
+function buildField(valueType: DemoValueType): MsFormColumnType {
   switch (valueType) {
     case 'select':
       return {
@@ -104,21 +82,9 @@ function buildHotColumn(valueType: DemoValueType): MsFormColumnType {
         valueEnum: STATUS_ENUM,
         initialValue: 'running',
       };
-    case 'checkbox':
-      return {
-        title: '标签',
-        dataIndex: 'tags',
-        valueType: 'checkbox',
-        valueEnum: {
-          mid: '中台',
-          ops: '运营',
-          finance: '财务',
-        },
-        initialValue: ['mid', 'ops'],
-      };
     case 'digit':
       return {
-        title: '存储',
+        title: '存储容量',
         dataIndex: 'storage',
         valueType: 'digit',
         initialValue: 100,
@@ -131,21 +97,6 @@ function buildHotColumn(valueType: DemoValueType): MsFormColumnType {
         valueType: 'date',
         initialValue: moment('2026-12-31'),
       };
-    case 'switch':
-      return {
-        title: '自动续费',
-        dataIndex: 'autoRenew',
-        valueType: 'switch',
-        initialValue: true,
-      };
-    case 'textArea':
-      return {
-        title: '备注',
-        dataIndex: 'remark',
-        valueType: 'textArea',
-        initialValue: '配置驱动，中台三端同步。',
-        fieldProps: { rows: 2, placeholder: '请输入备注' },
-      };
     case 'text':
     default:
       return {
@@ -154,67 +105,35 @@ function buildHotColumn(valueType: DemoValueType): MsFormColumnType {
         valueType: 'text',
         initialValue: '星云中台',
         copyable: true,
-        fieldProps: { placeholder: '请输入标签' },
       };
   }
 }
 
-function nameColumn(opts?: { search?: boolean; copyable?: boolean; editable?: boolean }) {
-  return {
-    title: '实例名称',
-    dataIndex: 'name',
-    valueType: 'text' as const,
-    initialValue: 'ECS-星云-01',
-    search: opts?.search,
-    copyable: opts?.copyable,
-    editable: opts?.editable,
-  };
-}
-
-function statusColumn(opts?: { search?: boolean }) {
-  return {
-    title: '运行状态',
-    dataIndex: 'status',
-    valueType: 'select' as const,
-    valueEnum: STATUS_ENUM,
-    initialValue: 'running',
-    search: opts?.search,
-  };
-}
-
-const BASE_ROWS = [
+/** 每行只变「热字段」，名称列固定方便对照 */
+const TABLE_ROWS = [
   {
     id: 1,
-    name: 'ECS-星云-01',
+    name: 'ECS-01',
     status: 'running',
     storage: 100,
-    label: '星云中台',
-    tags: ['mid', 'ops'],
     expireAt: '2026-12-31',
-    autoRenew: true,
-    remark: '配置驱动，中台三端同步。',
+    label: '星云中台',
   },
   {
     id: 2,
-    name: 'ECS-星云-02',
+    name: 'ECS-02',
     status: 'starting',
     storage: 200,
-    label: '运营看板',
-    tags: ['ops'],
     expireAt: '2027-03-15',
-    autoRenew: false,
-    remark: '表格行备注',
+    label: '运营看板',
   },
   {
     id: 3,
-    name: 'ECS-星云-03',
+    name: 'ECS-03',
     status: 'fail',
     storage: 40,
-    label: '财务对账',
-    tags: ['finance'],
     expireAt: '2026-06-01',
-    autoRenew: true,
-    remark: '启动失败待排查',
+    label: '财务对账',
   },
 ];
 
@@ -226,23 +145,9 @@ function ExtraLine({ kind }: { kind: ExtraKind }) {
       </>
     );
   }
-  if (kind === 'rows') {
-    return (
-      <>
-        <span className="ams-p">fieldProps</span>: {'{'} rows: 2 {'}'},
-      </>
-    );
-  }
-  if (kind === 'suffix') {
-    return (
-      <>
-        <span className="ams-p">fieldProps</span>: {'{'} suffixRender: <span className="ams-s">'GB'</span> {'}'},
-      </>
-    );
-  }
   return (
     <>
-      <span className="ams-p">fieldProps</span>: {'{'} min: 0 {'}'},
+      <span className="ams-p">fieldProps</span>: {'{'} suffixRender: <span className="ams-s">'GB'</span> {'}'},
     </>
   );
 }
@@ -251,91 +156,36 @@ type Props = {
   embedded?: boolean;
 };
 
-type SurfaceKey = 'form' | 'table' | 'desc';
-
 export default function ValueTypePlayground({ embedded = false }: Props) {
   const [valueType, setValueType] = useState<DemoValueType>('select');
-  const [surface, setSurface] = useState<SurfaceKey>('table');
   const [pickerOpen, setPickerOpen] = useState(false);
   const [pulse, setPulse] = useState(false);
 
   const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
-  const hotColumn = useMemo(() => buildHotColumn(valueType), [valueType]);
+  const field = useMemo(() => buildField(valueType), [valueType]);
 
-  /** Form：标题条 + 提交区 + MsField（digit 带 GB） */
-  const formColumns = useMemo<MsFormColumns>(() => {
-    if (valueType === 'select' || valueType === 'radio') {
-      return [nameColumn(), hotColumn];
-    }
-    return [nameColumn(), statusColumn(), hotColumn];
-  }, [hotColumn, valueType]);
+  const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
+  const tableColumns = useMemo<MsTableColumns>(
+    () => [
+      { title: '实例', dataIndex: 'name', width: 88 },
+      { ...field, width: 160 } as any,
+    ],
+    [field],
+  );
+  const descColumns = useMemo<MsDescriptionsColumns>(() => [field], [field]);
 
-  /** Table：筛选、创建、工具栏、MsStatus、操作列 */
-  const tableColumns = useMemo<MsTableColumns>(() => {
-    const cols: MsTableColumns = [
-      { ...nameColumn({ search: true }), width: 150 },
-    ];
-    if (valueType !== 'select' && valueType !== 'radio') {
-      cols.push({ ...statusColumn({ search: true }), width: 120 });
-    }
-    cols.push({
-      ...hotColumn,
-      // 仅枚举类进筛选，避免 digit 步进器挤进 query 工具栏
-      search: valueType === 'select' || valueType === 'radio',
-      width: 140,
-    } as any);
-    cols.push({
-      title: '操作',
-      dataIndex: 'action',
-      valueType: 'action',
-      width: 120,
-      render: () => <MsActions items={[{ label: '编辑' }, { label: '更多' }]} />,
-    });
-    return cols;
-  }, [hotColumn, valueType]);
-
-  /** Descriptions：titleColumn + copyable + editable + 单位后缀 */
-  const descColumns = useMemo<MsDescriptionsColumns>(() => {
-    if (valueType === 'select' || valueType === 'radio') {
-      return [
-        { ...hotColumn, copyable: true },
-        { title: '存储', dataIndex: 'storage', valueType: 'digit', fieldProps: { suffixRender: 'GB' } },
-      ];
-    }
-    return [
-      statusColumn(),
-      {
-        ...hotColumn,
-        copyable: valueType === 'text',
-        editable: valueType === 'digit' || valueType === 'text',
-        fieldProps:
-          valueType === 'digit'
-            ? { min: 0, suffixRender: 'GB' }
-            : (hotColumn as any).fieldProps,
-      },
-    ];
-  }, [hotColumn, valueType]);
-
-  const title = String(hotColumn.title);
-  const dataIndex = String(hotColumn.dataIndex);
+  const title = String(field.title);
+  const dataIndex = String(field.dataIndex);
   const closeLine = meta.extra ? 7 : 6;
   const endLine = meta.extra ? 8 : 7;
 
   const handleSelect = (next: DemoValueType) => {
+    if (next === valueType) return;
     setValueType(next);
     setPickerOpen(false);
     setPulse(false);
     requestAnimationFrame(() => setPulse(true));
   };
-
-  const tableRequest = async () => ({
-    data: {
-      list: BASE_ROWS,
-      pageNo: 1,
-      pageSize: 5,
-      total: BASE_ROWS.length,
-    },
-  });
 
   return (
     <section
@@ -345,16 +195,13 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
       {!embedded ? (
         <div className="ams-playground-intro">
           <h2>试试 valueType</h2>
-          <p>
-            同一份 columns 驱动 <code>MsForm</code> / <code>MsTable</code> /{' '}
-            <code>MsDescriptions</code>，并保留中台组件默认能力。
-          </p>
+          <p>左侧改一行，右侧 Form / Table / Descriptions 渲染同一个字段。</p>
         </div>
       ) : (
         <div className="ams-stage-label">
           <span>Live Stage</span>
           <span className="ams-stage-divider" aria-hidden="true" />
-          <span>schema → 中台三端真实组件</span>
+          <span>改 valueType → 三端同一字段变</span>
         </div>
       )}
 
@@ -365,7 +212,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <span className="ams-traffic" aria-hidden="true" />
               <span className="ams-traffic" aria-hidden="true" />
               <span className="ams-traffic" aria-hidden="true" />
-              <em>columns.ts</em>
+              <em>columns.ts · 只改这一列</em>
             </div>
 
             <div className="ams-code">
@@ -434,10 +281,6 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               </div>
             </div>
 
-            <p className="ams-code-foot">
-              右侧保留：标题条 / 提交区 / 筛选工具栏 / MsStatus / copyable
-            </p>
-
             {pickerOpen ? (
               <div className="ams-picker" id="ams-type-list" role="listbox" aria-label="选择 valueType">
                 {VALUE_TYPE_OPTIONS.map((item) => (
@@ -463,113 +306,84 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
 
           <section
             className={`ams-pane ams-runtime${pulse ? ' is-pulse' : ''}`}
-            aria-label="运行侧：表单 / 表格 / 描述"
+            aria-label="运行侧：同一字段三端渲染"
           >
-            <div className="ams-pane-bar">
-              <em>runtime · 中台组件特征</em>
-              <span className="ams-badge">valueType = {valueType}</span>
+            <div className={`ams-sync-banner${pulse ? ' is-pulse' : ''}`}>
+              <div className="ams-sync-main">
+                <span className="ams-sync-kicker">右侧正在渲染同一字段</span>
+                <strong>
+                  {title}
+                  <span className="ams-sync-sep">·</span>
+                  <code>valueType = {valueType}</code>
+                </strong>
+              </div>
+              <p className="ams-sync-expect">{meta.expect}</p>
             </div>
 
-            <div className="ams-surface-tabs" role="tablist" aria-label="切换展示组件">
-              {(
-                [
-                  { key: 'form', label: 'MsForm', hint: '标题条 · 提交区' },
-                  { key: 'table', label: 'MsTable', hint: '筛选 · MsStatus' },
-                  { key: 'desc', label: 'MsDescriptions', hint: 'copy · edit' },
-                ] as const
-              ).map((item) => (
-                <button
-                  key={item.key}
-                  type="button"
-                  role="tab"
-                  aria-selected={surface === item.key}
-                  className={surface === item.key ? 'ams-surface-tab is-active' : 'ams-surface-tab'}
-                  onClick={() => setSurface(item.key)}
-                >
-                  <strong>{item.label}</strong>
-                  <span>{item.hint}</span>
-                </button>
-              ))}
-            </div>
-
-            <div className="ams-surfaces">
-              <article
-                className="ams-surface ams-surface-form"
-                hidden={surface !== 'form'}
-                aria-hidden={surface !== 'form'}
-              >
-                <div className="ams-surface-body">
+            <div className="ams-surfaces ams-surfaces-stack">
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Form</span>
+                  <em>可编辑</em>
+                </header>
+                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsForm
                     key={`form-${valueType}`}
-                    title="新建实例"
-                    titleType="flag"
+                    noCard
                     valuesNormal
                     columns={formColumns}
-                    onFinish={async () => undefined}
+                    submitter={{ render: null }}
                   />
                 </div>
               </article>
 
-              <article
-                className="ams-surface ams-surface-table"
-                hidden={surface !== 'table'}
-                aria-hidden={surface !== 'table'}
-              >
-                <div className="ams-surface-body ams-surface-table-body">
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Table</span>
+                  <em>列表读展示</em>
+                </header>
+                <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsTable
                     key={`table-${valueType}`}
-                    title="实例列表"
-                    titleType="flag"
-                    syncToUrl={false}
-                    request={tableRequest}
-                    columns={tableColumns}
-                    creatorRender={
-                      <Button type="primary" size="small">
-                        创建实例
-                      </Button>
-                    }
-                    pagination={{ pageSize: 3 }}
+                    noCard
+                    search={false}
+                    pagination={false}
                     toolbar={{
-                      reload: true,
-                      size: true,
-                      setting: true,
+                      reload: false,
+                      size: false,
+                      setting: false,
                       fullScreen: false,
                       exporting: false,
                     }}
+                    rowKey="id"
+                    dataSource={TABLE_ROWS}
+                    columns={tableColumns}
                   />
                 </div>
               </article>
 
-              <article
-                className="ams-surface ams-surface-desc"
-                hidden={surface !== 'desc'}
-                aria-hidden={surface !== 'desc'}
-              >
-                <div className="ams-surface-body">
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Descriptions</span>
+                  <em>详情只读</em>
+                </header>
+                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsDescriptions
                     key={`desc-${valueType}`}
-                    titleType="flag"
-                    column={2}
-                    titleColumn={{
-                      title: '实例名称',
-                      dataIndex: 'name',
-                      copyable: true,
-                      editable: true,
-                    }}
+                    noCard
+                    column={1}
                     columns={descColumns}
-                    initialValues={BASE_ROWS[0]}
+                    initialValues={TABLE_ROWS[0]}
                     valuesNormal
                   />
                 </div>
               </article>
             </div>
-
-            <p className="ams-note">{meta.note}</p>
           </section>
         </div>
 
         <div className="ams-quick" role="group" aria-label="快捷切换 valueType">
-          <span className="ams-quick-label">valueType</span>
+          <span className="ams-quick-label">切换 valueType</span>
           {VALUE_TYPE_OPTIONS.map((item) => (
             <button
               key={item.type}
