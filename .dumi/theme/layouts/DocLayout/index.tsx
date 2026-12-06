@@ -39,12 +39,7 @@ const DocLayout: FC = () => {
 
   const content = useMemo(() => {
     if (isHome) {
-      return (
-        <>
-          <CustomHomePage />
-          <Footer />
-        </>
-      );
+      return <CustomHomePage />;
     }
 
     if (routeMeta.frontmatter?.sidebar === false) {
@@ -91,6 +86,8 @@ const DocLayout: FC = () => {
       <GlobalStyles />
       <Header />
       {content}
+      {/* 全站统一全宽 Footer；隐藏 Content 列内嵌的那一份，避免侧栏页裁切 */}
+      <Footer />
     </div>
   );
 };

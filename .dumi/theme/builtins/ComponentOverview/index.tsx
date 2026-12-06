@@ -1,22 +1,19 @@
 import { SearchOutlined } from '@ant-design/icons';
-import { Card, Col, Divider, Input, Row, Space, Tag, Typography } from 'antd';
+import { Input } from 'antd';
 import { Link, useIntl, useSidebarData } from 'dumi';
 import React, { memo, useMemo, useState } from 'react';
 
-const { Title } = Typography;
+import './index.less';
 
 const Overview: React.FC = () => {
   const data = useSidebarData();
-
   const { locale } = useIntl();
-
   const [search, setSearch] = useState<string>('');
-
   const sectionRef = React.useRef<HTMLElement>(null);
 
   const onKeyDown: React.KeyboardEventHandler<HTMLInputElement> = (event) => {
     if (event.keyCode === 13 && search.trim().length) {
-      sectionRef.current?.querySelector<HTMLElement>('.components-overview-card')?.click();
+      sectionRef.current?.querySelector<HTMLElement>('.ams-overview-card')?.click();
     }
   };
 
@@ -29,7 +26,6 @@ const Overview: React.FC = () => {
           children: item.children.map((child: any) => ({
             title: child.frontmatter?.title,
             subtitle: child.frontmatter.subtitle,
-            cover: child.frontmatter.cover || '/images/kong.png',
             link: child.link,
           })),
         })),
@@ -37,19 +33,19 @@ const Overview: React.FC = () => {
   );
 
   return (
-    <section ref={sectionRef}>
-      <Divider />
-      <Input
-        value={search}
-        placeholder="搜索组件"
-        onChange={(e) => {
-          setSearch(e.target.value);
-        }}
-        onKeyDown={onKeyDown}
-        autoFocus // eslint-disable-line jsx-a11y/no-autofocus
-        suffix={<SearchOutlined />}
-      />
-      <Divider />
+    <section className="ams-overview" ref={sectionRef}>
+      <div className="ams-overview-search">
+        <Input
+          value={search}
+          placeholder="搜索组件"
+          onChange={(e) => setSearch(e.target.value)}
+          onKeyDown={onKeyDown}
+          autoFocus // eslint-disable-line jsx-a11y/no-autofocus
+          suffix={<SearchOutlined />}
+          allowClear
+        />
+      </div>
+
       {groups
         .filter((i) => i?.title)
         .map((group) => {
@@ -59,52 +55,37 @@ const Overview: React.FC = () => {
               component?.title?.toLowerCase()?.includes(search.trim().toLowerCase()) ||
               (component?.subtitle || '').toLowerCase().includes(search.trim().toLowerCase()),
           );
-          return components?.length ? (
-            <div key={group?.title}>
-              <Title level={2}>
-                <Space align="center">
-                  <span style={{ fontSize: 24 }}>{group?.title}</span>
-                  <Tag style={{ display: 'block' }}>{components.length}</Tag>
-                </Space>
-              </Title>
-              <Row gutter={[24, 24]}>
+          if (!components?.length) return null;
+
+          return (
+            <div className="ams-overview-group" key={group?.title}>
+              <p className="ams-overview-group-title">
+                <strong>{group?.title}</strong>
+                <span>{components.length} items</span>
+              </p>
+              <div className="ams-overview-grid">
                 {components.map((component) => {
                   const url = `${component.link}/`;
-
-                  /** Link 不能跳转到外链 */
                   const ComponentLink = !url.startsWith('http') ? Link : 'a';
 
                   return (
-                    <Col xs={24} sm={12} lg={8} xl={6} key={component?.title}>
-                      <ComponentLink to={url} href={url}>
-                        <Card
-                          bodyStyle={{
-                            backgroundRepeat: 'no-repeat',
-                            backgroundPosition: 'bottom right',
-                            backgroundImage: `url(${component?.tag || ''})`,
-                          }}
-                          size="small"
-                          title={
-                            <div>
-                              {component?.title} {component.subtitle}
-                            </div>
-                          }
-                        >
-                          <div>
-                            <img
-                              src={component.cover}
-                              alt={component?.title}
-                              style={{ maxHeight: 105 }}
-                            />
-                          </div>
-                        </Card>
-                      </ComponentLink>
-                    </Col>
+                    <ComponentLink
+                      className="ams-overview-card"
+                      key={component?.title}
+                      to={url}
+                      href={url}
+                    >
+                      <span className="ams-overview-mark">Component</span>
+                      <p className="ams-overview-name">{component?.title}</p>
+                      {component.subtitle ? (
+                        <p className="ams-overview-sub">{component.subtitle}</p>
+                      ) : null}
+                    </ComponentLink>
                   );
                 })}
-              </Row>
+              </div>
             </div>
-          ) : null;
+          );
         })}
     </section>
   );

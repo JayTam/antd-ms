@@ -1,29 +1,41 @@
 .component-meta {
-  margin-top: 12px;
-  margin-bottom: 24px;
-  font-size: 16px;
+  margin-top: 4px;
+  margin-bottom: 28px;
+  padding: 12px 14px;
+  font-size: 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 28, 42, 0.08);
+  background: #f6f8fc;
 }
 
 .component-meta-item {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
 }
 
 .component-meta-item-label {
-  margin-right: 16px;
-  color: #00000073;
+  margin-right: 12px;
+  color: #7a8a9b;
   user-select: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .component-meta-item-value {
-  border-radius: 2px;
-  padding: 0 4px;
+  border-radius: 6px;
+  padding: 2px 6px;
   cursor: pointer;
-  color: #000000a6;
+  color: #0f1c2a;
   & a {
-    color: #000000a6;
+    color: #0f1c2a;
   }
   &:hover {
-    background-color: #0000000a;
+    background-color: rgba(0, 110, 255, 0.08);
   }
 }
 

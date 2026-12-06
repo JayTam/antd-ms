@@ -1,0 +1,419 @@
+/**
+ * 整站文档壳层视觉：与首页 ams-* 设计语言对齐。
+ * 不改首页 CustomHomePage；只覆盖文档页 / 侧栏 / 预览器 / 总览。
+ */
+
+:root {
+  --ams-blue: #006eff;
+  --ams-blue-soft: rgba(0, 110, 255, 0.08);
+  --ams-blue-soft-strong: rgba(0, 110, 255, 0.14);
+  --ams-cyan: #14b8c6;
+  --ams-ink: #0f1c2a;
+  --ams-mute: #5b6b7c;
+  --ams-line: rgba(15, 28, 42, 0.1);
+  --ams-wash: #eef3f9;
+  --ams-surface: #f6f8fc;
+  --ams-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html.dumi-theme-antd-root {
+  overflow-x: clip;
+}
+
+body {
+  color: var(--ams-ink);
+  background: #fff;
+  font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
+}
+
+/* ---------- 顶栏 ---------- */
+#header,
+.dumi-default-header,
+header.ant-layout-header {
+  backdrop-filter: blur(10px);
+}
+
+.dumi-theme-antd-root {
+  #header {
+    border-bottom: 1px solid rgba(15, 28, 42, 0.06);
+    box-shadow: none !important;
+    background: rgba(255, 255, 255, 0.92) !important;
+  }
+
+  .ant-menu-horizontal {
+    border-bottom: none !important;
+
+    > .ant-menu-item-selected,
+    > .ant-menu-submenu-selected {
+      color: var(--ams-blue) !important;
+      font-weight: 600;
+
+      &::after {
+        border-bottom-color: var(--ams-blue) !important;
+        border-bottom-width: 2px !important;
+      }
+    }
+
+    > .ant-menu-item:hover,
+    > .ant-menu-submenu:hover {
+      color: var(--ams-blue) !important;
+    }
+  }
+}
+
+/* ---------- 侧栏 ---------- */
+.dumi-theme-antd-root {
+  .aside-container,
+  .ant-layout-sider,
+  .ant-anchor-wrapper {
+    background: transparent !important;
+  }
+
+  main {
+    background:
+      radial-gradient(42% 40% at 0% 0%, rgba(0, 110, 255, 0.05), transparent 60%),
+      linear-gradient(180deg, var(--ams-surface) 0%, #ffffff 48%);
+  }
+
+  .ant-menu.ant-menu-root.ant-menu-inline {
+    background: transparent !important;
+    border-inline-end: none !important;
+    padding: 8px 12px 32px;
+
+    .ant-menu-item-group-title {
+      margin: 16px 0 8px;
+      padding: 0 12px 6px !important;
+      font-size: 11px !important;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7a8a9b !important;
+      font-family: var(--ams-mono);
+      font-weight: 600;
+      border-bottom: 1px solid var(--ams-line);
+      line-height: 1.4 !important;
+    }
+
+    .ant-menu-item {
+      margin-block: 2px !important;
+      width: calc(100% - 8px) !important;
+      border-radius: 8px !important;
+      color: var(--ams-ink) !important;
+      font-weight: 500;
+
+      &::after {
+        display: none !important;
+      }
+
+      &:hover {
+        color: var(--ams-blue) !important;
+        background: var(--ams-blue-soft) !important;
+      }
+    }
+
+    .ant-menu-item-selected {
+      color: var(--ams-blue) !important;
+      background: var(--ams-blue-soft) !important;
+      font-weight: 600;
+      box-shadow: inset 3px 0 0 var(--ams-blue);
+    }
+
+    .ant-menu-submenu-title {
+      border-radius: 8px !important;
+      color: var(--ams-ink) !important;
+    }
+  }
+}
+
+/* ---------- 正文排版 ---------- */
+.dumi-theme-antd-root {
+  article.markdown,
+  .markdown {
+    color: var(--ams-ink);
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .ant-typography {
+      color: var(--ams-ink) !important;
+      font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif !important;
+    }
+
+    h1,
+    .ant-typography h1.ant-typography {
+      font-weight: 750 !important;
+      letter-spacing: -0.03em;
+      line-height: 1.2 !important;
+    }
+
+    h2 {
+      font-weight: 700 !important;
+      letter-spacing: -0.02em;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(15, 28, 42, 0.06);
+    }
+
+    a {
+      color: var(--ams-blue);
+
+      &:hover {
+        color: #0056cc;
+      }
+    }
+
+    code {
+      color: #0b4db8 !important;
+      background: var(--ams-blue-soft) !important;
+      border: 1px solid rgba(0, 110, 255, 0.12);
+      border-radius: 5px !important;
+      font-family: var(--ams-mono) !important;
+    }
+
+    pre code {
+      color: inherit !important;
+      background: transparent !important;
+      border: none !important;
+    }
+
+    blockquote {
+      background: var(--ams-surface);
+      border-left: 3px solid var(--ams-blue) !important;
+      border-radius: 0 8px 8px 0;
+      padding: 10px 14px !important;
+      color: var(--ams-mute) !important;
+    }
+
+    table {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th {
+      background: var(--ams-surface) !important;
+      color: var(--ams-mute) !important;
+      font-family: var(--ams-mono);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+  }
+
+  /* Content 自动标题（Typography.Title） */
+  article .ant-typography {
+    color: var(--ams-ink) !important;
+  }
+}
+
+/* ---------- Demo 预览器 ---------- */
+.dumi-theme-antd-root {
+  .dumi-default-previewer {
+    border: 1px solid var(--ams-line) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 1px 0 rgba(15, 28, 42, 0.03);
+
+    &-demo {
+      background:
+        radial-gradient(60% 80% at 100% 0%, rgba(0, 110, 255, 0.04), transparent 55%),
+        #fff;
+    }
+
+    &-meta {
+      border-top: 1px solid var(--ams-line) !important;
+      background: var(--ams-surface);
+    }
+
+    &-desc > h5,
+    &-desc > .markdown > h4,
+    &-desc h5 {
+      font-family: var(--ams-mono) !important;
+      font-size: 11px !important;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ams-mute) !important;
+    }
+  }
+
+  .dumi-default-source-code {
+    border-radius: 10px !important;
+    background: #f4f7fb !important;
+  }
+}
+
+/* ---------- TOC / 锚点 ---------- */
+.dumi-theme-antd-root {
+  .ant-anchor {
+    .ant-anchor-ink::before {
+      background: rgba(15, 28, 42, 0.08);
+    }
+
+    .ant-anchor-ink-ball {
+      border-color: var(--ams-blue) !important;
+      background: var(--ams-blue) !important;
+    }
+
+    .ant-anchor-link-title {
+      color: var(--ams-mute) !important;
+      font-size: 12px !important;
+
+      &:hover,
+      &-active {
+        color: var(--ams-blue) !important;
+      }
+    }
+  }
+}
+
+/* ---------- Prev / Next ---------- */
+.dumi-theme-antd-root {
+  .prev-next-nav {
+    a {
+      border-radius: 10px;
+      border: 1px solid var(--ams-line);
+      background: #fff;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+      &:hover {
+        border-color: rgba(0, 110, 255, 0.35);
+        box-shadow: 0 8px 20px rgba(0, 110, 255, 0.08);
+      }
+    }
+  }
+}
+
+/* ---------- 组件总览卡片 ---------- */
+.ams-overview {
+  --ams-blue: #006eff;
+  --ams-ink: #0f1c2a;
+  --ams-mute: #5b6b7c;
+  --ams-line: rgba(15, 28, 42, 0.1);
+
+  .ams-overview-search {
+    margin: 8px 0 28px;
+    max-width: 420px;
+
+    .ant-input-affix-wrapper {
+      border-radius: 10px !important;
+      border-color: var(--ams-line) !important;
+      padding: 8px 12px !important;
+      background: #fff !important;
+      box-shadow: none !important;
+
+      &:hover,
+      &:focus,
+      &-focused {
+        border-color: rgba(0, 110, 255, 0.45) !important;
+        box-shadow: 0 0 0 3px rgba(0, 110, 255, 0.1) !important;
+      }
+    }
+  }
+
+  .ams-overview-group {
+    margin-bottom: 36px;
+  }
+
+  .ams-overview-group-title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 16px;
+
+    strong {
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      color: var(--ams-ink);
+      font-weight: 750;
+    }
+
+    span {
+      font-family: var(--ams-mono, ui-monospace, monospace);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: #7a8a9b;
+      text-transform: uppercase;
+    }
+  }
+
+  .ams-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px;
+  }
+
+  .ams-overview-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 108px;
+    padding: 16px 16px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--ams-line);
+    background:
+      radial-gradient(80% 70% at 100% 0%, rgba(0, 110, 255, 0.06), transparent 55%),
+      #fff;
+    text-decoration: none !important;
+    color: inherit;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      border-color: rgba(0, 110, 255, 0.35);
+      box-shadow: 0 10px 24px rgba(15, 28, 42, 0.08);
+    }
+  }
+
+  .ams-overview-mark {
+    font-family: var(--ams-mono, ui-monospace, monospace);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ams-blue);
+    font-weight: 700;
+  }
+
+  .ams-overview-name {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ams-ink);
+    line-height: 1.3;
+  }
+
+  .ams-overview-sub {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--ams-mute);
+    line-height: 1.45;
+  }
+}
+
+/* ---------- Footer：隐藏 Content 列内嵌副本，保留 DocLayout 全宽那份 ---------- */
+main .ams-footer {
+  display: none !important;
+}
+
+/* SidebarLayout 默认 margin-top:40px 造成顶栏下白条，收紧 */
+html.dumi-theme-antd-root main {
+  margin-top: 0 !important;
+}
+
+/* ---------- Tabs（文档 / 代码演示） ---------- */
+.dumi-theme-antd-root {
+  .dumi-default-content-tabs {
+    border-bottom: 1px solid var(--ams-line) !important;
+
+    > li {
+      a {
+        color: var(--ams-mute) !important;
+        font-weight: 600;
+      }
+
+      &[data-active] a {
+        color: var(--ams-blue) !important;
+      }
+    }
+  }
+}
