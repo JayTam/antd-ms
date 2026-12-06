@@ -226,14 +226,16 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
 
   const title = String(field.title);
   const dataIndex = String(field.dataIndex);
-  const closeLine = meta.extra ? 7 : 6;
-  const endLine = meta.extra ? 8 : 7;
 
   const handleSelect = (next: DemoValueType) => {
     if (next === valueType) return;
     setValueType(next);
     setPulse(false);
-    requestAnimationFrame(() => setPulse(true));
+    // 用 rAF 触发一次轻提示，避免连续切换时 class 抖动叠加
+    requestAnimationFrame(() => {
+      setPulse(true);
+      window.setTimeout(() => setPulse(false), 420);
+    });
   };
 
   return (
@@ -310,21 +312,20 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span className="ams-s">'</span>,
                 </code>
               </div>
-              {meta.extra ? (
-                <div className="ams-line">
-                  <span className="ams-n">6</span>
-                  <code>
-                    {'    '}
-                    <ExtraLine kind={meta.extra} />
-                  </code>
-                </div>
-              ) : null}
+              {/* 始终保留第 6 行，避免有/无 extra 时整块高度跳动 */}
+              <div className={`ams-line${meta.extra ? '' : ' is-placeholder'}`}>
+                <span className="ams-n">6</span>
+                <code>
+                  {'    '}
+                  {meta.extra ? <ExtraLine kind={meta.extra} /> : <span className="ams-comment">//</span>}
+                </code>
+              </div>
               <div className="ams-line">
-                <span className="ams-n">{closeLine}</span>
+                <span className="ams-n">7</span>
                 <code>{'  },'}</code>
               </div>
               <div className="ams-line">
-                <span className="ams-n">{endLine}</span>
+                <span className="ams-n">8</span>
                 <code>]</code>
               </div>
             </div>
@@ -376,7 +377,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Form</span>
                   <em>可编辑</em>
                 </header>
-                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                <div className={`ams-surface-body ams-surface-form-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsForm
                     key={`form-${valueType}`}
                     noCard
@@ -418,7 +419,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Descriptions</span>
                   <em>editable → 编辑弹窗</em>
                 </header>
-                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                <div className={`ams-surface-body ams-surface-desc-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsDescriptions
                     key={`desc-${valueType}`}
                     noCard

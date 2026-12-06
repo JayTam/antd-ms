@@ -57,6 +57,8 @@
   display: grid;
   grid-template-columns: minmax(280px, 0.9fr) 36px minmax(0, 1.2fr);
   align-items: stretch;
+  /* 锁住整体高度，避免右侧 Form/Table 内容变化时整块上下抽动 */
+  min-height: 640px;
   padding: 12px;
   border-radius: 16px;
   background:
@@ -79,6 +81,8 @@
   height: 100%;
   display: flex;
   flex-direction: column;
+  /* 内部尺寸变化不要反向撑爆网格 */
+  contain: layout;
 }
 
 .ams-source {
@@ -179,6 +183,14 @@
   color: #7ddea0;
 }
 
+.ams-comment {
+  color: #667788;
+}
+
+.ams-line.is-placeholder .ams-comment {
+  opacity: 0.55;
+}
+
 .ams-hot {
   background: rgba(0, 110, 255, 0.1);
 }
@@ -228,6 +240,7 @@
 
 .ams-type-dock-hint {
   margin: 10px 0 0;
+  min-height: 36px;
   color: #8b9aab;
   font-size: 12px;
   line-height: 1.5;
@@ -288,10 +301,12 @@
 }
 
 .ams-orb.is-pulse {
-  animation: ams-orb-flash 480ms ease;
+  animation: ams-orb-flash 360ms ease;
 }
 
 .ams-sync-banner {
+  flex: 0 0 auto;
+  min-height: 86px;
   padding: 12px 14px;
   border-bottom: 1px solid var(--ams-line);
   background: linear-gradient(180deg, rgba(0, 110, 255, 0.06), rgba(0, 110, 255, 0.02));
@@ -337,17 +352,21 @@
 
 .ams-sync-expect {
   margin: 8px 0 0;
+  min-height: 20px;
   font-size: 13px;
   line-height: 1.5;
   color: var(--ams-mute);
 }
 
 .ams-surfaces-stack {
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 8px;
   padding: 10px;
   background: #f0f3f4;
+  min-height: 0;
+  overflow: auto;
 }
 
 .ams-surface {
@@ -385,6 +404,14 @@
   padding: 10px 12px 6px;
 }
 
+.ams-surface-form-body {
+  min-height: 72px;
+}
+
+.ams-surface-desc-body {
+  min-height: 96px;
+}
+
 .ams-surface-body .ant-form-item {
   margin-bottom: 8px;
 }
@@ -398,14 +425,16 @@
 
 .ams-hot-target {
   border-radius: 8px;
-  transition: box-shadow 0.2s ease, background 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .ams-hot-target.is-pulse {
-  animation: ams-target-flash 560ms ease;
+  animation: ams-target-flash 360ms ease;
 }
 
 .ams-surface-table-body {
+  /* 按 radio 筛选的最坏高度预留，避免 select↔radio 切换时整页抽动 */
+  min-height: 300px;
   padding: 6px 8px 4px;
   overflow-x: auto;
 
@@ -453,20 +482,18 @@
 }
 
 @keyframes ams-orb-flash {
-  0% {
-    transform: scale(1);
+  0%,
+  100% {
+    opacity: 1;
   }
   40% {
-    transform: scale(1.4);
-  }
-  100% {
-    transform: scale(1);
+    opacity: 0.45;
   }
 }
 
 @keyframes ams-banner-flash {
   0% {
-    background: linear-gradient(180deg, rgba(0, 110, 255, 0.16), rgba(0, 110, 255, 0.05));
+    background: linear-gradient(180deg, rgba(0, 110, 255, 0.12), rgba(0, 110, 255, 0.04));
   }
   100% {
     background: linear-gradient(180deg, rgba(0, 110, 255, 0.06), rgba(0, 110, 255, 0.02));
@@ -475,11 +502,9 @@
 
 @keyframes ams-target-flash {
   0% {
-    box-shadow: inset 0 0 0 2px rgba(0, 110, 255, 0.45);
-    background: rgba(0, 110, 255, 0.06);
+    background: rgba(0, 110, 255, 0.05);
   }
   100% {
-    box-shadow: inset 0 0 0 0 transparent;
     background: transparent;
   }
 }
@@ -489,6 +514,7 @@
     grid-template-columns: 1fr;
     gap: 12px;
     padding: 10px;
+    min-height: 0;
   }
 
   .ams-bridge {
