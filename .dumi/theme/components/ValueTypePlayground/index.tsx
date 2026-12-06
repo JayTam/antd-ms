@@ -155,7 +155,6 @@ type Props = {
 
 export default function ValueTypePlayground({ embedded = false }: Props) {
   const [valueType, setValueType] = useState<DemoValueType>('select');
-  const [pickerOpen, setPickerOpen] = useState(false);
   const [pulse, setPulse] = useState(false);
 
   const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
@@ -233,7 +232,6 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
   const handleSelect = (next: DemoValueType) => {
     if (next === valueType) return;
     setValueType(next);
-    setPickerOpen(false);
     setPulse(false);
     requestAnimationFrame(() => setPulse(true));
   };
@@ -266,78 +264,73 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <em>columns.ts · 只改这一列</em>
             </div>
 
-            <div className="ams-code">
+            <div className="ams-code" aria-label="columns 配置">
               <div className="ams-line">
                 <span className="ams-n">1</span>
-                <span>
-                  <span className="ams-k">export const</span> columns = [
-                </span>
+                <code>
+                  <span className="ams-k">const</span> columns = [
+                </code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">2</span>
-                <span>{'  {'}</span>
+                <code>{'  {'}</code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">3</span>
-                <span>
+                <code>
                   {'    '}
                   <span className="ams-p">title</span>: <span className="ams-s">'{title}'</span>,
-                </span>
+                </code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">4</span>
-                <span>
+                <code>
                   {'    '}
                   <span className="ams-p">dataIndex</span>: <span className="ams-s">'{dataIndex}'</span>,
-                </span>
+                </code>
               </div>
               <div className="ams-line ams-hot">
                 <span className="ams-n">5</span>
-                <span className="ams-hot-row">
+                <code>
                   {'    '}
-                  <span className="ams-p">valueType</span>:{' '}
+                  <span className="ams-p">valueType</span>: <span className="ams-s">'</span>
                   <button
                     type="button"
-                    className={`ams-type-btn${pickerOpen ? ' is-open' : ''}`}
-                    aria-haspopup="listbox"
-                    aria-expanded={pickerOpen}
+                    className="ams-type-btn"
                     aria-controls="ams-type-list"
-                    aria-label={`当前 valueType 为 ${valueType}，点击切换`}
-                    onClick={() => setPickerOpen((open) => !open)}
+                    aria-label={`当前 valueType 为 ${valueType}，点击切换到下一类型`}
+                    onClick={() => {
+                      const idx = VALUE_TYPE_OPTIONS.findIndex((item) => item.type === valueType);
+                      const next = VALUE_TYPE_OPTIONS[(idx + 1) % VALUE_TYPE_OPTIONS.length];
+                      handleSelect(next.type);
+                    }}
                   >
-                    <span className="ams-token">
-                      <span className="ams-s">'</span>
-                      <span className="ams-type-value">{valueType}</span>
-                      <span className="ams-s">'</span>
-                    </span>
-                    <span className="ams-type-caret" aria-hidden="true">
-                      ▾
-                    </span>
+                    {valueType}
                   </button>
-                  <span className="ams-type-hint">点击切换</span>
-                  ,
-                </span>
+                  <span className="ams-s">'</span>,
+                </code>
               </div>
               {meta.extra ? (
                 <div className="ams-line">
                   <span className="ams-n">6</span>
-                  <span>
+                  <code>
                     {'    '}
                     <ExtraLine kind={meta.extra} />
-                  </span>
+                  </code>
                 </div>
               ) : null}
               <div className="ams-line">
                 <span className="ams-n">{closeLine}</span>
-                <span>{'  },'}</span>
+                <code>{'  },'}</code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">{endLine}</span>
-                <span>]</span>
+                <code>]</code>
               </div>
             </div>
 
-            {pickerOpen ? (
+            <div className="ams-type-dock">
+              <p className="ams-type-dock-label">切换 valueType</p>
               <div className="ams-picker" id="ams-type-list" role="listbox" aria-label="选择 valueType">
                 {VALUE_TYPE_OPTIONS.map((item) => (
                   <button
@@ -352,7 +345,8 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   </button>
                 ))}
               </div>
-            ) : null}
+              <p className="ams-type-dock-hint">{meta.expect}</p>
+            </div>
           </section>
 
           <div className="ams-bridge" aria-hidden="true">
