@@ -1,59 +1,117 @@
 .component-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 20px;
-  margin: 0 0 24px;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 4px 0 20px;
   padding: 0;
-  border: none;
+  border: 0;
   background: transparent;
   font-size: 13px;
+  line-height: 1.4;
+  color: var(--ams-mute, #5b6b7c);
 }
 
 .component-meta-item {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
+  min-height: 24px;
   margin: 0;
+
+  /* MsCopy 默认包一层 block div，这里压回行内以免换行错位 */
+  .ms-copy {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+  }
 }
 
 .component-meta-item-label {
+  flex: none;
   margin: 0;
   color: var(--ams-note, #8a93a0);
+  font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
   user-select: none;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 11px;
-  letter-spacing: 0.04em;
 }
 
 .component-meta-item-value {
-  border-radius: 4px;
-  padding: 1px 4px;
-  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   color: var(--ams-ink, #0f1c2a);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: default;
+
+  code {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-family: var(--ams-mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace);
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: inherit;
+  }
+
+  .anticon {
+    font-size: 14px;
+    color: var(--ams-mute, #5b6b7c);
+  }
+}
+
+.component-meta-item-value.is-code {
+  cursor: pointer;
+  color: var(--ams-mute, #5b6b7c);
+  font-family: var(--ams-mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace);
   font-size: 12.5px;
 
-  & a {
+  &:hover {
+    color: var(--ams-ink, #0f1c2a);
+  }
+}
+
+.component-meta-item-value.is-link {
+  cursor: pointer;
+  color: var(--ams-mute, #5b6b7c);
+
+  code {
     color: inherit;
   }
 
   &:hover {
-    background-color: var(--ams-surface, #f4f6f9);
+    color: var(--ams-blue, #006eff);
+
+    .anticon,
+    code {
+      color: inherit;
+    }
   }
 }
 
-.component-meta-item-value.disabled-hover {
-  cursor: default;
+.component-meta-item-value.is-note {
+  color: var(--ams-mute, #5b6b7c);
+  font-weight: 400;
 
-  &:hover {
-    background-color: transparent;
-  }
-}
-
-.component-meta-item-value.danger {
-  color: #ce1f31;
-
-  &:hover {
-    background-color: transparent;
+  em {
+    margin: 0 2px;
+    font-style: normal;
+    font-family: var(--ams-mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ams-ink, #0f1c2a);
   }
 }
