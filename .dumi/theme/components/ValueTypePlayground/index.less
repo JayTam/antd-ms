@@ -56,9 +56,8 @@
 .ams-dual {
   display: grid;
   grid-template-columns: minmax(280px, 0.9fr) 36px minmax(0, 1.2fr);
-  align-items: stretch;
-  /* 锁住整体高度，避免右侧 Form/Table 内容变化时整块上下抽动 */
-  min-height: 640px;
+  /* 左右解耦：右侧 remount/变高时绝不能反向拉伸左侧代码面板 */
+  align-items: start;
   padding: 12px;
   border-radius: 16px;
   background:
@@ -77,18 +76,24 @@
   border-radius: 14px;
   overflow: hidden;
   min-width: 0;
-  min-height: 0;
-  height: 100%;
   display: flex;
   flex-direction: column;
-  /* 内部尺寸变化不要反向撑爆网格 */
-  contain: layout;
 }
 
 .ams-source {
+  /* 固定高度：切换 valueType 时左侧几何尺寸恒定 */
+  height: 520px;
   background: #0f1722;
   border-color: rgba(255, 255, 255, 0.06);
   color: #d7e0ea;
+  contain: strict;
+}
+
+.ams-runtime {
+  /* 独立固定高度：内部滚动消化内容差，不牵动左侧、也不上下抽页面 */
+  height: 670px;
+  align-self: start;
+  overflow: hidden;
 }
 
 .ams-pane-bar {
@@ -148,8 +153,10 @@
   display: grid;
   grid-template-columns: 36px minmax(0, 1fr);
   column-gap: 10px;
+  height: 23px;
   padding: 0 16px;
-  align-items: baseline;
+  align-items: center;
+  overflow: hidden;
 }
 
 .ams-line > code {
@@ -161,6 +168,8 @@
   font: inherit;
   white-space: pre;
   tab-size: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .ams-n {
@@ -197,17 +206,19 @@
 
 .ams-type-btn {
   appearance: none;
-  display: inline;
+  display: inline-block;
   margin: 0;
   border: 0;
   border-radius: 3px;
   padding: 0 1px;
+  min-width: 6ch;
   background: rgba(0, 110, 255, 0.2);
   color: #9ad0ff;
   font: inherit;
   font-family: inherit;
   font-weight: 650;
   line-height: inherit;
+  text-align: left;
   cursor: pointer;
   text-decoration: underline;
   text-decoration-style: dotted;
@@ -223,9 +234,12 @@
 
 .ams-type-dock {
   margin-top: auto;
+  flex: 0 0 auto;
+  height: 168px;
   padding: 14px 16px 16px;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(0, 110, 255, 0.06));
+  box-sizing: border-box;
 }
 
 .ams-type-dock-label {
@@ -240,10 +254,14 @@
 
 .ams-type-dock-hint {
   margin: 10px 0 0;
-  min-height: 36px;
+  height: 36px;
+  overflow: hidden;
   color: #8b9aab;
   font-size: 12px;
   line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
 }
 
 .ams-picker {
@@ -281,8 +299,9 @@
   position: relative;
   display: grid;
   place-items: center;
-  align-self: stretch;
-  min-height: 100%;
+  /* 跟左侧同高，不跟右侧跑 */
+  height: 520px;
+  align-self: start;
 }
 
 .ams-rail {
@@ -367,6 +386,7 @@
   background: #f0f3f4;
   min-height: 0;
   overflow: auto;
+  overscroll-behavior: contain;
 }
 
 .ams-surface {
@@ -433,8 +453,7 @@
 }
 
 .ams-surface-table-body {
-  /* 按 radio 筛选的最坏高度预留，避免 select↔radio 切换时整页抽动 */
-  min-height: 300px;
+  min-height: 220px;
   padding: 6px 8px 4px;
   overflow-x: auto;
 
@@ -514,11 +533,22 @@
     grid-template-columns: 1fr;
     gap: 12px;
     padding: 10px;
+  }
+
+  .ams-source,
+  .ams-runtime,
+  .ams-bridge {
+    height: auto;
+    max-height: none;
     min-height: 0;
   }
 
   .ams-bridge {
     display: none;
+  }
+
+  .ams-type-dock {
+    height: auto;
   }
 
   .ams-picker {
