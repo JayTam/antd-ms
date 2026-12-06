@@ -75,18 +75,22 @@
 
 .component-meta-item-value.is-code {
   cursor: pointer;
-  color: var(--ams-mute, #5b6b7c);
+  color: var(--ams-ink, #0f1c2a);
   font-family: var(--ams-mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace);
   font-size: 12.5px;
 
   &:hover {
-    color: var(--ams-ink, #0f1c2a);
+    color: var(--ams-blue, #006eff);
   }
 }
 
 .component-meta-item-value.is-link {
   cursor: pointer;
-  color: var(--ams-mute, #5b6b7c);
+  color: var(--ams-ink, #0f1c2a);
+
+  .anticon {
+    color: var(--ams-mute, #5b6b7c);
+  }
 
   code {
     color: inherit;
