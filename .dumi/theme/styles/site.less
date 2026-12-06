@@ -36,24 +36,56 @@ body {
 
     > .ant-menu-item,
     > .ant-menu-submenu {
-      color: var(--ams-ink) !important;
+      color: var(--ams-mute) !important;
       font-weight: 500;
+
+      /* 主题默认把指示条放在顶边，关掉后改到字下方 */
+      &::after {
+        inset-inline: 14px !important;
+        top: auto !important;
+        bottom: 0 !important;
+        border-bottom-width: 0 !important;
+        border-bottom-color: transparent !important;
+        border-radius: 1px 1px 0 0;
+        transform: none !important;
+      }
     }
 
     > .ant-menu-item-selected,
-    > .ant-menu-submenu-selected {
-      color: var(--ams-blue) !important;
-      font-weight: 600;
+    > .ant-menu-submenu-selected,
+    > .ant-menu-item-active,
+    > .ant-menu-submenu-active {
+      color: var(--ams-ink) !important;
+      font-weight: 650;
+
+      a,
+      .ant-menu-title-content,
+      .ant-menu-title-content a {
+        color: var(--ams-ink) !important;
+      }
 
       &::after {
-        border-bottom-color: var(--ams-blue) !important;
         border-bottom-width: 2px !important;
+        border-bottom-color: var(--ams-blue) !important;
+        top: auto !important;
+        bottom: 0 !important;
       }
     }
 
     > .ant-menu-item:hover,
     > .ant-menu-submenu:hover {
-      color: var(--ams-blue) !important;
+      color: var(--ams-ink) !important;
+
+      a,
+      .ant-menu-title-content,
+      .ant-menu-title-content a {
+        color: var(--ams-ink) !important;
+      }
+    }
+
+    > .ant-menu-item a,
+    > .ant-menu-submenu a {
+      color: inherit !important;
     }
   }
 }
@@ -130,9 +162,14 @@ html.dumi-theme-antd-root main {
 
     .ant-menu-item-selected {
       color: var(--ams-ink) !important;
-      background: transparent !important;
-      font-weight: 700;
-      box-shadow: inset 2px 0 0 var(--ams-blue);
+      background: var(--ams-surface) !important;
+      font-weight: 650;
+      box-shadow: none !important;
+
+      /* 去掉主题/旧样式可能残留的左边条 */
+      &::before {
+        display: none !important;
+      }
     }
 
     .ant-menu-submenu-title {
