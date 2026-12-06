@@ -23,7 +23,7 @@ body {
   font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
 }
 
-/* ---------- 顶栏：干净白条 ---------- */
+/* ---------- 顶栏导航：字重恒定，只有 selected 有下划线 ---------- */
 .dumi-theme-antd-root {
   #header {
     border-bottom: 1px solid var(--ams-line);
@@ -33,59 +33,58 @@ body {
 
   .ant-menu-horizontal {
     border-bottom: none !important;
+    line-height: 64px !important;
 
     > .ant-menu-item,
     > .ant-menu-submenu {
       color: var(--ams-mute) !important;
-      font-weight: 500;
-
-      /* 主题默认把指示条放在顶边；改贴在文字下方，而不是贴 header 底边 */
-      &::after {
-        inset-inline: 14px !important;
-        top: auto !important;
-        bottom: 18px !important;
-        border-bottom-width: 0 !important;
-        border-bottom-color: transparent !important;
-        border-radius: 1px;
-        transform: none !important;
-      }
-    }
-
-    > .ant-menu-item-selected,
-    > .ant-menu-submenu-selected,
-    > .ant-menu-item-active,
-    > .ant-menu-submenu-active {
-      color: var(--ams-ink) !important;
-      font-weight: 650;
+      font-weight: 500 !important;
+      padding-inline: 12px !important;
 
       a,
       .ant-menu-title-content,
       .ant-menu-title-content a {
-        color: var(--ams-ink) !important;
+        color: inherit !important;
+        font-weight: inherit !important;
       }
 
+      /* 默认关掉指示条；主题原在顶边 */
       &::after {
-        border-bottom-width: 2px !important;
-        border-bottom-color: var(--ams-blue) !important;
+        inset-inline: 12px !important;
+        right: 12px !important;
+        left: 12px !important;
+        width: auto !important;
         top: auto !important;
         bottom: 18px !important;
+        border: 0 !important;
+        border-bottom: 2px solid transparent !important;
+        border-radius: 1px;
+        transform: none !important;
+        transition: border-color 0.15s ease !important;
+      }
+    }
+
+    /* 只有真正选中才出下划线；hover / active 不跟 selected 抢样式 */
+    > .ant-menu-item-selected,
+    > .ant-menu-submenu-selected {
+      color: var(--ams-ink) !important;
+      font-weight: 500 !important;
+
+      &::after {
+        border-bottom-color: var(--ams-blue) !important;
       }
     }
 
     > .ant-menu-item:hover,
-    > .ant-menu-submenu:hover {
+    > .ant-menu-submenu:hover,
+    > .ant-menu-item-active,
+    > .ant-menu-submenu-active {
       color: var(--ams-ink) !important;
+      font-weight: 500 !important;
 
-      a,
-      .ant-menu-title-content,
-      .ant-menu-title-content a {
-        color: var(--ams-ink) !important;
+      &:not(.ant-menu-item-selected):not(.ant-menu-submenu-selected)::after {
+        border-bottom-color: transparent !important;
       }
-    }
-
-    > .ant-menu-item a,
-    > .ant-menu-submenu a {
-      color: inherit !important;
     }
   }
 }
@@ -106,16 +105,17 @@ html.dumi-theme-antd-root main {
   margin-top: 0 !important;
 }
 
-/* ---------- 侧栏：安静 ink 列表 ---------- */
+/* ---------- 侧栏：统一左缩进，浅底激活 ---------- */
 .dumi-theme-antd-root {
   .ant-menu.ant-menu-root.ant-menu-inline {
     background: transparent !important;
     border-inline-end: none !important;
-    padding: 12px 10px 40px;
+    padding: 12px 12px 40px;
 
     .ant-menu-item-group-title {
-      margin: 18px 0 4px;
-      padding: 0 10px !important;
+      margin: 16px 0 4px;
+      padding: 0 12px !important;
+      padding-inline: 12px !important;
       font-size: 11px !important;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -129,6 +129,7 @@ html.dumi-theme-antd-root main {
 
       &::before,
       &::after {
+        content: none !important;
         display: none !important;
       }
     }
@@ -138,20 +139,36 @@ html.dumi-theme-antd-root main {
       padding: 0 !important;
     }
 
-    .ant-menu-item {
+    /* 主题 emotion 对 group 项写了更高 specificity 的 40px，这里用同路径压回 12px */
+    &.ant-menu-inline > .ant-menu-item,
+    &.ant-menu-inline > .ant-menu-item-group > .ant-menu-item-group-list > .ant-menu-item,
+    &.ant-menu-inline .ant-menu-item-group-list > .ant-menu-item,
+    .ant-menu-item,
+    .ant-menu-submenu .ant-menu-item {
       margin-block: 1px !important;
       margin-inline: 0 !important;
       height: 34px !important;
       line-height: 34px !important;
       width: 100% !important;
-      padding-inline: 10px 10px !important;
-      padding-left: 10px !important;
-      border-radius: 6px !important;
+      padding: 0 12px !important;
+      padding-inline: 12px !important;
+      padding-inline-start: 12px !important;
+      padding-inline-end: 12px !important;
+      padding-left: 12px !important;
+      border-radius: 8px !important;
       color: var(--ams-mute) !important;
-      font-weight: 500;
+      font-weight: 500 !important;
+      box-shadow: none !important;
 
-      &::after {
+      &::after,
+      &::before {
         display: none !important;
+        border: 0 !important;
+      }
+
+      a {
+        color: inherit !important;
+        font-weight: inherit !important;
       }
 
       &:hover {
@@ -160,26 +177,25 @@ html.dumi-theme-antd-root main {
       }
     }
 
+    &.ant-menu-inline > .ant-menu-item-group > .ant-menu-item-group-list > .ant-menu-item.ant-menu-item-selected,
     .ant-menu-item-selected {
       color: var(--ams-ink) !important;
       background: var(--ams-surface) !important;
-      font-weight: 650;
+      font-weight: 600 !important;
       box-shadow: none !important;
-
-      /* 去掉主题/旧样式可能残留的左边条 */
-      &::before {
-        display: none !important;
-      }
+      padding-left: 12px !important;
+      padding-inline-start: 12px !important;
     }
 
     .ant-menu-submenu-title {
-      border-radius: 6px !important;
+      border-radius: 8px !important;
       color: var(--ams-ink) !important;
       height: 34px !important;
       line-height: 34px !important;
+      padding-inline: 12px !important;
+      padding-inline-start: 12px !important;
     }
   }
-
 }
 
 /* ---------- 正文：只作用文档 Content，避开首页 .ams-surface ---------- */
