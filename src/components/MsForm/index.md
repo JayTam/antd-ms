@@ -1,5 +1,6 @@
 ---
-title: MsForm - 表单
+title: MsForm
+subtitle: 表单
 description: Schema 表单，可快速配置出各种表单。
 toc: content
 demo:

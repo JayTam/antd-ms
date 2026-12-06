@@ -1,11 +1,12 @@
 ---
-title: MsTableView - 视图
+title: MsTableView
+subtitle: 视图
 description: MsTableView 是一个多视图的表格组件，包含表格、视图列表、视图切换、高级筛选。
 toc: content
 cover: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*4i58ToAcxaYAAAAAAAAAAAAADrJ8AQ/original
 order: 4
 group:
-  title: Devops布局
+  title: DevOps 布局
 demo:
   cols: 2
 version: 2.22.0

@@ -64,6 +64,41 @@ const DocLayout: FC = () => {
     }
   }, [loading, hash]);
 
+  // 保险：本地 DocLayout 生效时，路由变化后把侧栏选中项滚进视野
+  useEffect(() => {
+    if (isHome) return;
+    let cancelled = false;
+    let tries = 0;
+    const run = () => {
+      if (cancelled) return;
+      const selected = document.querySelector(
+        '.main-menu-inner .ant-menu-item-selected',
+      ) as HTMLElement | null;
+      const scroller = document.querySelector('.main-menu-inner') as HTMLElement | null;
+      if (selected && scroller) {
+        const selectedRect = selected.getBoundingClientRect();
+        const scrollerRect = scroller.getBoundingClientRect();
+        const selectedTop =
+          selectedRect.top - scrollerRect.top + scroller.scrollTop;
+        const viewHeight = scroller.clientHeight;
+        const target = Math.max(
+          0,
+          selectedTop - viewHeight / 2 + selectedRect.height / 2,
+        );
+        const maxScroll = Math.max(0, scroller.scrollHeight - viewHeight);
+        scroller.scrollTop = Math.min(target, maxScroll);
+        return;
+      }
+      tries += 1;
+      if (tries < 16) window.setTimeout(run, 40);
+    };
+    const id = window.setTimeout(run, 0);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(id);
+    };
+  }, [pathname, isHome]);
+
   return (
     <div
       css={css`

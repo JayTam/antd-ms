@@ -1,5 +1,6 @@
 ---
-title: MsTabs - 标签页
+title: MsTabs
+subtitle: 标签页
 description: 针对 devops 设计规范进行封装。
 toc: content
 group:

@@ -1,5 +1,6 @@
 ---
-title: MsRows - 多行表格
+title: MsRows
+subtitle: 多行表格
 description: 适用于在 MsTable 中规范多行表格的展示效果。
 toc: content
 order: 5

@@ -85,11 +85,11 @@ const Overview: React.FC = () => {
                 const url = `${component.link}/`;
                 const ComponentLink = !url.startsWith('http') ? Link : 'a';
                 const name = component.title || component.link;
-                const lead =
-                  component.description ||
-                  component.subtitle ||
-                  (name.includes(' - ') ? name.split(' - ').slice(1).join(' - ') : '');
-                const shortName = name.includes(' - ') ? name.split(' - ')[0] : name;
+                const lead = component.description || component.subtitle || '';
+                // title 已统一为组件名；兼容旧的「MsX - 中文 / MsX 中文」写法
+                const shortName = name.includes(' - ')
+                  ? name.split(' - ')[0]
+                  : name.replace(/\s+[\u4e00-\u9fff].*$/, '');
 
                 return (
                   <ComponentLink

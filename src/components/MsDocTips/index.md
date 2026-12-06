@@ -1,5 +1,6 @@
 ---
-title: MsDocTips 文档信息提示
+title: MsDocTips
+subtitle: 文档信息提示
 toc: content
 order: 10
 group:

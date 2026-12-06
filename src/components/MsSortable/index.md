@@ -1,5 +1,6 @@
 ---
-title: MsSortable - 拖动排序
+title: MsSortable
+subtitle: 拖动排序
 description: 基于@dnd-kit 封装的拖动排序组件，提供最小化的拖动排序功能，将业务逻辑交给用户处理。
 toc: content
 order: 3

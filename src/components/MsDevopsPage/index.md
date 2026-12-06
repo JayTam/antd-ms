@@ -1,11 +1,12 @@
 ---
-title: MsDevopsPage 页面
+title: MsDevopsPage
+subtitle: 页面
 description: 用于构建 DevOps 页面布局，提供了一个包含标题栏和内容区域的基本结构，支持自定义样式、显示返回按钮以及处理返回事件等功能。
 toc: content
 order: 2
 cover: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*4i58ToAcxaYAAAAAAAAAAAAADrJ8AQ/original
 group:
-  title: Devops布局
+  title: DevOps 布局
 ---
 
 ## 何时使用

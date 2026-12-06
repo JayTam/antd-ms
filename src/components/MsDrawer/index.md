@@ -1,5 +1,6 @@
 ---
-title: MsDrawer 抽屉
+title: MsDrawer
+subtitle: 抽屉
 description: 主要目的是为了实现代码逻辑的模块化与解耦，新增底部确认和取消按钮与 MsModal 保持统一，使用场景和 Antd Drawer 保持一致。
 toc: content
 order: 2

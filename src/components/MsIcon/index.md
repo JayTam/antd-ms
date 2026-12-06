@@ -1,5 +1,6 @@
 ---
-title: MsIcon 通用图标
+title: MsIcon
+subtitle: 通用图标
 toc: content
 order: 1
 group:

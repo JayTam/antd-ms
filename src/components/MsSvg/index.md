@@ -1,5 +1,6 @@
 ---
-title: MsSvg 本地图标
+title: MsSvg
+subtitle: 本地图标
 toc: content
 order: 1
 group:

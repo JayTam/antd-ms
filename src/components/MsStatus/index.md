@@ -1,5 +1,6 @@
 ---
-title: MsStatus - 状态
+title: MsStatus
+subtitle: 状态
 description: 标记状态字段更醒目，有 5 种状态颜色 `success`，`warning`，`processing`，`error`，`default`，根据语义设置状态颜色。
 toc: content
 order: 4

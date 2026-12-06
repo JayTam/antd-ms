@@ -1,9 +1,10 @@
 ---
-title: MsViewList - 视图列表
+title: MsViewList
+subtitle: 视图列表
 toc: content
 order: 3
 group:
-  title: Devops布局
+  title: DevOps 布局
 version: 2.22.0
 ---
 

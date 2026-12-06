@@ -1,5 +1,6 @@
 ---
-title: MsConfirm 确认
+title: MsConfirm
+subtitle: 确认
 description: 该组件的主要目的是为了实现代码逻辑的模块化与解耦，它是基于 MsModal 扩展出来，已独立成全新的 MsConfirm 组件。
 toc: content
 group:

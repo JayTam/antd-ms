@@ -1,5 +1,6 @@
 ---
-title: MsResizable - 拖动容器宽度
+title: MsResizable
+subtitle: 拖动容器宽度
 description: 用于实现界面容器拖动调整大小。
 toc: content
 order: 3

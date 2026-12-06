@@ -1,5 +1,6 @@
 ---
-title: MsEmpty 空状态
+title: MsEmpty
+subtitle: 空状态
 description: 基于 Ant Design 的 Empty 组件开发的空状态组件。
 toc: content
 order: 10

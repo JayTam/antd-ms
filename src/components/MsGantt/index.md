@@ -1,5 +1,6 @@
 ---
-title: MsGantt - 甘特图
+title: MsGantt
+subtitle: 甘特图
 description: 基于@visactor/vtable-gantt 封装的甘特图组件，提供常见的甘特图操作。例如：任务条创建、编辑、删除；依赖线的创建、编辑等。
 toc: content
 order: 6

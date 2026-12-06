@@ -1,5 +1,6 @@
 ---
-title: MsStatistic - 统计数值
+title: MsStatistic
+subtitle: 统计数值
 description: 支持统计数值、倒计时、指标卡功能。
 toc: content
 order: 5

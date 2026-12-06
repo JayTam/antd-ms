@@ -1,5 +1,6 @@
 ---
-title: MsPage 页面容器
+title: MsPage
+subtitle: 页面容器
 description: 统一页面规范，一个页面主要由主容器 + 多个子容器组合而成。
 toc: content
 order: -1
