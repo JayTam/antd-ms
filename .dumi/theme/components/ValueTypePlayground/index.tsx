@@ -354,15 +354,22 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <article className="ams-surface">
                 <header className="ams-surface-head">
                   <span>Table</span>
-                  <em>columns.search → 筛选</em>
+                  <em>search → 带标签筛选表单</em>
                 </header>
                 <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsTable
                     key={`table-${valueType}`}
                     noCard
+                    title="列表筛选"
+                    titleType="flag"
                     syncToUrl={false}
                     request={tableRequest}
                     columns={tableColumns}
+                    search={{
+                      filterType: 'search',
+                      searchText: '查询',
+                      resetText: '重置',
+                    }}
                     pagination={{ pageSize: 5 }}
                     toolbar={{
                       reload: true,
