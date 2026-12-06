@@ -16,7 +16,7 @@ export default defineConfig({
     title: 'Antd-MS',
     description: '改一行 valueType，同一字段在表单 / 表格 / 描述里一起变',
     github: 'https://github.com/JayTam/antd-ms',
-    footer: 'Copyright © 2025 JayTam',
+    footer: 'Copyright © 2026 JayTam',
     socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
     // 组件侧栏分组默认展开，避免全部折叠
     sidebarGroupModePath: true,
