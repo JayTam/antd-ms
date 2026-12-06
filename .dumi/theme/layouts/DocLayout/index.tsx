@@ -19,9 +19,12 @@ import Header from 'dumi/theme/slots/Header';
 import SiteContext from 'dumi/theme/slots/SiteContext';
 import 'dumi-theme-antd/dist/static/style';
 
+import ValueTypePlayground from '../../components/ValueTypePlayground';
+
 /**
  * 覆盖主题 DocLayout：首页强制渲染 HomePageLayout（忽略 index.md outlet），
  * 否则 themeConfig.features / actions 不会出现。
+ * 在主题首页下方追加真实 MsForm 的 valueType 交互演示。
  */
 const DocLayout: FC = () => {
   const locale = useLocale();
@@ -40,6 +43,7 @@ const DocLayout: FC = () => {
       return (
         <>
           <Homepage />
+          <ValueTypePlayground />
           <Footer />
         </>
       );

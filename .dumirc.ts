@@ -14,7 +14,7 @@ export default defineConfig({
     name: '',
     logo: '/svgs/logo.svg',
     title: 'Antd-MS',
-    description: '让中台开发更简单 —— 基于 Ant Design 二次封装的 React 业务组件库',
+    description: '改一行 valueType，真实 MsForm 立刻长出对应控件',
     github: 'https://github.com/JayTam/antd-ms',
     footer: 'Copyright © 2025 JayTam',
     socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
@@ -44,16 +44,16 @@ export default defineConfig({
     ],
     features: [
       {
-        title: '快速开发',
-        details: '中后台业务场景提炼，让开发更快速',
+        title: '配置驱动',
+        details: '用 columns / valueType 描述字段，少写样板代码',
       },
       {
-        title: 'Ant Design',
-        details: '在 Ant Design 基础上封装，无缝对接 antd 项目',
+        title: '中台场景',
+        details: '表格、筛选、表单、字段从真实中后台场景提炼',
       },
       {
-        title: '配置化',
-        details: '用配置驱动业务开发，少写代码，少出 Bug',
+        title: 'Ant Design 同源',
+        details: '基于 Ant Design 二次封装，可无缝接入现有 antd 项目',
       },
       {
         title: '体验一致',
