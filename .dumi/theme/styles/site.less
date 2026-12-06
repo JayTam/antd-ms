@@ -39,14 +39,14 @@ body {
       color: var(--ams-mute) !important;
       font-weight: 500;
 
-      /* 主题默认把指示条放在顶边，关掉后改到字下方 */
+      /* 主题默认把指示条放在顶边；改贴在文字下方，而不是贴 header 底边 */
       &::after {
         inset-inline: 14px !important;
         top: auto !important;
-        bottom: 0 !important;
+        bottom: 18px !important;
         border-bottom-width: 0 !important;
         border-bottom-color: transparent !important;
-        border-radius: 1px 1px 0 0;
+        border-radius: 1px;
         transform: none !important;
       }
     }
@@ -68,7 +68,7 @@ body {
         border-bottom-width: 2px !important;
         border-bottom-color: var(--ams-blue) !important;
         top: auto !important;
-        bottom: 0 !important;
+        bottom: 18px !important;
       }
     }
 
