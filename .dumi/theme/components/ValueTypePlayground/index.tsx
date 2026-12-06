@@ -367,16 +367,6 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <em>详情读写</em>
                 </li>
               </ul>
-              <div className="ams-source-field">
-                <span className="ams-source-field-k">当前字段</span>
-                <code>
-                  {title}
-                  <span className="ams-source-field-sep">·</span>
-                  {dataIndex}
-                  <span className="ams-source-field-sep">·</span>
-                  {valueType}
-                </code>
-              </div>
             </div>
 
             <div className="ams-type-dock">
