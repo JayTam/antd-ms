@@ -1,11 +1,9 @@
 .ams-home {
   --ams-blue: #006eff;
-  --ams-blue-soft: rgba(0, 110, 255, 0.08);
   --ams-cyan: #14b8c6;
   --ams-ink: #0f1c2a;
   --ams-mute: #5b6b7c;
   --ams-line: rgba(15, 28, 42, 0.08);
-  --ams-surface: #f3f6fa;
 
   color: var(--ams-ink);
   font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
@@ -148,34 +146,97 @@
   color: var(--ams-ink);
 }
 
+/* —— Features：编辑式能力列表，不用卡片墙 —— */
 .ams-home-features {
-  padding: 40px 0 56px;
-  border-top: 1px solid var(--ams-line);
-  background: #fff;
+  position: relative;
+  overflow: clip;
+  padding: 56px 0 64px;
+  background: #f7f9fc;
 }
 
-.ams-home-features-grid {
+.ams-home-features-wash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(55% 50% at 0% 0%, rgba(0, 110, 255, 0.08), transparent 60%),
+    radial-gradient(45% 40% at 100% 100%, rgba(20, 184, 198, 0.07), transparent 55%);
+}
+
+.ams-home-features-head {
+  max-width: 36em;
+  margin-bottom: 36px;
+
+  h2 {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    font-weight: 800;
+    color: var(--ams-ink);
+  }
+
+  > p:last-child {
+    margin: 12px 0 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ams-mute);
+  }
+}
+
+.ams-home-features-eyebrow {
+  margin: 0 0 12px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ams-blue);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.ams-home-features-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0;
+  border-top: 1px solid rgba(15, 28, 42, 0.1);
 }
 
 .ams-home-feature {
-  padding: 8px 24px 8px 0;
-  border-right: 1px solid var(--ams-line);
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  padding: 22px 8px 22px 0;
+  border-bottom: 1px solid rgba(15, 28, 42, 0.1);
+  transition: background 0.2s ease, padding-left 0.2s ease;
+}
 
-  &:last-child {
-    border-right: 0;
-    padding-right: 0;
-  }
+.ams-home-feature:hover {
+  background: rgba(255, 255, 255, 0.72);
+  padding-left: 10px;
+}
 
-  &:first-child {
-    padding-left: 0;
-  }
+.ams-home-feature-index {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 28px;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  color: rgba(0, 110, 255, 0.48);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
 
-  h2 {
-    margin: 0 0 10px;
-    font-size: 16px;
+.ams-home-feature:hover .ams-home-feature-index {
+  color: var(--ams-blue);
+  transform: translateX(2px);
+}
+
+.ams-home-feature-body {
+  min-width: 0;
+
+  h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: var(--ams-ink);
@@ -183,10 +244,23 @@
 
   p {
     margin: 0;
-    font-size: 13.5px;
+    max-width: 42em;
+    font-size: 14px;
     line-height: 1.65;
     color: var(--ams-mute);
   }
+}
+
+.ams-home-feature-mark {
+  justify-self: end;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 110, 255, 0.16);
+  background: rgba(255, 255, 255, 0.78);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  color: var(--ams-blue);
+  white-space: nowrap;
 }
 
 @keyframes ams-drift {
@@ -212,36 +286,31 @@
     font-size: clamp(40px, 11vw, 56px);
   }
 
-  .ams-home-lead {
-    font-size: 16px;
-  }
-
   .ams-home-features {
-    padding: 40px 0 56px;
-  }
-
-  .ams-home-features-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 20px;
+    padding: 56px 0 64px;
   }
 
   .ams-home-feature {
-    border-right: 0;
-    padding: 0;
-    border-top: 1px solid var(--ams-line);
-    padding-top: 16px;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 14px;
   }
-}
 
-@media only screen and (max-width: 640px) {
-  .ams-home-features-grid {
-    grid-template-columns: 1fr;
+  .ams-home-feature-mark {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: -4px;
+  }
+
+  .ams-home-feature-index {
+    font-size: 22px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .ams-blob,
-  .ams-home-btn {
+  .ams-home-btn,
+  .ams-home-feature,
+  .ams-home-feature-index {
     animation: none !important;
     transition: none;
   }

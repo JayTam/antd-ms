@@ -360,8 +360,6 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <MsTable
                     key={`table-${valueType}`}
                     noCard
-                    title="列表筛选"
-                    titleType="flag"
                     syncToUrl={false}
                     request={tableRequest}
                     columns={tableColumns}
