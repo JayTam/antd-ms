@@ -270,29 +270,121 @@
   animation: ams-orb-flash 480ms ease;
 }
 
-.ams-form-stage {
-  padding: 14px 16px 6px;
-  min-height: 168px;
+.ams-code-foot {
+  margin: 0;
+  padding: 10px 14px 14px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #8b9aab;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    color: #9ad0ff;
+  }
 }
 
-.ams-form-stage .ant-form-item {
-  margin-bottom: 12px;
+.ams-runtime.is-pulse .ams-surfaces {
+  animation: ams-surface-flash 480ms ease;
 }
 
-.ams-form-stage .ant-card,
-.ams-form-stage .ant-card-bordered {
+.ams-surfaces {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  max-height: 420px;
+  overflow: auto;
+}
+
+.ams-surface {
+  border: 1px solid var(--ams-line);
+  border-radius: 10px;
+  background: #fafbfc;
+  overflow: hidden;
+}
+
+.ams-surface-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--ams-line);
+  background: #fff;
+
+  span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ams-ink);
+  }
+
+  em {
+    font-style: normal;
+    font-size: 11px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    color: #7a8a9b;
+  }
+}
+
+.ams-surface-body {
+  padding: 8px 10px 4px;
+}
+
+.ams-surface-body .ant-form-item {
+  margin-bottom: 8px;
+}
+
+.ams-surface-body .ant-card,
+.ams-surface-body .ant-card-bordered {
   border: 0;
   box-shadow: none;
   background: transparent;
 }
 
+.ams-surface-table {
+  padding: 4px 6px 2px;
+  overflow-x: auto;
+
+  .ant-table {
+    font-size: 12px;
+  }
+
+  .ant-table-thead > tr > th {
+    padding: 6px 8px;
+    background: #f5f7fa;
+  }
+
+  .ant-table-tbody > tr > td {
+    padding: 6px 8px;
+  }
+
+  .ant-pro-table-list-toolbar,
+  .ant-table-pagination {
+    display: none !important;
+  }
+}
+
 .ams-note {
   margin: 0;
-  padding: 12px 16px 16px;
+  padding: 10px 12px 12px;
   font-size: 12.5px;
   line-height: 1.55;
   color: var(--ams-mute);
   border-top: 1px solid var(--ams-line);
+}
+
+@keyframes ams-surface-flash {
+  0% {
+    filter: none;
+  }
+  35% {
+    filter: brightness(1.03);
+  }
+  100% {
+    filter: none;
+  }
 }
 
 .ams-quick {

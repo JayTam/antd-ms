@@ -1,5 +1,10 @@
 import type { MsFormColumns, MsFormColumnType } from '../../../../src/components/MsForm';
 import MsForm from '../../../../src/components/MsForm';
+import MsTable from '../../../../src/components/MsTable';
+import type { MsTableColumns } from '../../../../src/components/MsTable';
+import MsDescriptions from '../../../../src/components/MsDescriptions';
+import type { MsDescriptionsColumns } from '../../../../src/components/MsDescriptions';
+import moment from 'moment';
 import { useMemo, useState } from 'react';
 import './index.less';
 
@@ -26,46 +31,46 @@ const VALUE_TYPE_OPTIONS: TypeMeta[] = [
   {
     type: 'select',
     label: 'select',
-    note: '下拉选择：适合枚举状态、类型等有限选项。',
+    note: '同一份 columns：表单可编辑，表格与描述按枚举展示文案。',
     extra: 'valueEnum',
   },
   {
     type: 'text',
     label: 'text',
-    note: '单行文本：最基础的输入，适合名称、编号、短备注。',
+    note: '单行文本：表单输入、表格单元格、描述只读共用同一字段。',
   },
   {
     type: 'textArea',
     label: 'textArea',
-    note: '多行文本：适合说明、原因、长备注。',
+    note: '多行文本：编辑态用 TextArea，读态在表格 / 描述里展开。',
     extra: 'rows',
   },
   {
     type: 'digit',
     label: 'digit',
-    note: '数字：带步进的数值输入，适合金额、数量、配额。',
+    note: '数字：表单带步进，表格与描述展示数值。',
     extra: 'min',
   },
   {
     type: 'date',
     label: 'date',
-    note: '日期：自动渲染日期选择器，省去手写 DatePicker 样板。',
+    note: '日期：表单是 DatePicker，表格 / 描述格式化展示。',
   },
   {
     type: 'switch',
     label: 'switch',
-    note: '开关：布尔状态一键切换，适合启用 / 停用。',
+    note: '开关：表单可切换，表格与描述显示开 / 关语义。',
   },
   {
     type: 'radio',
     label: 'radio',
-    note: '单选：选项更外露，适合 2–4 个互斥状态。',
+    note: '单选：表单外露选项，表格 / 描述映射成枚举文案。',
     extra: 'valueEnum',
   },
   {
     type: 'checkbox',
     label: 'checkbox',
-    note: '多选：一次勾选多个标签或权限项。',
+    note: '多选：表单勾选多项，表格 / 描述展示选中标签。',
     extra: 'valueEnum',
   },
 ];
@@ -100,7 +105,7 @@ function buildColumn(valueType: DemoValueType): MsFormColumnType {
         dataIndex: 'status',
         valueType: 'checkbox',
         valueEnum: STATUS_ENUM,
-        initialValue: ['doing'],
+        initialValue: ['doing', 'pending'],
       };
     case 'digit':
       return {
@@ -115,6 +120,7 @@ function buildColumn(valueType: DemoValueType): MsFormColumnType {
         title: '日期',
         dataIndex: 'date',
         valueType: 'date',
+        initialValue: moment('2024-02-28'),
       };
     case 'switch':
       return {
@@ -128,17 +134,47 @@ function buildColumn(valueType: DemoValueType): MsFormColumnType {
         title: '备注',
         dataIndex: 'remark',
         valueType: 'textArea',
-        fieldProps: { rows: 3, placeholder: '请输入备注' },
+        initialValue: '配置驱动，三端同步。',
+        fieldProps: { rows: 2, placeholder: '请输入备注' },
       };
     case 'text':
     default:
       return {
-        title: '名称',
-        dataIndex: 'name',
+        title: '标签',
+        dataIndex: 'label',
         valueType: 'text',
         initialValue: '星云科技',
-        fieldProps: { placeholder: '请输入名称' },
+        fieldProps: { placeholder: '请输入标签' },
       };
+  }
+}
+
+function sampleRecord(valueType: DemoValueType, suffix = '') {
+  const base = { id: suffix || '1', name: `星云${suffix || '-01'}` };
+  switch (valueType) {
+    case 'select':
+    case 'radio':
+      return { ...base, status: suffix === '-02' ? 'pending' : 'doing' };
+    case 'checkbox':
+      return { ...base, status: suffix === '-02' ? ['done'] : ['doing', 'pending'] };
+    case 'digit':
+      return { ...base, amount: suffix === '-02' ? 42 : 100 };
+    case 'date':
+      // 表格 / 描述读字符串更稳；表单编辑态用 column.initialValue 的 moment
+      return {
+        ...base,
+        date: suffix === '-02' ? '2024-03-15' : '2024-02-28',
+      };
+    case 'switch':
+      return { ...base, enabled: suffix !== '-02' };
+    case 'textArea':
+      return {
+        ...base,
+        remark: suffix === '-02' ? '表格行备注' : '配置驱动，三端同步。',
+      };
+    case 'text':
+    default:
+      return { ...base, label: suffix === '-02' ? '运营中台' : '星云科技' };
   }
 }
 
@@ -153,7 +189,7 @@ function ExtraLine({ kind }: { kind: ExtraKind }) {
   if (kind === 'rows') {
     return (
       <>
-        <span className="ams-p">fieldProps</span>: {'{'} rows: 3 {'}'},
+        <span className="ams-p">fieldProps</span>: {'{'} rows: 2 {'}'},
       </>
     );
   }
@@ -175,22 +211,25 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
   const [pulse, setPulse] = useState(false);
 
   const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
-  const columns = useMemo<MsFormColumns>(
+  const dynamicColumn = useMemo(() => buildColumn(valueType), [valueType]);
+  const formColumns = useMemo<MsFormColumns>(() => [dynamicColumn], [dynamicColumn]);
+  const sharedColumns = useMemo(
     () => [
-      {
-        title: '业务线',
-        dataIndex: 'biz',
-        valueType: 'select',
-        valueEnum: { mid: '中台', ops: '运营', finance: '财务' },
-        initialValue: 'mid',
-      },
-      buildColumn(valueType),
+      { title: '名称', dataIndex: 'name', valueType: 'text' as const },
+      dynamicColumn,
     ],
+    [dynamicColumn],
+  );
+  const tableColumns = sharedColumns as MsTableColumns;
+  const descColumns = sharedColumns as MsDescriptionsColumns;
+  const tableData = useMemo(
+    () => [sampleRecord(valueType), sampleRecord(valueType, '-02')],
     [valueType],
   );
-  const column = buildColumn(valueType);
-  const title = String(column.title);
-  const dataIndex = String(column.dataIndex);
+  const descValues = useMemo(() => sampleRecord(valueType), [valueType]);
+
+  const title = String(dynamicColumn.title);
+  const dataIndex = String(dynamicColumn.dataIndex);
   const closeLine = meta.extra ? 7 : 6;
   const endLine = meta.extra ? 8 : 7;
 
@@ -210,14 +249,15 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
         <div className="ams-playground-intro">
           <h2>试试 valueType</h2>
           <p>
-            左侧改配置，右侧用真实 <code>MsForm</code> 立刻长出对应控件。
+            改一行配置，<code>MsForm</code> / <code>MsTable</code> / <code>MsDescriptions</code>{' '}
+            一起变。
           </p>
         </div>
       ) : (
         <div className="ams-stage-label">
           <span>Live Stage</span>
           <span className="ams-stage-divider" aria-hidden="true" />
-          <span>schema → MsForm</span>
+          <span>schema → Form · Table · Descriptions</span>
         </div>
       )}
 
@@ -297,6 +337,10 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               </div>
             </div>
 
+            <p className="ams-code-foot">
+              同一份 <code>columns</code> 喂给 Form / Table / Descriptions
+            </p>
+
             {pickerOpen ? (
               <div className="ams-picker" id="ams-type-list" role="listbox" aria-label="选择 valueType">
                 {VALUE_TYPE_OPTIONS.map((item) => (
@@ -320,20 +364,75 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
             <span className={`ams-orb${pulse ? ' is-pulse' : ''}`} />
           </div>
 
-          <section className="ams-pane ams-runtime" aria-label="运行侧">
+          <section
+            className={`ams-pane ams-runtime${pulse ? ' is-pulse' : ''}`}
+            aria-label="运行侧：表单 / 表格 / 描述"
+          >
             <div className="ams-pane-bar">
-              <em>MsForm · runtime</em>
+              <em>runtime · 三端同步</em>
               <span className="ams-badge">valueType = {valueType}</span>
             </div>
-            <div className="ams-form-stage">
-              <MsForm
-                key={valueType}
-                noCard
-                columns={columns}
-                submitter={{ render: null }}
-                valuesNormal
-              />
+
+            <div className="ams-surfaces">
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Form</span>
+                  <em>MsForm</em>
+                </header>
+                <div className="ams-surface-body">
+                  <MsForm
+                    key={`form-${valueType}`}
+                    noCard
+                    columns={formColumns}
+                    submitter={{ render: null }}
+                    valuesNormal
+                  />
+                </div>
+              </article>
+
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Table</span>
+                  <em>MsTable</em>
+                </header>
+                <div className="ams-surface-body ams-surface-table">
+                  <MsTable
+                    key={`table-${valueType}`}
+                    noCard
+                    search={false}
+                    pagination={false}
+                    toolbar={{
+                      reload: false,
+                      size: false,
+                      setting: false,
+                      fullScreen: false,
+                      exporting: false,
+                    }}
+                    rowKey="id"
+                    dataSource={tableData}
+                    columns={tableColumns}
+                  />
+                </div>
+              </article>
+
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Descriptions</span>
+                  <em>MsDescriptions</em>
+                </header>
+                <div className="ams-surface-body">
+                  <MsDescriptions
+                    key={`desc-${valueType}`}
+                    noCard
+                    column={1}
+                    columns={descColumns}
+                    initialValues={descValues}
+                    valuesNormal
+                  />
+                </div>
+              </article>
             </div>
+
             <p className="ams-note">{meta.note}</p>
           </section>
         </div>
