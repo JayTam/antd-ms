@@ -1,29 +1,17 @@
-import { useRouteMeta, useSidebarData, useSiteData } from 'dumi';
+import ThemeContent from 'dumi-theme-antd/dist/slots/Content';
 import { type FC, type ReactNode } from 'react';
+
 import ComponentMeta from '../../builtins/ComponentMeta';
-import ComponentTitle from '../../builtins/ComponentTitle';
-import BackTop from './BackTop';
-import '../../styles/heti.less';
-import './index.less';
 
-const Content: FC<{ children: ReactNode }> = (props) => {
-  const sidebar = useSidebarData();
-  const { themeConfig } = useSiteData();
-  const { frontmatter } = useRouteMeta();
-
+/**
+ * 复用 dumi-theme-antd 的 Content 布局，并保留组件页的引用/源码 meta 条。
+ */
+const Content: FC<{ children: ReactNode }> = ({ children }) => {
   return (
-    <div
-      className="dumi-default-content"
-      data-no-sidebar={!sidebar || frontmatter.sidebar === false || undefined}
-      data-no-footer={themeConfig.footer === false || undefined}
-    >
-      <ComponentTitle />
-
+    <ThemeContent>
       <ComponentMeta />
-      {props.children}
-
-      <BackTop />
-    </div>
+      {children}
+    </ThemeContent>
   );
 };
 
