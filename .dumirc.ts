@@ -14,7 +14,7 @@ export default defineConfig({
     name: '',
     logo: '/svgs/logo.svg',
     title: 'Antd-MS',
-    description: '改一行 valueType，表单 / 表格 / 描述一起变',
+    description: '改一行 valueType，中台表单 / 表格 / 描述一起变',
     github: 'https://github.com/JayTam/antd-ms',
     footer: 'Copyright © 2025 JayTam',
     socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
