@@ -391,16 +391,32 @@
     padding: 6px 8px;
   }
 
-  /* 让 search 筛选表单控件可读，避免被挤成「运…」 */
+  /* query 筛选区：给控件留宽，避免 radio/select 被挤成竖排单字 */
   .ms-table-filter,
-  .ms-search-form,
+  .ms-query-form,
   .ant-form {
+    .ant-form-item {
+      margin-bottom: 8px;
+    }
+
     .ant-select,
     .ant-input-number,
     .ant-picker,
     .ant-input-affix-wrapper,
     .ant-input {
-      min-width: 140px;
+      min-width: 160px;
+      max-width: 100%;
+    }
+
+    .ant-radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      white-space: normal;
+    }
+
+    .ant-radio-wrapper {
+      white-space: nowrap;
     }
   }
 }

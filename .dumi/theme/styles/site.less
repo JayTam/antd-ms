@@ -205,8 +205,13 @@ html.dumi-theme-antd-root main {
       }
     }
 
+    /* 无分组时 item 是 menu 直接子节点；分组时在 group-list 内。
+       基础项选择器带 `&.ant-menu-inline > .ant-menu-item`（更高 specificity），
+       selected 必须同路径压过，否则顶层激活态背景/字重会被透明底盖掉。 */
+    &.ant-menu-inline > .ant-menu-item.ant-menu-item-selected,
     &.ant-menu-inline > .ant-menu-item-group > .ant-menu-item-group-list > .ant-menu-item.ant-menu-item-selected,
-    .ant-menu-item-selected {
+    &.ant-menu-inline .ant-menu-item-group-list > .ant-menu-item.ant-menu-item-selected,
+    .ant-menu-item.ant-menu-item-selected {
       color: var(--ams-ink) !important;
       background: var(--ams-surface) !important;
       font-weight: 600 !important;

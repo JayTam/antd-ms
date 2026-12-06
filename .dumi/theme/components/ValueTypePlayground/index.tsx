@@ -1,11 +1,11 @@
 import type { MsFormColumns, MsFormColumnType } from '../../../../src/components/MsForm';
 import MsForm from '../../../../src/components/MsForm';
 import MsTable from '../../../../src/components/MsTable';
-import type { MsTableColumns } from '../../../../src/components/MsTable';
+import type { MsTableColumnType, MsTableColumns } from '../../../../src/components/MsTable';
 import MsDescriptions from '../../../../src/components/MsDescriptions';
 import type { MsDescriptionsColumns } from '../../../../src/components/MsDescriptions';
 import moment from 'moment';
-import { useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import './index.less';
 
 /**
@@ -162,11 +162,20 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
   const field = useMemo(() => buildField(valueType), [valueType]);
 
   const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
-  /** 同一热字段开 search，露出 MsTable 筛选区 */
-  const tableColumns = useMemo<MsTableColumns>(
-    () => [{ ...field, search: true } as any],
-    [field],
-  );
+  /**
+   * 与组件库一致：同一列配置驱动表格展示 + 筛选表单。
+   * - filterType 走 MsTable 默认 query
+   * - 选择类默认 onChange 即搜（不要关 submitInQueryWhenChange）
+   * - 不把 Form 的 initialValue 带进表格筛选，否则一进页就被预筛成一行
+   */
+  const tableColumns = useMemo<MsTableColumns>(() => {
+    const { initialValue: _omitInitial, ...columnField } = field;
+    const hot: MsTableColumnType = {
+      ...columnField,
+      search: true,
+    };
+    return [hot];
+  }, [field]);
   /** 同一热字段开 editable，露出 Descriptions 行内编辑 */
   const descColumns = useMemo<MsDescriptionsColumns>(
     () => [
@@ -179,14 +188,42 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
     [field, valueType],
   );
 
-  const tableRequest = async () => ({
-    data: {
-      list: TABLE_ROWS,
-      pageNo: 1,
-      pageSize: 5,
-      total: TABLE_ROWS.length,
+  /** 按 MsTable 约定吃筛选参数，客户端过滤演示数据 */
+  const tableRequest = useCallback(
+    async (params: Record<string, any> = {}) => {
+      const key = String(field.dataIndex);
+      const raw = params[key];
+      const list = TABLE_ROWS.filter((row) => {
+        if (raw === undefined || raw === null || raw === '') return true;
+        const cell = (row as Record<string, unknown>)[key];
+        if (valueType === 'text') {
+          return String(cell ?? '')
+            .toLowerCase()
+            .includes(String(raw).toLowerCase());
+        }
+        if (valueType === 'digit') {
+          return Number(cell) === Number(raw);
+        }
+        if (valueType === 'date') {
+          const want = moment.isMoment(raw) ? raw.format('YYYY-MM-DD') : String(raw).slice(0, 10);
+          return String(cell).slice(0, 10) === want;
+        }
+        return String(cell) === String(raw);
+      });
+      const pageSize = Number(params.pageSize) || 5;
+      const pageNo = Number(params.pageNo) || 1;
+      const start = (pageNo - 1) * pageSize;
+      return {
+        data: {
+          list: list.slice(start, start + pageSize),
+          pageNo,
+          pageSize,
+          total: list.length,
+        },
+      };
     },
-  });
+    [field.dataIndex, valueType],
+  );
 
   const title = String(field.title);
   const dataIndex = String(field.dataIndex);
@@ -354,7 +391,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <article className="ams-surface">
                 <header className="ams-surface-head">
                   <span>Table</span>
-                  <em>search → 带标签筛选表单</em>
+                  <em>columns.search → query 筛选（组件库默认）</em>
                 </header>
                 <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsTable
@@ -363,11 +400,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                     syncToUrl={false}
                     request={tableRequest}
                     columns={tableColumns}
-                    search={{
-                      filterType: 'search',
-                      searchText: '查询',
-                      resetText: '重置',
-                    }}
+                    // 不覆盖 filterType，走 MsTable 默认 query（选择类 onChange 即搜）
                     pagination={{ pageSize: 5 }}
                     toolbar={{
                       reload: true,
