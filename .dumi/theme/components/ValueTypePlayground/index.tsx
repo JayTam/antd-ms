@@ -162,8 +162,31 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
   const field = useMemo(() => buildField(valueType), [valueType]);
 
   const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
-  const tableColumns = useMemo<MsTableColumns>(() => [field as any], [field]);
-  const descColumns = useMemo<MsDescriptionsColumns>(() => [field], [field]);
+  /** 同一热字段开 search，露出 MsTable 筛选区 */
+  const tableColumns = useMemo<MsTableColumns>(
+    () => [{ ...field, search: true } as any],
+    [field],
+  );
+  /** 同一热字段开 editable，露出 Descriptions 行内编辑 */
+  const descColumns = useMemo<MsDescriptionsColumns>(
+    () => [
+      {
+        ...field,
+        editable: true,
+        copyable: valueType === 'text',
+      },
+    ],
+    [field, valueType],
+  );
+
+  const tableRequest = async () => ({
+    data: {
+      list: TABLE_ROWS,
+      pageNo: 1,
+      pageSize: 5,
+      total: TABLE_ROWS.length,
+    },
+  });
 
   const title = String(field.title);
   const dataIndex = String(field.dataIndex);
@@ -331,24 +354,24 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <article className="ams-surface">
                 <header className="ams-surface-head">
                   <span>Table</span>
-                  <em>列表读展示</em>
+                  <em>columns.search → 筛选</em>
                 </header>
                 <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsTable
                     key={`table-${valueType}`}
                     noCard
-                    search={false}
-                    pagination={false}
+                    syncToUrl={false}
+                    request={tableRequest}
+                    columns={tableColumns}
+                    pagination={{ pageSize: 5 }}
                     toolbar={{
-                      reload: false,
+                      reload: true,
                       size: false,
                       setting: false,
                       fullScreen: false,
                       exporting: false,
                     }}
                     rowKey="id"
-                    dataSource={TABLE_ROWS}
-                    columns={tableColumns}
                   />
                 </div>
               </article>
@@ -356,7 +379,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <article className="ams-surface">
                 <header className="ams-surface-head">
                   <span>Descriptions</span>
-                  <em>详情只读</em>
+                  <em>editable → 编辑弹窗</em>
                 </header>
                 <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsDescriptions
@@ -366,6 +389,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                     columns={descColumns}
                     initialValues={TABLE_ROWS[0]}
                     valuesNormal
+                    onFinish={async () => undefined}
                   />
                 </div>
               </article>
