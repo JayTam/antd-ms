@@ -3,6 +3,8 @@
   --ams-ink: #0f1c2a;
   --ams-mute: #5b6b7c;
   --ams-line: rgba(15, 28, 42, 0.08);
+  /* 左右同高：各自固定，互不 stretch，切换也不抖 */
+  --ams-pane-height: 670px;
 
   position: relative;
   z-index: 1;
@@ -81,8 +83,7 @@
 }
 
 .ams-source {
-  /* 固定高度：切换 valueType 时左侧几何尺寸恒定 */
-  height: 520px;
+  height: var(--ams-pane-height);
   background: #0f1722;
   border-color: rgba(255, 255, 255, 0.06);
   color: #d7e0ea;
@@ -90,8 +91,7 @@
 }
 
 .ams-runtime {
-  /* 独立固定高度：内部滚动消化内容差，不牵动左侧、也不上下抽页面 */
-  height: 670px;
+  height: var(--ams-pane-height);
   align-self: start;
   overflow: hidden;
 }
@@ -299,8 +299,7 @@
   position: relative;
   display: grid;
   place-items: center;
-  /* 跟左侧同高，不跟右侧跑 */
-  height: 520px;
+  height: var(--ams-pane-height);
   align-self: start;
 }
 
@@ -529,6 +528,10 @@
 }
 
 @media only screen and (max-width: 900px) {
+  .ams-playground-section {
+    --ams-pane-height: auto;
+  }
+
   .ams-dual {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -541,6 +544,7 @@
     height: auto;
     max-height: none;
     min-height: 0;
+    contain: none;
   }
 
   .ams-bridge {
