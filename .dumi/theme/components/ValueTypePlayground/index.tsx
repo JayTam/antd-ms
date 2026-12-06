@@ -164,13 +164,30 @@ function ExtraLine({ kind }: { kind: ExtraKind }) {
   );
 }
 
-export default function ValueTypePlayground() {
+type Props = {
+  /** 嵌入首屏时隐藏独立标题，避免与品牌文案抢戏 */
+  embedded?: boolean;
+};
+
+export default function ValueTypePlayground({ embedded = false }: Props) {
   const [valueType, setValueType] = useState<DemoValueType>('select');
   const [pickerOpen, setPickerOpen] = useState(false);
   const [pulse, setPulse] = useState(false);
 
   const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
-  const columns = useMemo<MsFormColumns>(() => [buildColumn(valueType)], [valueType]);
+  const columns = useMemo<MsFormColumns>(
+    () => [
+      {
+        title: '业务线',
+        dataIndex: 'biz',
+        valueType: 'select',
+        valueEnum: { mid: '中台', ops: '运营', finance: '财务' },
+        initialValue: 'mid',
+      },
+      buildColumn(valueType),
+    ],
+    [valueType],
+  );
   const column = buildColumn(valueType);
   const title = String(column.title);
   const dataIndex = String(column.dataIndex);
@@ -185,13 +202,24 @@ export default function ValueTypePlayground() {
   };
 
   return (
-    <section className="ams-playground-section" aria-label="valueType 交互演示">
-      <div className="ams-playground-intro">
-        <h2>试试 valueType</h2>
-        <p>
-          左侧改配置，右侧用真实 <code>MsForm</code> 立刻长出对应控件 —— 不是示意图。
-        </p>
-      </div>
+    <section
+      className={embedded ? 'ams-playground-section is-embedded' : 'ams-playground-section'}
+      aria-label="valueType 交互演示"
+    >
+      {!embedded ? (
+        <div className="ams-playground-intro">
+          <h2>试试 valueType</h2>
+          <p>
+            左侧改配置，右侧用真实 <code>MsForm</code> 立刻长出对应控件。
+          </p>
+        </div>
+      ) : (
+        <div className="ams-stage-label">
+          <span>Live Stage</span>
+          <span className="ams-stage-divider" aria-hidden="true" />
+          <span>schema → MsForm</span>
+        </div>
+      )}
 
       <div className="ams-playground">
         <div className="ams-dual">
@@ -311,7 +339,7 @@ export default function ValueTypePlayground() {
         </div>
 
         <div className="ams-quick" role="group" aria-label="快捷切换 valueType">
-          <span className="ams-quick-label">快捷切换</span>
+          <span className="ams-quick-label">valueType</span>
           {VALUE_TYPE_OPTIONS.map((item) => (
             <button
               key={item.type}

@@ -12,19 +12,18 @@ import React, { useContext, useEffect, useMemo, type FC } from 'react';
 
 import GlobalStyles from 'dumi-theme-antd/dist/common/GlobalStyles';
 import useLocaleValue from 'dumi-theme-antd/dist/hooks/useLocaleValue';
-import Homepage from 'dumi-theme-antd/dist/layouts/HomePageLayout';
 import SidebarLayout from 'dumi-theme-antd/dist/layouts/SidebarLayout';
 import Footer from 'dumi/theme/slots/Footer';
 import Header from 'dumi/theme/slots/Header';
 import SiteContext from 'dumi/theme/slots/SiteContext';
 import 'dumi-theme-antd/dist/static/style';
 
-import ValueTypePlayground from '../../components/ValueTypePlayground';
+import CustomHomePage from '../CustomHomePage';
 
 /**
- * 覆盖主题 DocLayout：首页强制渲染 HomePageLayout（忽略 index.md outlet），
- * 否则 themeConfig.features / actions 不会出现。
- * 在主题首页下方追加真实 MsForm 的 valueType 交互演示。
+ * 覆盖主题 DocLayout：
+ * - 文档页仍用主题 SidebarLayout
+ * - 首页用 CustomHomePage（品牌首屏 + 真实 MsForm 双屏），不再拼默认 HomePageLayout
  */
 const DocLayout: FC = () => {
   const locale = useLocale();
@@ -42,8 +41,7 @@ const DocLayout: FC = () => {
     if (isHome) {
       return (
         <>
-          <Homepage />
-          <ValueTypePlayground />
+          <CustomHomePage />
           <Footer />
         </>
       );

@@ -45,27 +45,19 @@ export default defineConfig({
     features: [
       {
         title: '配置驱动',
-        details: '用 columns / valueType 描述字段，少写样板代码',
+        details: 'columns / valueType 描述字段，少写样板代码',
       },
       {
         title: '中台场景',
-        details: '表格、筛选、表单、字段从真实中后台场景提炼',
+        details: '表格、筛选、表单从真实业务提炼',
       },
       {
         title: 'Ant Design 同源',
-        details: '基于 Ant Design 二次封装，可无缝接入现有 antd 项目',
-      },
-      {
-        title: '体验一致',
-        details: '预设样式和行为，保证产品体验的一致性',
-      },
-      {
-        title: '内置全文搜索',
-        details: '无需 Algolia，内网环境也能流畅搜索文档',
+        details: '无缝接入现有 antd 项目与主题',
       },
       {
         title: 'TypeScript',
-        details: '使用 TypeScript 开发，提供完整的类型定义',
+        details: '完整类型定义与智能提示',
       },
     ],
     docVersions: {
