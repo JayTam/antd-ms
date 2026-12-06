@@ -237,12 +237,17 @@ html.dumi-theme-antd-root main {
 
 /* ---------- 正文：只作用文档 Content，避开首页 .ams-surface ---------- */
 .dumi-theme-antd-root {
-  main > .ant-row > .ant-col article:not(.ams-surface) {
-    padding-top: 28px !important;
+  /* 主题 articleWrapper 默认 padding-top:0，标题会贴顶栏；
+     选择器不依赖 .ant-row（主题布局可能直接 main > .ant-col） */
+  main article:not(.ams-surface),
+  main .ant-col article:not(.ams-surface) {
+    padding-top: 40px !important;
   }
 
-  main > .ant-row > .ant-col article:not(.ams-surface) > .ant-typography,
-  main > .ant-row > .ant-col article:not(.ams-surface) > h1.ant-typography {
+  main article:not(.ams-surface) > .ant-typography,
+  main article:not(.ams-surface) > h1.ant-typography,
+  main .ant-col article:not(.ams-surface) > .ant-typography,
+  main .ant-col article:not(.ams-surface) > h1.ant-typography {
     margin-top: 0 !important;
     margin-bottom: 12px !important;
     font-size: 36px !important;
