@@ -1,0 +1,137 @@
+.ams-footer {
+  --ams-blue: #006eff;
+  --ams-ink: #0f1c2a;
+  --ams-mute: #5b6b7c;
+  --ams-line: rgba(15, 28, 42, 0.1);
+
+  position: relative;
+  overflow: clip;
+  margin-top: 0;
+  color: var(--ams-ink);
+  font-family: AliPuHui, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  background: #eef3f9;
+  border-top: 1px solid rgba(15, 28, 42, 0.06);
+}
+
+.ams-footer-wash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(50% 80% at 8% 0%, rgba(0, 110, 255, 0.1), transparent 60%),
+    radial-gradient(40% 60% at 100% 100%, rgba(20, 184, 198, 0.08), transparent 55%);
+}
+
+.ams-footer-shell {
+  position: relative;
+  z-index: 1;
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 48px 0 28px;
+}
+
+.ams-footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(140px, 0.55fr));
+  gap: 36px 40px;
+  justify-content: space-between;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--ams-line);
+}
+
+.ams-footer-eyebrow {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--ams-blue);
+  font-weight: 700;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.ams-footer-brand {
+  strong {
+    display: block;
+    margin: 0 0 10px;
+    font-size: 22px;
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    color: var(--ams-ink);
+  }
+
+  > p:last-child {
+    margin: 0;
+    max-width: 28em;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--ams-mute);
+  }
+}
+
+.ams-footer-nav-title {
+  margin: 0 0 14px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7a8a9b;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.ams-footer-nav {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+
+  a {
+    color: var(--ams-ink);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: var(--ams-blue);
+    }
+  }
+}
+
+.ams-footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+  padding-top: 18px;
+  font-size: 12.5px;
+  color: var(--ams-mute);
+}
+
+.ams-footer-meta {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7a8a9b;
+}
+
+/* 盖掉主题 rc-footer 默认的硬阴影带（若仍被注入） */
+.ams-footer + .rc-footer,
+.rc-footer:has(+ .ams-footer) {
+  display: none;
+}
+
+@media only screen and (max-width: 900px) {
+  .ams-footer-shell {
+    width: calc(100% - 32px);
+    padding: 40px 0 24px;
+  }
+
+  .ams-footer-main {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

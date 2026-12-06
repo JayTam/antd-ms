@@ -14,9 +14,9 @@ export default defineConfig({
     name: '',
     logo: '/svgs/logo.svg',
     title: 'Antd-MS',
-    description: '让中台开发更简单 —— 基于 Ant Design 二次封装的 React 业务组件库',
+    description: '改一行 valueType，同一字段在表单 / 表格 / 描述里一起变',
     github: 'https://github.com/JayTam/antd-ms',
-    footer: 'Copyright © 2025 JayTam',
+    footer: 'Copyright © 2026 JayTam',
     socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
     // 组件侧栏分组默认展开，避免全部折叠
     sidebarGroupModePath: true,
@@ -44,28 +44,20 @@ export default defineConfig({
     ],
     features: [
       {
-        title: '快速开发',
-        details: '中后台业务场景提炼，让开发更快速',
+        title: '配置驱动',
+        details: 'columns / valueType 描述字段，少写样板代码',
       },
       {
-        title: 'Ant Design',
-        details: '在 Ant Design 基础上封装，无缝对接 antd 项目',
+        title: '中台场景',
+        details: '表格、筛选、表单从真实业务提炼',
       },
       {
-        title: '配置化',
-        details: '用配置驱动业务开发，少写代码，少出 Bug',
-      },
-      {
-        title: '体验一致',
-        details: '预设样式和行为，保证产品体验的一致性',
-      },
-      {
-        title: '内置全文搜索',
-        details: '无需 Algolia，内网环境也能流畅搜索文档',
+        title: 'Ant Design 同源',
+        details: '无缝接入现有 antd 项目与主题',
       },
       {
         title: 'TypeScript',
-        details: '使用 TypeScript 开发，提供完整的类型定义',
+        details: '完整类型定义与智能提示',
       },
     ],
     docVersions: {

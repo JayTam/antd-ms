@@ -1,0 +1,421 @@
+import type { MsFormColumns, MsFormColumnType } from '../../../../src/components/MsForm';
+import MsForm from '../../../../src/components/MsForm';
+import MsTable from '../../../../src/components/MsTable';
+import type { MsTableColumns } from '../../../../src/components/MsTable';
+import MsDescriptions from '../../../../src/components/MsDescriptions';
+import type { MsDescriptionsColumns } from '../../../../src/components/MsDescriptions';
+import moment from 'moment';
+import { useMemo, useState } from 'react';
+import './index.less';
+
+/**
+ * 交互原则（必须可预期）：
+ * 1. 左侧只改一个 valueType
+ * 2. 右侧三端始终渲染「同一个字段」
+ * 3. 切类型时，字段标题 / 控件形态 / 读展示一起变，并有高亮提示
+ */
+
+export type DemoValueType = 'select' | 'digit' | 'date' | 'radio' | 'text';
+
+type ExtraKind = 'valueEnum' | 'suffix';
+
+type TypeMeta = {
+  type: DemoValueType;
+  label: string;
+  /** 一句话告诉用户：这次右侧会变成什么 */
+  expect: string;
+  extra?: ExtraKind;
+};
+
+const STATUS_ENUM = {
+  running: { text: '运行中', status: 'success' },
+  starting: { text: '启动中', status: 'processing' },
+  fail: { text: '启动失败', status: 'error' },
+};
+
+const VALUE_TYPE_OPTIONS: TypeMeta[] = [
+  {
+    type: 'select',
+    label: 'select',
+    expect: '表单变下拉；表格 / 描述出现状态色点',
+    extra: 'valueEnum',
+  },
+  {
+    type: 'digit',
+    label: 'digit',
+    expect: '表单变数字步进（带 GB）；描述显示 100 GB',
+    extra: 'suffix',
+  },
+  {
+    type: 'date',
+    label: 'date',
+    expect: '表单变日期选择；表格 / 描述显示日期',
+  },
+  {
+    type: 'radio',
+    label: 'radio',
+    expect: '表单变单选按钮；表格 / 描述仍显示状态文案',
+    extra: 'valueEnum',
+  },
+  {
+    type: 'text',
+    label: 'text',
+    expect: '表单变单行输入；描述可复制',
+  },
+];
+
+function buildField(valueType: DemoValueType): MsFormColumnType {
+  switch (valueType) {
+    case 'select':
+      return {
+        title: '运行状态',
+        dataIndex: 'status',
+        valueType: 'select',
+        valueEnum: STATUS_ENUM,
+        initialValue: 'running',
+      };
+    case 'radio':
+      return {
+        title: '运行状态',
+        dataIndex: 'status',
+        valueType: 'radio',
+        valueEnum: STATUS_ENUM,
+        initialValue: 'running',
+      };
+    case 'digit':
+      return {
+        title: '存储容量',
+        dataIndex: 'storage',
+        valueType: 'digit',
+        initialValue: 100,
+        fieldProps: { min: 0, suffixRender: 'GB' },
+      };
+    case 'date':
+      return {
+        title: '到期日',
+        dataIndex: 'expireAt',
+        valueType: 'date',
+        initialValue: moment('2026-12-31'),
+      };
+    case 'text':
+    default:
+      return {
+        title: '业务标签',
+        dataIndex: 'label',
+        valueType: 'text',
+        initialValue: '星云中台',
+        copyable: true,
+      };
+  }
+}
+
+/** 表格也只渲染热字段，与 Form / Descriptions 对齐 */
+const TABLE_ROWS = [
+  {
+    id: 1,
+    status: 'running',
+    storage: 100,
+    expireAt: '2026-12-31',
+    label: '星云中台',
+  },
+  {
+    id: 2,
+    status: 'starting',
+    storage: 200,
+    expireAt: '2027-03-15',
+    label: '运营看板',
+  },
+  {
+    id: 3,
+    status: 'fail',
+    storage: 40,
+    expireAt: '2026-06-01',
+    label: '财务对账',
+  },
+];
+
+function ExtraLine({ kind }: { kind: ExtraKind }) {
+  if (kind === 'valueEnum') {
+    return (
+      <>
+        <span className="ams-p">valueEnum</span>: statusEnum,
+      </>
+    );
+  }
+  return (
+    <>
+      <span className="ams-p">fieldProps</span>: {'{'} suffixRender: <span className="ams-s">'GB'</span> {'}'},
+    </>
+  );
+}
+
+type Props = {
+  embedded?: boolean;
+};
+
+export default function ValueTypePlayground({ embedded = false }: Props) {
+  const [valueType, setValueType] = useState<DemoValueType>('select');
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [pulse, setPulse] = useState(false);
+
+  const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
+  const field = useMemo(() => buildField(valueType), [valueType]);
+
+  const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
+  /** 同一热字段开 search，露出 MsTable 筛选区 */
+  const tableColumns = useMemo<MsTableColumns>(
+    () => [{ ...field, search: true } as any],
+    [field],
+  );
+  /** 同一热字段开 editable，露出 Descriptions 行内编辑 */
+  const descColumns = useMemo<MsDescriptionsColumns>(
+    () => [
+      {
+        ...field,
+        editable: true,
+        copyable: valueType === 'text',
+      },
+    ],
+    [field, valueType],
+  );
+
+  const tableRequest = async () => ({
+    data: {
+      list: TABLE_ROWS,
+      pageNo: 1,
+      pageSize: 5,
+      total: TABLE_ROWS.length,
+    },
+  });
+
+  const title = String(field.title);
+  const dataIndex = String(field.dataIndex);
+  const closeLine = meta.extra ? 7 : 6;
+  const endLine = meta.extra ? 8 : 7;
+
+  const handleSelect = (next: DemoValueType) => {
+    if (next === valueType) return;
+    setValueType(next);
+    setPickerOpen(false);
+    setPulse(false);
+    requestAnimationFrame(() => setPulse(true));
+  };
+
+  return (
+    <section
+      className={embedded ? 'ams-playground-section is-embedded' : 'ams-playground-section'}
+      aria-label="valueType 交互演示"
+    >
+      {!embedded ? (
+        <div className="ams-playground-intro">
+          <h2>试试 valueType</h2>
+          <p>左侧改一行，右侧 Form / Table / Descriptions 渲染同一个字段。</p>
+        </div>
+      ) : (
+        <div className="ams-stage-label">
+          <span>Live Stage</span>
+          <span className="ams-stage-divider" aria-hidden="true" />
+          <span>改 valueType → 三端同一字段变</span>
+        </div>
+      )}
+
+      <div className="ams-playground">
+        <div className="ams-dual">
+          <section className="ams-pane ams-source" aria-label="配置侧">
+            <div className="ams-pane-bar">
+              <span className="ams-traffic" aria-hidden="true" />
+              <span className="ams-traffic" aria-hidden="true" />
+              <span className="ams-traffic" aria-hidden="true" />
+              <em>columns.ts · 只改这一列</em>
+            </div>
+
+            <div className="ams-code">
+              <div className="ams-line">
+                <span className="ams-n">1</span>
+                <span>
+                  <span className="ams-k">export const</span> columns = [
+                </span>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">2</span>
+                <span>{'  {'}</span>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">3</span>
+                <span>
+                  {'    '}
+                  <span className="ams-p">title</span>: <span className="ams-s">'{title}'</span>,
+                </span>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">4</span>
+                <span>
+                  {'    '}
+                  <span className="ams-p">dataIndex</span>: <span className="ams-s">'{dataIndex}'</span>,
+                </span>
+              </div>
+              <div className="ams-line ams-hot">
+                <span className="ams-n">5</span>
+                <span className="ams-hot-row">
+                  {'    '}
+                  <span className="ams-p">valueType</span>:{' '}
+                  <span className="ams-token">
+                    <span className="ams-s">'</span>
+                    <button
+                      type="button"
+                      className="ams-type-btn"
+                      aria-haspopup="listbox"
+                      aria-expanded={pickerOpen}
+                      aria-controls="ams-type-list"
+                      onClick={() => setPickerOpen((open) => !open)}
+                    >
+                      {valueType}
+                    </button>
+                    <span className="ams-s">'</span>
+                  </span>
+                  ,
+                </span>
+              </div>
+              {meta.extra ? (
+                <div className="ams-line">
+                  <span className="ams-n">6</span>
+                  <span>
+                    {'    '}
+                    <ExtraLine kind={meta.extra} />
+                  </span>
+                </div>
+              ) : null}
+              <div className="ams-line">
+                <span className="ams-n">{closeLine}</span>
+                <span>{'  },'}</span>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">{endLine}</span>
+                <span>]</span>
+              </div>
+            </div>
+
+            {pickerOpen ? (
+              <div className="ams-picker" id="ams-type-list" role="listbox" aria-label="选择 valueType">
+                {VALUE_TYPE_OPTIONS.map((item) => (
+                  <button
+                    key={item.type}
+                    type="button"
+                    role="option"
+                    aria-selected={item.type === valueType}
+                    className={item.type === valueType ? 'ams-opt is-active' : 'ams-opt'}
+                    onClick={() => handleSelect(item.type)}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+            ) : null}
+          </section>
+
+          <div className="ams-bridge" aria-hidden="true">
+            <span className="ams-rail" />
+            <span className={`ams-orb${pulse ? ' is-pulse' : ''}`} />
+          </div>
+
+          <section
+            className={`ams-pane ams-runtime${pulse ? ' is-pulse' : ''}`}
+            aria-label="运行侧：同一字段三端渲染"
+          >
+            <div className={`ams-sync-banner${pulse ? ' is-pulse' : ''}`}>
+              <div className="ams-sync-main">
+                <span className="ams-sync-kicker">右侧正在渲染同一字段</span>
+                <strong>
+                  {title}
+                  <span className="ams-sync-sep">·</span>
+                  <code>valueType = {valueType}</code>
+                </strong>
+              </div>
+              <p className="ams-sync-expect">{meta.expect}</p>
+            </div>
+
+            <div className="ams-surfaces ams-surfaces-stack">
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Form</span>
+                  <em>可编辑</em>
+                </header>
+                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                  <MsForm
+                    key={`form-${valueType}`}
+                    noCard
+                    valuesNormal
+                    columns={formColumns}
+                    submitter={{ render: null }}
+                  />
+                </div>
+              </article>
+
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Table</span>
+                  <em>search → 带标签筛选表单</em>
+                </header>
+                <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                  <MsTable
+                    key={`table-${valueType}`}
+                    noCard
+                    syncToUrl={false}
+                    request={tableRequest}
+                    columns={tableColumns}
+                    search={{
+                      filterType: 'search',
+                      searchText: '查询',
+                      resetText: '重置',
+                    }}
+                    pagination={{ pageSize: 5 }}
+                    toolbar={{
+                      reload: true,
+                      size: false,
+                      setting: false,
+                      fullScreen: false,
+                      exporting: false,
+                    }}
+                    rowKey="id"
+                  />
+                </div>
+              </article>
+
+              <article className="ams-surface">
+                <header className="ams-surface-head">
+                  <span>Descriptions</span>
+                  <em>editable → 编辑弹窗</em>
+                </header>
+                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                  <MsDescriptions
+                    key={`desc-${valueType}`}
+                    noCard
+                    column={1}
+                    columns={descColumns}
+                    initialValues={TABLE_ROWS[0]}
+                    valuesNormal
+                    onFinish={async () => undefined}
+                  />
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <div className="ams-quick" role="group" aria-label="快捷切换 valueType">
+          <span className="ams-quick-label">切换 valueType</span>
+          {VALUE_TYPE_OPTIONS.map((item) => (
+            <button
+              key={item.type}
+              type="button"
+              className={item.type === valueType ? 'ams-chip is-active' : 'ams-chip'}
+              onClick={() => handleSelect(item.type)}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
