@@ -8,28 +8,6 @@ hero:
       link: /guide/install
     - text: GitHub
       link: https://github.com/JayTam/antd-ms
-features:
-  - title: 快速开发
-    emoji: 🚀
-    description: 中后台业务场景提炼，让开发更快速
-
-  - title: Ant Design
-    emoji: 💎
-    description: 在 Ant Design基础上进行的封装，无缝对接 antd 项目
-
-  - title: 配置化
-    emoji: ⚡
-    description: 用配置驱动业务开发，少写代码，少出Bug
-
-  - title: 体验一致
-    emoji: 🎨
-    description: 预设样式和行为，保证产品体验的一致性
-
-  - title: 内置全文搜索
-    emoji: 🔍
-    description: 没有集成 Algolia 外部服务，内网环境流畅使用文档搜索
-
-  - title: TypeScript
-    emoji: 🌈
-    description: 使用TypeScript开发，提供完整的类型定义文件
 ---
+
+<!-- 首页特性与 CTA 由 .dumirc.ts 中 dumi-theme-antd 的 themeConfig.features / actions 提供 -->

@@ -46,9 +46,9 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "start": "dumi dev",
+    "start": "NODE_OPTIONS=--max-old-space-size=8192 dumi dev",
     "build": "father build",
-    "build:docs": "dumi build",
+    "build:docs": "NODE_OPTIONS=--max-old-space-size=8192 dumi build",
     "commit": "cz",
     "llms": "tsx ./scripts/llms.ts",
     "lint": "pnpm run lint:type && pnpm run lint:eslint && pnpm run lint:prettier",
@@ -124,10 +124,12 @@
     "@types/react-resizable": "^3.0.3",
     "@types/testing-library__jest-dom": "^5.14.5",
     "@umijs/fabric": "^4.0.1",
+    "antd5": "npm:antd@5.29.3",
     "chalk": "4",
     "cross-env": "^7",
     "cz-conventional-changelog": "^3.3.0",
     "dumi": "^2.4.20",
+    "dumi-theme-antd": "0.4.4",
     "father": "^4.1.3",
     "fs-extra": "^11.2.0",
     "glob": "^10.3.3",
@@ -151,5 +153,19 @@
     "react": ">=16.9.0",
     "react-dom": ">=16.9.0",
     "react-router-dom": "^6.30.0"
+  },
+  "pnpm": {
+    "packageExtensions": {
+      "dumi-theme-antd": {
+        "dependencies": {
+          "antd": "^5.17.0"
+        }
+      }
+    },
+    "peerDependencyRules": {
+      "allowedVersions": {
+        "antd": ">=4"
+      }
+    }
   }
 }
