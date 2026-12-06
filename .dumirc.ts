@@ -1,4 +1,5 @@
 import { defineConfig } from 'dumi';
+import { defineThemeConfig } from 'dumi-theme-antd/dist/defineThemeConfig';
 import MonacoWebpackPlugin from 'monaco-editor-webpack-plugin';
 
 import remarkMeta from './.dumi/remarkMeta';
@@ -8,10 +9,17 @@ export default defineConfig({
   outputPath: 'dist',
   hash: true,
   title: 'Antd-MS 让中台开发更简单的组件库',
-  themeConfig: {
+  themeConfig: defineThemeConfig({
+    // logo.svg 已含「Antd-MS」字标，不再重复 name，避免顶栏双品牌
+    name: '',
     logo: '/svgs/logo.svg',
+    title: 'Antd-MS',
+    description: '让中台开发更简单 —— 基于 Ant Design 二次封装的 React 业务组件库',
+    github: 'https://github.com/JayTam/antd-ms',
     footer: 'Copyright © 2025 JayTam',
     socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
+    // 组件侧栏分组默认展开，避免全部折叠
+    sidebarGroupModePath: true,
     nav: [
       {
         title: '设计',
@@ -30,11 +38,56 @@ export default defineConfig({
         link: '/fields',
       },
     ],
+    actions: [
+      { type: 'primary', text: '立即上手', link: '/guide/install' },
+      { text: 'GitHub', link: 'https://github.com/JayTam/antd-ms' },
+    ],
+    features: [
+      {
+        title: '快速开发',
+        details: '中后台业务场景提炼，让开发更快速',
+      },
+      {
+        title: 'Ant Design',
+        details: '在 Ant Design 基础上封装，无缝对接 antd 项目',
+      },
+      {
+        title: '配置化',
+        details: '用配置驱动业务开发，少写代码，少出 Bug',
+      },
+      {
+        title: '体验一致',
+        details: '预设样式和行为，保证产品体验的一致性',
+      },
+      {
+        title: '内置全文搜索',
+        details: '无需 Algolia，内网环境也能流畅搜索文档',
+      },
+      {
+        title: 'TypeScript',
+        details: '使用 TypeScript 开发，提供完整的类型定义',
+      },
+    ],
+    docVersions: {
+      '2.25.0': '',
+    },
+    rtl: false,
     showLineNum: true,
+    // 组件库 demo 仍基于 antd4，关闭站点暗色切换避免 demo 观感错乱
     prefersColor: {
+      default: 'light',
       switch: false,
     },
-  },
+    bannerConfig: {
+      showBanner: false,
+    },
+    theme: {
+      token: {
+        colorPrimary: '#006EFF',
+        fontSize: 14,
+      },
+    },
+  }),
   routes: [
     {
       path: '/guide/changelog',
@@ -66,6 +119,30 @@ export default defineConfig({
       .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'))
       .set('@jaytam/ms-flow', path.resolve(__dirname, 'packages/ms-flow/src'))
       .set('@jaytam/ms-gantt', path.resolve(__dirname, 'packages/ms-gantt/src'));
+
+    // dumi-theme-antd 需要 antd@5，库与 demo 仍用 antd@4。
+    // 按 issuer/context 把主题相关的 `antd` 解析到 devDependency `antd5`（npm:antd@5）。
+    const themeAntdIssuers =
+      /dumi-theme-antd|antd-token-previewer|@ant-design\/cssinjs|@emotion\/(react|css|server)/;
+    memo.plugin('antd5-for-dumi-theme').use(
+      class Antd5ForDumiThemePlugin {
+        apply(compiler: any) {
+          compiler.hooks.normalModuleFactory.tap('Antd5ForDumiThemePlugin', (nmf: any) => {
+            nmf.hooks.beforeResolve.tap('Antd5ForDumiThemePlugin', (resolveData: any) => {
+              if (!resolveData?.request) return;
+              const req: string = resolveData.request;
+              if (req !== 'antd' && !req.startsWith('antd/')) return;
+              const issuer = resolveData.contextInfo?.issuer || '';
+              const context = resolveData.context || '';
+              if (themeAntdIssuers.test(issuer) || themeAntdIssuers.test(context)) {
+                resolveData.request = req.replace(/^antd(?=\/|$)/, 'antd5');
+              }
+            });
+          });
+        }
+      },
+    );
+
     memo.plugin('monaco-editor-webpack-plugin').use(new MonacoWebpackPlugin());
     return memo;
   },
@@ -75,14 +152,6 @@ export default defineConfig({
   jsMinifier: 'swc',
   // 浏览器 target 提到 chrome87（BigInt 起支持）。
   targets: { chrome: 87 },
-  theme: {
-    // dumi 主题
-    '@s-content-width': 'calc(100% - 10px)',
-    '@s-sidebar-width': '240px',
-    // antd 主题配置项，不影响组件样式
-    '@primary-color': '#106FFB',
-    '@font-size-base': '12px',
-  },
   extraRemarkPlugins: [remarkMeta],
   analytics: {
     baidu: 'c142383941f0739d8e20e13e26b03bb2',
