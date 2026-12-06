@@ -109,11 +109,10 @@ function buildField(valueType: DemoValueType): MsFormColumnType {
   }
 }
 
-/** 每行只变「热字段」，名称列固定方便对照 */
+/** 表格也只渲染热字段，与 Form / Descriptions 对齐 */
 const TABLE_ROWS = [
   {
     id: 1,
-    name: 'ECS-01',
     status: 'running',
     storage: 100,
     expireAt: '2026-12-31',
@@ -121,7 +120,6 @@ const TABLE_ROWS = [
   },
   {
     id: 2,
-    name: 'ECS-02',
     status: 'starting',
     storage: 200,
     expireAt: '2027-03-15',
@@ -129,7 +127,6 @@ const TABLE_ROWS = [
   },
   {
     id: 3,
-    name: 'ECS-03',
     status: 'fail',
     storage: 40,
     expireAt: '2026-06-01',
@@ -165,13 +162,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
   const field = useMemo(() => buildField(valueType), [valueType]);
 
   const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
-  const tableColumns = useMemo<MsTableColumns>(
-    () => [
-      { title: '实例', dataIndex: 'name', width: 88 },
-      { ...field, width: 160 } as any,
-    ],
-    [field],
-  );
+  const tableColumns = useMemo<MsTableColumns>(() => [field as any], [field]);
   const descColumns = useMemo<MsDescriptionsColumns>(() => [field], [field]);
 
   const title = String(field.title);
