@@ -312,21 +312,70 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span className="ams-s">'</span>,
                 </code>
               </div>
-              {/* 始终保留第 6 行，避免有/无 extra 时整块高度跳动 */}
-              <div className={`ams-line${meta.extra ? '' : ' is-placeholder'}`}>
+              {/* 第 6 行恒定：有 extra 显示配置，否则显示真实的 search */}
+              <div className="ams-line">
                 <span className="ams-n">6</span>
                 <code>
                   {'    '}
-                  {meta.extra ? <ExtraLine kind={meta.extra} /> : <span className="ams-comment">//</span>}
+                  {meta.extra ? (
+                    <ExtraLine kind={meta.extra} />
+                  ) : (
+                    <>
+                      <span className="ams-p">search</span>: <span className="ams-k">true</span>,
+                    </>
+                  )}
                 </code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">7</span>
-                <code>{'  },'}</code>
+                <code>
+                  {'    '}
+                  {meta.extra ? (
+                    <>
+                      <span className="ams-p">search</span>: <span className="ams-k">true</span>,
+                    </>
+                  ) : (
+                    <>
+                      <span className="ams-p">ellipsis</span>: <span className="ams-k">true</span>,
+                    </>
+                  )}
+                </code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">8</span>
+                <code>{'  },'}</code>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">9</span>
                 <code>]</code>
+              </div>
+            </div>
+
+            <div className="ams-source-fill" aria-label="配置说明">
+              <p className="ams-source-fill-label">这一列会同步到</p>
+              <ul className="ams-source-ports">
+                <li>
+                  <span>Form</span>
+                  <em>编辑录入</em>
+                </li>
+                <li>
+                  <span>Table</span>
+                  <em>展示 + query 筛选</em>
+                </li>
+                <li>
+                  <span>Descriptions</span>
+                  <em>详情读写</em>
+                </li>
+              </ul>
+              <div className="ams-source-field">
+                <span className="ams-source-field-k">当前字段</span>
+                <code>
+                  {title}
+                  <span className="ams-source-field-sep">·</span>
+                  {dataIndex}
+                  <span className="ams-source-field-sep">·</span>
+                  {valueType}
+                </code>
               </div>
             </div>
 
