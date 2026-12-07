@@ -186,7 +186,7 @@ export async function findVersionRange(from: Dayjs, to: Dayjs) {
 
 const componentNameList = globSync('src/components/*/', {
   nodir: false,
-  ignore: ['src/components/__deprecated__', 'src/components/NiceModal'],
+  ignore: ['src/components/NiceModal'],
 }).map((fullPath) => path.basename(fullPath.trim()));
 
 const fieldNameList = globSync('src/fields/*/', {

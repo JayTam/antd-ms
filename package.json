@@ -107,8 +107,6 @@
     "@changesets/cli": "^2.31.1",
     "@commitlint/cli": "^17.4.4",
     "@commitlint/config-conventional": "^17.4.4",
-    "@jaytam/ms-flow": "^1.0.0",
-    "@jaytam/ms-gantt": "^1.0.1",
     "@testing-library/jest-dom": "^5",
     "@testing-library/react": "^14",
     "@testing-library/user-event": "^14",

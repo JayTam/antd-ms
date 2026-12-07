@@ -1,4 +1,4 @@
-import { attachPropertiesToComponent } from '../MsDevopsLayout/utils';
+import { attachPropertiesToComponent } from '../../utils/component/attachPropertiesToComponent';
 import MsDropdownButton from './components/Button';
 import MsDropdownBase from './components/Dropdown';
 

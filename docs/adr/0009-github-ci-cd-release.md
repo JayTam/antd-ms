@@ -1,6 +1,6 @@
 # ADR-0009: 发布流程改为 GitHub CI/CD（Changesets + GitHub Actions + Vercel）
 
-- 状态: Accepted
+- 状态: Accepted（2026-12-07 起 `@jaytam/ms-flow` / `@jaytam/ms-gantt` 已从仓库移除，CI/发布拓扑回到 `icons / request-ms / schema-render → antd-ms`；下文「6 包」描述保留为当时基线）
 - 日期: 2026-07-22
 - 决策者: JayTam
 - 关联: ADR-0003（洋葱发布）、ADR-0005（子包独立 SemVer）、ADR-0008（手动发布链路，本 ADR 取代其「短手动」结论并执行候选「CI 自动化」）

@@ -80,9 +80,8 @@ export default () => {
 | 包名 | 说明 |
 | --- | --- |
 | [`@jaytam/icons`](./packages/ms-icons) | 图标库 |
+| [`@jaytam/request-ms`](./packages/ms-request) | 请求库 |
 | [`@jaytam/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
-| [`@jaytam/ms-flow`](./packages/ms-flow) | 流程图组件 |
-| [`@jaytam/ms-gantt`](./packages/ms-gantt) | 甘特图组件 |
 
 ## 🔗 相关链接
 
