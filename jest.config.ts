@@ -19,7 +19,6 @@ export default async () => {
         'src/components/**/*.{ts,js,tsx,jsx}',
         'src/hooks/**/*.{ts,js,tsx,jsx}',
         'src/utils/**/*.{ts,js,tsx,jsx}',
-        '!src/components/__deprecated__/**',
         '!src/components/MsField/components/PartUpload/**',
         '!src/components/MsField/components/DiffEditor/**',
         '!src/components/MsField/components/CodeEditor/**',
@@ -48,10 +47,6 @@ export default async () => {
         '^@jaytam/request-ms/(.*)$': '<rootDir>/packages/ms-request/src/$1',
         '^@jaytam/schema-render$': '<rootDir>/packages/schema-render/src/index.tsx',
         '^@jaytam/schema-render/(.*)$': '<rootDir>/packages/schema-render/src/$1',
-        '^@jaytam/ms-flow$': '<rootDir>/packages/ms-flow/src/index.ts',
-        '^@jaytam/ms-flow/(.*)$': '<rootDir>/packages/ms-flow/src/$1',
-        '^@jaytam/ms-gantt$': '<rootDir>/packages/ms-gantt/src/index.ts',
-        '^@jaytam/ms-gantt/(.*)$': '<rootDir>/packages/ms-gantt/src/$1',
       },
       testPathIgnorePatterns: [
         '/node_modules/',

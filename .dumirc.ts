@@ -114,9 +114,7 @@ export default defineConfig({
     memo.resolve.alias
       .set('@jaytam/icons', path.resolve(__dirname, 'packages/ms-icons/src'))
       .set('@jaytam/request-ms', path.resolve(__dirname, 'packages/ms-request/src'))
-      .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'))
-      .set('@jaytam/ms-flow', path.resolve(__dirname, 'packages/ms-flow/src'))
-      .set('@jaytam/ms-gantt', path.resolve(__dirname, 'packages/ms-gantt/src'));
+      .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
 
     // dumi-theme-antd 需要 antd@5，库与 demo 仍用 antd@4。
     // 按 issuer/context 把主题相关的 `antd` 解析到 devDependency `antd5`（npm:antd@5）。
@@ -144,12 +142,6 @@ export default defineConfig({
     memo.plugin('monaco-editor-webpack-plugin').use(new MonacoWebpackPlugin());
     return memo;
   },
-  // @visactor/vdataset（ms-gantt 的 vtable 传递依赖）产物含 BigInt 字面量。
-  // umi 默认 Terser target 含 es2015，esbuild 在压缩阶段拒转 BigInt 字面量。
-  // 改用 swc 压缩器绕开 Terser 的 target 兼容性检查。
-  jsMinifier: 'swc',
-  // 浏览器 target 提到 chrome87（BigInt 起支持）。
-  targets: { chrome: 87 },
   extraRemarkPlugins: [remarkMeta],
   analytics: {
     baidu: 'c142383941f0739d8e20e13e26b03bb2',

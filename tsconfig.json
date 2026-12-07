@@ -18,11 +18,7 @@
       "@jaytam/request-ms": ["packages/ms-request/src"],
       "@jaytam/request-ms/*": ["packages/ms-request/src/*"],
       "@jaytam/schema-render": ["packages/schema-render/src"],
-      "@jaytam/schema-render/*": ["packages/schema-render/src/*"],
-      "@jaytam/ms-flow": ["packages/ms-flow/src"],
-      "@jaytam/ms-flow/*": ["packages/ms-flow/src/*"],
-      "@jaytam/ms-gantt": ["packages/ms-gantt/src"],
-      "@jaytam/ms-gantt/*": ["packages/ms-gantt/src/*"]
+      "@jaytam/schema-render/*": ["packages/schema-render/src/*"]
     }
   },
   "include": [

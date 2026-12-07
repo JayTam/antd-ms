@@ -1,7 +1,8 @@
 {
   "name": "@jaytam/request-ms",
   "version": "0.0.3",
-  "description": "@jaytam/request-ms 请求库",
+  "description": "@jaytam/request-ms 请求库（已废弃，将在 antd-ms 3.0.0 移除）",
+  "deprecated": "Package @jaytam/request-ms is deprecated and will be removed with @jaytam/antd-ms@3.0.0. Do not adopt for new code; migrate off MsRequest re-exports from @jaytam/antd-ms.",
   "keywords": [
     "request"
   ],

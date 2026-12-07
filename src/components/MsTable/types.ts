@@ -16,7 +16,6 @@ import type { MsActionsProps } from '../MsActions';
 import type { MsBaseFormColumnType, MsFormColumns, MsFormProps } from '../MsForm/types';
 import type { MsTitleProps } from '../MsTitle/types';
 import type { ComponentRequestProps } from '../types';
-import type { MsViewFormTypes } from './components/MsTableFilter/forms/MsTableViewForm/types';
 import type { ColumnStateListType } from './components/MsTableColumnContainer/types';
 
 export type QueryType = {
@@ -299,7 +298,6 @@ export interface MsTableProps<P = object, R = any, D = any>
   columnExport?: MsTableColumnExportType;
   /** 内置属性 */
   _fullscreenRef?: any;
-  viewForm?: MsViewFormTypes;
 }
 
 /**
@@ -358,7 +356,6 @@ export type MsTableSearchType<P, R, D> = {
     | 'query'
     | 'search'
     | 'aggr'
-    | 'view'
     | 'filter'
     | 'query-filter'
     | 'light-query'
