@@ -38,6 +38,10 @@ const localeValues = {
     confirm: '确认操作',
     depreciateTip: '请使用items传入，获得更高性能，此api在未来版本即将废弃',
   },
+  MsDevopsLayout: {
+    expandNav: '展开导航',
+    foldNav: '收起导航',
+  },
   MsPage: {
     pageError:
       "'MsPage 和 MsSubPage 都未设置 request，注意检查当前context所有的 MsPage 和 MsSubPage'",
@@ -107,6 +111,28 @@ const localeValues = {
   MsLayout: {
     errorTip: '抱歉，这块内容可能出现了点意外，你可以选择',
     backHome: '回到首页',
+  },
+  MsViewList: {
+    view: '视图',
+    deleteConfirm: '是否确定删除该视图?',
+    nameTip: '请输入视图名称',
+    lengthTip: '视图名称最多20字符',
+    tipsText: '使用说明',
+    addText: '新增视图',
+    sortText: '视图排序',
+    emptyText: '暂无数据',
+    add: '新建视图',
+    edit: '编辑视图',
+    save: '保存视图',
+    saveAs: '另存为新视图',
+    confirmOverwrite: '确定覆盖视图吗？',
+    tipOverwrite: '当前视图原有的条件会被覆盖',
+    advancedFilter: '高级筛选',
+    foldFilter: '收起筛选',
+    toAdd: '去添加',
+    noCondition: '暂无条件',
+    addCondition: '添加条件',
+    deleteCondition: '删除条件',
   },
   MsVerify: {
     verificationCode: '验证码',

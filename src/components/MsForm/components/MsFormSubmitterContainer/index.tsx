@@ -1,3 +1,4 @@
+import { useDevopsLayoutContext } from '@jaytam/antd-ms/components/MsDevopsLayout/context';
 import { Card, Form, Row, Space } from 'antd';
 import classNames from 'classnames';
 import { isFunction, isNull } from 'lodash-es';
@@ -17,10 +18,16 @@ function MsSubmitterContainer<P, R, D>(props: MsFormProps<P, R, D>) {
   const form = Form.useFormInstance() ?? formInstance;
   // 业务布局上下文
   const msLayoutContext = useMsLayout();
+  // devops布局上下文
+  const devopsLayoutContext = useDevopsLayoutContext();
 
   function calcMenuWidth() {
     if (msLayoutContext.inContext) {
       return msLayoutContext.menuWidth;
+    }
+
+    if (devopsLayoutContext.inContext) {
+      return devopsLayoutContext.menuWidth;
     }
 
     return 0;

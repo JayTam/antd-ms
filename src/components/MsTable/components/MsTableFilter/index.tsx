@@ -10,6 +10,7 @@ import MsTableQueryFilterForm from './forms/MsTableQueryFilterForm';
 import MsTableQueryFilterTagsForm from './forms/MsTableQueryFilterForm/MsTableQueryFilterTagsForm';
 import MsTableQueryForm from './forms/MsTableQueryForm';
 import MsTableSearchForm from './forms/MsTableSearchForm';
+import MsTableViewForm from './forms/MsTableViewForm';
 import MsTableTools from './MsTableTools';
 import QueryFilterLayout from './QueryFilterLayout';
 import type { MsTableFilterProps } from './types';
@@ -30,6 +31,7 @@ function MsTableFilter<P, R, D>(props: MsTableFilterProps<P, R, D>) {
     menuRender,
     creatorRender,
     filterbarRender,
+    viewForm = {},
     toolbarRender,
   } = tableProps;
   if (search === false) return null;
@@ -41,7 +43,7 @@ function MsTableFilter<P, R, D>(props: MsTableFilterProps<P, R, D>) {
     resetText: globalLocale.reset,
     submitText: globalLocale.submit,
     clearText: globalLocale.clear,
-    labelWidth: DEFAULT_SEARCH_CONFIG.labelWidth,
+    labelWidth: search.filterType === 'view' ? '124px' : DEFAULT_SEARCH_CONFIG.labelWidth,
     ...search,
   };
 
@@ -245,6 +247,26 @@ function MsTableFilter<P, R, D>(props: MsTableFilterProps<P, R, D>) {
           </Col>
         </Row>
       </div>
+    );
+  }
+  if (searchConfig.filterType === 'view') {
+    return (
+      <>
+        {MenuNode}
+        {isUndefined(barRender) ? (
+          <MsTableViewForm
+            {...formProps}
+            extraProps={{
+              viewForm,
+              ...formProps.extraProps,
+              creatorRender: creatorRenderResult,
+              toolRender: ToolsNode,
+            }}
+          />
+        ) : (
+          barRender
+        )}
+      </>
     );
   }
   return null;

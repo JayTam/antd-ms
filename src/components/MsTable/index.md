@@ -178,7 +178,7 @@ MsTable 在 antd 的 Table 上进行了一层封装，支持了一些预设，�
 
 | 参数 | 说明 | 类型 | 默认值 | 版本号 |
 | --- | --- | --- | --- | --- |
-| filterType | 查询表单不同的展示效果 | `'query' \| 'search' \| 'filter' \| 'query-filter' \| 'aggr' \| 'light-query' \| 'light-query-right'` | query | query-filter>=2.19.0<br/> aggr>=2.20.0 |
+| filterType | 查询表单不同的展示效果 | `'query' \| 'search' \| 'filter' \| 'query-filter' \| 'aggr' \| 'light-query' \| 'light-query-right'\| 'view'` | query | query-filter>=2.19.0<br/> aggr>=2.20.0 |
 | hideFilterTags | `query-filter \| aggr` 在筛选器下会有筛选标签， 该配置可隐藏筛选标签 | `boolean` | - | 2.20.2 |
 | transform | 筛选表单提交前，做数据格式转换或者 key 的映射 | `(values: T) => T` | - |
 | column | `filter \| search`类型，一行展示几列 | `number \| ColProps` | filter 默认是 2，search 默认是响应式 |
