@@ -3,6 +3,7 @@ import { Input } from 'antd';
 import { Link, useIntl, useSidebarData } from 'dumi';
 import React, { memo, useMemo, useState } from 'react';
 
+import PreviewPlaceholder from './PreviewPlaceholder';
 import './index.less';
 
 type OverviewChild = {
@@ -155,8 +156,13 @@ const Overview: React.FC = () => {
                     to={url}
                     href={url}
                   >
-                    <span className="ams-overview-item-name">{name}</span>
-                    {lead ? <span className="ams-overview-item-sub">{lead}</span> : null}
+                    <span className="ams-overview-preview" aria-hidden="true">
+                      <PreviewPlaceholder />
+                    </span>
+                    <span className="ams-overview-item-body">
+                      <span className="ams-overview-item-name">{name}</span>
+                      {lead ? <span className="ams-overview-item-sub">{lead}</span> : null}
+                    </span>
                   </ComponentLink>
                 );
               })}
