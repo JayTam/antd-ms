@@ -357,7 +357,7 @@ Library itself does **not** import `antd/dist/antd.less` in component Less — a
 | **`packages/ms-flow`** | 5 local `.less` files under `.ms-flow*`; **no** `.ant-*` / `@ant-prefix`. Uses antd `Button`/`Collapse`/`Space`/… and `@jaytam/antd-ms` `MsForm` in TS. Peer `antd@4.24.16`. | Not set; inherits host antd | Visual isolation via own BEM-like `.ms-flow` wrappers; antd look comes from host theme |
 | **`packages/ms-gantt`** | Container + ContextMenu less only (`.ms-gantt-container`); VisActor table, **no antd style coupling** | n/a | Strong isolation |
 | **`packages/ms-icons` (`@jaytam/icons`)** | No component Less shipped for antd; runtime injects icon CSS via `rc-util` / `updateCSS`. `sideEffects: ["*.less"]`. | **Yes** — `IconContext.prefixCls` default `'anticon'`; replaces `anticon` in injected CSS string | Follows antd icons model; independent of antd-ms Less pierce |
-| **`packages/ms-request`** | **No styles.** Depends on `antd` for `notification` API only. `sideEffects: []` | n/a | No CSS surface |
+| **`packages/ms-request`** | **Deprecated (product decision 2026-12-07): do not upgrade.** Historically no styles; hard-dep `antd` for `notification` only. Out of antd6 onion path. | n/a | No CSS surface; remove with package |
 | **`packages/schema-render`** | **No styles.** `sideEffects: false`. Docs/examples import antd components; `@umijs/plugin-antd` in **devDeps** for its own doc app | n/a | Style-agnostic renderer |
 
 Subpackage dumi configs (`packages/ms-flow/.dumirc.ts`, `ms-gantt/.dumirc.ts`) are empty stubs — they do not apply `modifyVars`.

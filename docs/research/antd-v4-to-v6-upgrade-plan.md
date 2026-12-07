@@ -4,7 +4,7 @@
 **范围：** React 组件库 `@jaytam/antd-ms`（含 monorepo `packages/*`），不含 Vue。  
 **性质：** 研究与执行计划；**不**包含实际升级实现。  
 **取代：** 同目录下简报 `antd-v4-to-latest-migration.md`；样式细节以 `antd-style-customization-audit.md` 为补充证据。  
-**已拍板方向（产品决策）：** 目标 antd **最新稳定 major（v6）**；库内路径 **4 → 5 → 6**；对外 **硬切 major（2.x 停在 antd4）**；antd 改为 **peerDependency**；**一次**对外发布 **`3.0.0`（绑定 antd6）**。
+**已拍板方向（产品决策）：** 目标 antd **最新稳定 major（v6）**；库内路径 **4 → 5 → 6**；对外 **硬切 major（2.x 停在 antd4）**；antd 改为 **peerDependency**；**一次**对外发布 **`3.0.0`（绑定 antd6）**；**`@jaytam/request-ms` 废弃**，不纳入本升级与后续洋葱发布。
 
 ---
 
@@ -53,12 +53,13 @@
 | 包 | antd 关系 | 样式耦合 | 发布顺序角色 |
 | --- | --- | --- | --- |
 | `@jaytam/icons` | 无 antd dep；`prefixCls` 默认 `anticon` | 运行时注入 CSS | 洋葱底层 |
-| `@jaytam/request-ms` | **dependencies** `antd@4.24.16`（`notification`）+ moment/dayjs | 无 Less | 洋葱中层 |
+| `@jaytam/request-ms` | **已拍板废弃**；今日仍 hard dep `antd@4.24.16`，**不**再为 antd6 升级或发布 | 无 Less | **移出**升级洋葱 |
 | `@jaytam/schema-render` | 无 antd runtime dep；dev 有 `babel-plugin-import` / `@umijs/plugin-antd` | 无样式 | 洋葱中层 |
 | `@jaytam/ms-flow` | **peer** `antd@4.24.16` + peer `@jaytam/antd-ms` | 本地 `.ms-flow*` Less，几乎不刺穿 `.ant-*` | 独立产品包 |
 | `@jaytam/ms-gantt` | 无 antd | VisActor；隔离好 | 独立产品包 |
 
-发布顺序（已接受）：**icons → request-ms → schema-render → antd-ms**（`docs/adr/0003-onion-publish-subpackages-first.md`）。ms-flow / ms-gantt 作为消费方需在主包 major 之后单独对齐 peer。
+**升级期发布顺序（修订）：** **icons → schema-render → antd-ms**（不再包含 request-ms）。ms-flow / ms-gantt 在主包 major 之后单独对齐 peer。  
+历史 ADR-0003 仍写「icons → request-ms → schema-render → antd-ms」；执行 antd6 升级时应按本文件修订，并另开废弃/移除 `request-ms` 的变更（停导出、npm deprecate、CI/publish 摘除等），**不**再为该包做 antd peer 迁移。
 
 ### 2.4 文档站点双轨现状
 
@@ -147,7 +148,7 @@
 | `src/components/MsField/tools/formateDate.ts` | 公开日期格式化，类型为 `Moment` |
 | `src/utils/base/index.ts` | `isMoment` 分支 |
 | `src/fields/MsRulesConfig/.../TooltipVerifyField` | `moment.isMoment` |
-| `packages/ms-request/src/util/base.ts` | 子包同样双日期库 |
+| `packages/ms-request/src/util/base.ts` | **废弃包**内双日期库；升级主路径可忽略，随包移除一并消失 |
 
 字段封装：`MsDate` / `MsDateRange` / `MsTime` / `MsTimeRange` 会随 antd DatePicker 值类型变为 **Dayjs**。这是 **3.0.0  semver 硬断点**（消费者表单值类型变化）。
 
@@ -256,7 +257,7 @@ MsConfigProvider → antd ConfigProvider theme={{ token, components, algorithm }
 | `ms-flow` | 保持 `.ms-flow*` BEM；不引入 `.ant-*` 刺穿；peer 升到 antd6 后只吃宿主 ConfigProvider |
 | `ms-gantt` | 继续零 antd 样式耦合 |
 | `ms-icons` | `IconContext.prefixCls` 与 antd icons major 对齐；随 icons@6 验证注入 CSS |
-| `ms-request` | 无 CSS；`notification` 依赖改为 **peer antd**，避免再打包一份 antd |
+| `ms-request` | **废弃**；不参与 token / peer 改造，随仓库移除或 npm deprecate |
 | `schema-render` | 保持无样式；清理 babel-plugin-import 示例 |
 
 ### 6.6 可选视觉冻结
@@ -299,10 +300,10 @@ MsConfigProvider → antd ConfigProvider theme={{ token, components, algorithm }
 
 ### Phase D — 包装与洋葱发布 → 对外 **`3.0.0`**
 
-1. 根包：`antd`（及 icons）从 `dependencies` 移到 **`peerDependencies` + `devDependencies`**；father **externals** 排除（见 §8）。  
-2. 子包同步：`request-ms` 去掉 antd hard dep；`ms-flow` peer 改为 `antd@^6` 与 `@jaytam/antd-ms@^3`。  
-3. 按 ADR-0003 顺序发布：**icons（若需）→ request-ms → schema-render → antd-ms@3.0.0**；再发 ms-flow / ms-gantt 对齐。  
-4. CHANGELOG / 迁移指南：peer 安装、`ConfigProvider`/`MsConfigProvider` 主题、dayjs、已删 `modifyVars` 路径、破坏性 props。  
+1. 根包：`antd`（及 icons）从 `dependencies` 移到 **`peerDependencies` + `devDependencies`**；father **externals** 排除（见 §8）；**去掉**对 `@jaytam/request-ms` 的 dependency 与 `src/utils` 再导出（与废弃配套，可同 major 或先行 PR）。  
+2. 子包同步：`ms-flow` peer 改为 `antd@^6` 与 `@jaytam/antd-ms@^3`；**不对** `request-ms` 做 antd 升级。  
+3. 发布顺序：**icons（若需）→ schema-render → antd-ms@3.0.0**；再发 ms-flow / ms-gantt 对齐。  
+4. CHANGELOG / 迁移指南：peer 安装、`ConfigProvider`/`MsConfigProvider` 主题、dayjs、已删 `modifyVars` 路径、破坏性 props、**request-ms / MsRequest 再导出移除**。  
 5. **2.x**：继续 antd4；不在同一 package 版本上双支持。
 
 ### Phase E — 收尾（3.x 线内）
@@ -325,8 +326,8 @@ MsConfigProvider → antd ConfigProvider theme={{ token, components, algorithm }
 
 | 包 | 建议 peer | 建议 devDependency | 备注 |
 | --- | --- | --- | --- |
-| `@jaytam/antd-ms` | `antd: ^6.0.0`；`@ant-design/icons: ^6.0.0`；`react`/`react-dom`: `>=18` | 同版本用于文档与测试 | **禁止**再把 antd 放进 `dependencies`（双实例 / 双 cssinjs cache） |
-| `@jaytam/request-ms` | `antd: ^6.0.0`（若仍用 notification） | 同上 | 今日 hard dep 是重复实例温床 |
+| `@jaytam/antd-ms` | `antd: ^6.0.0`；`@ant-design/icons: ^6.0.0`；`react`/`react-dom`: `>=18` | 同版本用于文档与测试 | **禁止**再把 antd 放进 `dependencies`（双实例 / 双 cssinjs cache）；**不再依赖** `@jaytam/request-ms` |
+| `@jaytam/request-ms` | — | — | **废弃**：不升 peer、不随 3.0 发布；npm deprecate / 移出 workspace |
 | `@jaytam/ms-flow` | `antd: ^6.0.0`；`@jaytam/antd-ms: ^3.0.0` | 同上 | 替换钉死的 `4.24.16` peer |
 | `@jaytam/icons` / `schema-render` / `ms-gantt` | 保持与 antd 无关或仅 React | — | — |
 
@@ -347,14 +348,14 @@ extraExternals: ['antd', '@ant-design/icons', 'react', 'react-dom'],
 
 ### 8.3 洋葱发布顺序（升级版）
 
-与 ADR-0003 一致，antd major 变更时：
+antd major 变更时（**修订洋葱**，相对 ADR-0003 去掉 request-ms）：
 
 1. 先发 **不依赖 antd** 或仅改 peer 声明的包（icons、schema-render）。  
-2. 再发 **`request-ms`**（antd → peer）。  
-3. 再发 **`@jaytam/antd-ms@3.0.0`**。  
-4. 最后发 **ms-flow / ms-gantt**（peer 对齐），避免中间态 npm 图出现「flow@新 + antd-ms@2」的非法组合。
+2. 再发 **`@jaytam/antd-ms@3.0.0`**。  
+3. 最后发 **ms-flow / ms-gantt**（peer 对齐），避免中间态 npm 图出现「flow@新 + antd-ms@2」的非法组合。  
+4. **`request-ms`：** 不参与上述链；单独 npm deprecate（或停止发布）并在主包移除再导出。
 
-任一子包失败则整链阻塞（ADR-0003 后果条款仍然适用）。
+叶子/主包发布失败则整链阻塞（ADR-0003 后果条款对剩余包仍然适用）。
 
 ### 8.4 文档站点依赖
 
@@ -383,6 +384,7 @@ extraExternals: ['antd', '@ant-design/icons', 'react', 'react-dom'],
 
 - **不**实现本次升级编码（本文仅为计划）。  
 - **不**升级 / 维护 Vue 封装。  
+- **不**升级或继续发布 **`@jaytam/request-ms`**（已拍板废弃；从 antd6 洋葱链移除）。  
 - **不**在同一 major 内双支持 antd4 + antd6。  
 - **不**把「应用内 npm alias 多版本共存」当作库的推荐架构。  
 - **不**以日历人天估时；工作量以 §5 爆炸半径与 §7 阶段门禁为准。  
