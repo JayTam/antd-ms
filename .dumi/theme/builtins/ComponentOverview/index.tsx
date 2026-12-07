@@ -98,7 +98,6 @@ const Overview: React.FC = () => {
                     to={url}
                     href={url}
                   >
-                    <span className="ams-overview-mark">{group.title}</span>
                     <p className="ams-overview-name">{shortName}</p>
                     {lead ? <p className="ams-overview-sub">{lead}</p> : null}
                   </ComponentLink>
