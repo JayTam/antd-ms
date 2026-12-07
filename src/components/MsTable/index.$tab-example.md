@@ -78,8 +78,6 @@ group:
 
 <code src="./__demo__/scroll.tsx"></code>
 
-<code src="./__demo__/ds-scroll.tsx"></code>
-
 ## 业务组件
 
 ### [标签/资源](/fields/ms-resource-tags#src-fields-ms-resource-tags-demo-list)

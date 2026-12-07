@@ -142,6 +142,10 @@ export default defineConfig({
     memo.plugin('monaco-editor-webpack-plugin').use(new MonacoWebpackPlugin());
     return memo;
   },
+  // 部分依赖产物含 BigInt 字面量；umi 默认 Terser target 含 es2015，esbuild 压缩会拒转。
+  // 用 swc 压缩并提高浏览器 target，避免 docs 构建失败。
+  jsMinifier: 'swc',
+  targets: { chrome: 87 },
   extraRemarkPlugins: [remarkMeta],
   analytics: {
     baidu: 'c142383941f0739d8e20e13e26b03bb2',
