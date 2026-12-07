@@ -1,5 +1,6 @@
 ---
-title: MsActions 操作按钮
+title: MsActions
+subtitle: 操作按钮
 description: MsActions 是一个用于管理操作按钮组件，支持通过 limit 参数控制显示的按钮数量，超出的按钮会自动收纳到“更多”下拉菜单中。该组件支持按钮、链接和文本等多种样式，并提供丰富的交互功能，如禁用状态、提示信息、嵌套菜单以及二次确认弹窗等。
 toc: content
 group:

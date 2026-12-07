@@ -1,5 +1,6 @@
 ---
-title: MsTitle - 标题
+title: MsTitle
+subtitle: 标题
 description: 标准化的标题样式。
 toc: content
 order: -1

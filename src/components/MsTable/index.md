@@ -1,5 +1,6 @@
 ---
-title: MsTable - 表格
+title: MsTable
+subtitle: 表格
 toc: content
 group:
   title: 数据展示

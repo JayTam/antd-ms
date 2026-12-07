@@ -1,5 +1,6 @@
 ---
-title: MsGantt - 甘特图
+title: MsGantt
+subtitle: 甘特图
 toc: content
 order: 6
 group:

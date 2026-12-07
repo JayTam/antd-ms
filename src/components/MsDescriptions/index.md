@@ -1,5 +1,6 @@
 ---
-title: MsDescriptions 描述
+title: MsDescriptions
+subtitle: 描述
 description: 基于 MsForm 扩展，绝大部分属性都是继承 MsForm，将 MsForm 组件替换成 MsDescriptions 即可得到基础的描述组件。
 toc: content
 order: 2

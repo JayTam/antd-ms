@@ -1,5 +1,6 @@
 ---
-title: MsSearch - 搜索
+title: MsSearch
+subtitle: 搜索
 description: 在 MsTable 组件的功能基础上构建，它聚焦于搜索功能的实现，剔除了与表格渲染相关的部分，旨在提供一个更为精炼且高效的搜索解决方案。
 toc: content
 order: 1

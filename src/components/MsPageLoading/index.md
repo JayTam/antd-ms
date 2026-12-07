@@ -1,5 +1,6 @@
 ---
-title: MsPageLoading 页面加载
+title: MsPageLoading
+subtitle: 页面加载
 description: 统一页面级加载动画组件。
 toc: content
 order: 4

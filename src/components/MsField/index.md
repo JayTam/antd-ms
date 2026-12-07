@@ -1,5 +1,6 @@
 ---
-title: MsField - 字段组件
+title: MsField
+subtitle: 字段组件
 description: 独立使用字段组件。
 toc: content
 order: 2

@@ -1,5 +1,6 @@
 ---
-title: MsConfigProvider 全局配置
+title: MsConfigProvider
+subtitle: 全局配置
 description: 为组件提供统一的全局化配置。
 toc: content
 order: 100

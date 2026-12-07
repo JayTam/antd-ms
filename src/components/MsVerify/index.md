@@ -1,5 +1,6 @@
 ---
-title: MsVerify - 验证弹窗
+title: MsVerify
+subtitle: 验证弹窗
 description: 二次确认弹窗
 toc: content
 order: 10

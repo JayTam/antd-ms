@@ -1,111 +1,175 @@
 import { SearchOutlined } from '@ant-design/icons';
-import { Card, Col, Divider, Input, Row, Space, Tag, Typography } from 'antd';
+import { Input } from 'antd';
 import { Link, useIntl, useSidebarData } from 'dumi';
 import React, { memo, useMemo, useState } from 'react';
 
-const { Title } = Typography;
+import PreviewPlaceholder from './PreviewPlaceholder';
+import './index.less';
+
+type OverviewChild = {
+  title?: string;
+  subtitle?: string;
+  description?: string;
+  link: string;
+};
+
+type OverviewGroup = {
+  title: string;
+  children: OverviewChild[];
+};
+
+function slugify(title: string) {
+  return `overview-${title.replace(/\s+/g, '-').toLowerCase()}`;
+}
+
+function shortName(name: string) {
+  if (name.includes(' - ')) return name.split(' - ')[0];
+  return name.replace(/\s+[\u4e00-\u9fff].*$/, '');
+}
 
 const Overview: React.FC = () => {
   const data = useSidebarData();
-
   const { locale } = useIntl();
-
-  const [search, setSearch] = useState<string>('');
-
+  const [search, setSearch] = useState('');
   const sectionRef = React.useRef<HTMLElement>(null);
 
-  const onKeyDown: React.KeyboardEventHandler<HTMLInputElement> = (event) => {
-    if (event.keyCode === 13 && search.trim().length) {
-      sectionRef.current?.querySelector<HTMLElement>('.components-overview-card')?.click();
-    }
-  };
-
-  const groups = useMemo<{ title: string; children: any[] }[]>(
+  const groups = useMemo<OverviewGroup[]>(
     () =>
       data
-        .filter((item) => item?.title && item?.title != '组件总览')
-        .map<{ title: string; children: any[] }>((item) => ({
-          title: item?.title as string,
-          children: item.children.map((child: any) => ({
-            title: child.frontmatter?.title,
-            subtitle: child.frontmatter.subtitle,
-            cover: child.frontmatter.cover || '/images/kong.png',
-            link: child.link,
-          })),
-        })),
+        .filter((item) => item?.title && item.title !== '组件总览' && item.title !== '总览')
+        .map((item) => ({
+          title: item.title as string,
+          children: item.children
+            .filter((child: any) => {
+              const link = child.link || '';
+              return !/\/components\/?$/.test(link) && !/\/fields\/?$/.test(link);
+            })
+            .map(
+              (child: any): OverviewChild => ({
+                title: child.frontmatter?.title,
+                subtitle: child.frontmatter?.subtitle,
+                description: child.frontmatter?.description,
+                link: child.link,
+              }),
+            ),
+        }))
+        .filter((g) => g.children.length > 0),
     [data, locale],
   );
 
+  const total = useMemo(
+    () => groups.reduce((sum, group) => sum + group.children.length, 0),
+    [groups],
+  );
+
+  const query = search.trim().toLowerCase();
+
+  const visibleGroups = useMemo(() => {
+    return groups
+      .map((group) => ({
+        ...group,
+        children: group.children.filter((component) => {
+          if (!query) return true;
+          const name = (component.title || '').toLowerCase();
+          const sub = (component.subtitle || '').toLowerCase();
+          const desc = (component.description || '').toLowerCase();
+          return name.includes(query) || sub.includes(query) || desc.includes(query);
+        }),
+      }))
+      .filter((group) => group.children.length > 0);
+  }, [groups, query]);
+
+  const visibleCount = useMemo(
+    () => visibleGroups.reduce((sum, group) => sum + group.children.length, 0),
+    [visibleGroups],
+  );
+
+  const onKeyDown: React.KeyboardEventHandler<HTMLInputElement> = (event) => {
+    if (event.key === 'Enter' && query) {
+      sectionRef.current?.querySelector<HTMLElement>('.ams-overview-item')?.click();
+    }
+  };
+
   return (
-    <section ref={sectionRef}>
-      <Divider />
-      <Input
-        value={search}
-        placeholder="搜索组件"
-        onChange={(e) => {
-          setSearch(e.target.value);
-        }}
-        onKeyDown={onKeyDown}
-        autoFocus // eslint-disable-line jsx-a11y/no-autofocus
-        suffix={<SearchOutlined />}
-      />
-      <Divider />
-      {groups
-        .filter((i) => i?.title)
-        .map((group) => {
-          const components = group?.children?.filter(
-            (component) =>
-              !search.trim() ||
-              component?.title?.toLowerCase()?.includes(search.trim().toLowerCase()) ||
-              (component?.subtitle || '').toLowerCase().includes(search.trim().toLowerCase()),
-          );
-          return components?.length ? (
-            <div key={group?.title}>
-              <Title level={2}>
-                <Space align="center">
-                  <span style={{ fontSize: 24 }}>{group?.title}</span>
-                  <Tag style={{ display: 'block' }}>{components.length}</Tag>
-                </Space>
-              </Title>
-              <Row gutter={[24, 24]}>
-                {components.map((component) => {
-                  const url = `${component.link}/`;
+    <section className="ams-overview" ref={sectionRef}>
+      <div className="ams-overview-toolbar">
+        <label className="ams-overview-search">
+          <span className="ams-overview-search-label">搜索</span>
+          <Input
+            value={search}
+            placeholder="组件名或中文说明"
+            onChange={(e) => setSearch(e.target.value)}
+            onKeyDown={onKeyDown}
+            prefix={<SearchOutlined />}
+            allowClear
+          />
+        </label>
+        <p className="ams-overview-meta">
+          {query ? (
+            <>
+              匹配 <strong>{visibleCount}</strong> / {total}
+            </>
+          ) : (
+            <>
+              共 <strong>{total}</strong> 个组件
+            </>
+          )}
+        </p>
+      </div>
 
-                  /** Link 不能跳转到外链 */
-                  const ComponentLink = !url.startsWith('http') ? Link : 'a';
+      {!query ? (
+        <nav className="ams-overview-toc" aria-label="分组导航">
+          {groups.map((group) => (
+            <a key={group.title} href={`#${slugify(group.title)}`}>
+              {group.title}
+            </a>
+          ))}
+        </nav>
+      ) : null}
 
-                  return (
-                    <Col xs={24} sm={12} lg={8} xl={6} key={component?.title}>
-                      <ComponentLink to={url} href={url}>
-                        <Card
-                          bodyStyle={{
-                            backgroundRepeat: 'no-repeat',
-                            backgroundPosition: 'bottom right',
-                            backgroundImage: `url(${component?.tag || ''})`,
-                          }}
-                          size="small"
-                          title={
-                            <div>
-                              {component?.title} {component.subtitle}
-                            </div>
-                          }
-                        >
-                          <div>
-                            <img
-                              src={component.cover}
-                              alt={component?.title}
-                              style={{ maxHeight: 105 }}
-                            />
-                          </div>
-                        </Card>
-                      </ComponentLink>
-                    </Col>
-                  );
-                })}
-              </Row>
+      {visibleGroups.length === 0 ? (
+        <p className="ams-overview-empty">没有找到匹配的组件，试试更短的关键词。</p>
+      ) : (
+        visibleGroups.map((group, index) => (
+          <section className="ams-overview-group" key={group.title} id={slugify(group.title)}>
+            <header className="ams-overview-group-head">
+              <span className="ams-overview-group-index" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div className="ams-overview-group-copy">
+                <h2 className="ams-overview-group-title">{group.title}</h2>
+                <p className="ams-overview-group-count">{group.children.length} 个组件</p>
+              </div>
+            </header>
+
+            <div className="ams-overview-list">
+              {group.children.map((component) => {
+                const url = `${component.link}/`;
+                const ComponentLink = !url.startsWith('http') ? Link : 'a';
+                const name = shortName(component.title || component.link);
+                const lead = (component.subtitle || '').trim();
+
+                return (
+                  <ComponentLink
+                    className="ams-overview-item"
+                    key={component.link}
+                    to={url}
+                    href={url}
+                  >
+                    <span className="ams-overview-preview" aria-hidden="true">
+                      <PreviewPlaceholder />
+                    </span>
+                    <span className="ams-overview-item-body">
+                      <span className="ams-overview-item-name">{name}</span>
+                      {lead ? <span className="ams-overview-item-sub">{lead}</span> : null}
+                    </span>
+                  </ComponentLink>
+                );
+              })}
             </div>
-          ) : null;
-        })}
+          </section>
+        ))
+      )}
     </section>
   );
 };

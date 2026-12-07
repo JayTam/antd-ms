@@ -1,7 +1,7 @@
-import { GitlabOutlined } from '@ant-design/icons';
+import { GithubOutlined } from '@ant-design/icons';
 import { MsCopy } from '@jaytam/antd-ms';
 import { Tooltip } from 'antd';
-import { useRouteMeta, useMatchedRoute } from 'dumi';
+import { useMatchedRoute, useRouteMeta } from 'dumi';
 
 import './index.less';
 
@@ -16,50 +16,58 @@ function ComponentMeta() {
   const type: 'component' | 'field' | undefined = route.path?.startsWith('components')
     ? 'component'
     : route.path?.startsWith('fields')
-    ? 'field'
-    : undefined;
+      ? 'field'
+      : undefined;
 
   const atomUrlName =
-    type === 'component' ? 'components/' + atom : type === 'field' ? 'fields/' + atom : undefined;
+    type === 'component'
+      ? `components/${atom}`
+      : type === 'field'
+        ? `fields/${atom}`
+        : undefined;
 
-  /** source atom 链接 */
-  const gitlabAtomUrl = 'https://github.com/JayTam/antd-ms/tree/main/src/' + atomUrlName;
+  const githubAtomUrl = `https://github.com/JayTam/antd-ms/tree/main/src/${atomUrlName}`;
 
-  const importStmant = meta.frontmatter.import ?? `import { ${atom} } from "@jaytam/antd-ms;"`;
+  const importStatement =
+    meta.frontmatter.import ?? `import { ${atom} } from '@jaytam/antd-ms';`;
 
   return (
-    <>
-      <div className="component-meta">
-        {type === 'component' && !meta.frontmatter.hideImport && (
-          <div className="component-meta-item">
-            <span className="component-meta-item-label">引用</span>
-            <MsCopy text={importStmant}>
-              <Tooltip title="点击复制代码" placement="right">
-                <span className="component-meta-item-value">{importStmant}</span>
-              </Tooltip>
-            </MsCopy>
-          </div>
-        )}
+    <div className="component-meta" aria-label="组件信息">
+      {type === 'component' && !meta.frontmatter.hideImport && (
+        <div className="component-meta-item">
+          <span className="component-meta-item-label">引用</span>
+          <MsCopy text={importStatement}>
+            <Tooltip title="点击复制" placement="right">
+              <code className="component-meta-item-value is-code">{importStatement}</code>
+            </Tooltip>
+          </MsCopy>
+        </div>
+      )}
 
+      {atomUrlName && (
         <div className="component-meta-item">
           <span className="component-meta-item-label">源码</span>
-          <span className="component-meta-item-value">
-            <a target="_blank" href={gitlabAtomUrl}>
-              <GitlabOutlined /> {atomUrlName}
-            </a>
+          <a
+            className="component-meta-item-value is-link"
+            href={githubAtomUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <GithubOutlined aria-hidden />
+            <code>{atomUrlName}</code>
+          </a>
+        </div>
+      )}
+
+      {meta.frontmatter.version && (
+        <div className="component-meta-item">
+          <span className="component-meta-item-label">版本</span>
+          <span className="component-meta-item-value is-note">
+            自 <em>{meta.frontmatter.version}</em> 起支持
           </span>
         </div>
-
-        {meta.frontmatter.version && (
-          <div className="component-meta-item">
-            <span className="component-meta-item-label">版本</span>
-            <span className="component-meta-item-value danger">
-              自 {meta.frontmatter.version} 起支持
-            </span>
-          </div>
-        )}
-      </div>
-    </>
+      )}
+    </div>
   );
 }
 

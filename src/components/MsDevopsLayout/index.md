@@ -1,11 +1,12 @@
 ---
-title: MsDevopsLayout 布局
+title: MsDevopsLayout
+subtitle: 布局
 description: 适用于 devops 布局规范， 由 Menu、Breadcrumb 构成，依据路由规则自动匹配选中菜单和面包屑。
 toc: content
 order: 1
 cover: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*4i58ToAcxaYAAAAAAAAAAAAADrJ8AQ/original
 group:
-  title: Devops布局
+  title: DevOps 布局
   order: 1.1
 version: 2.19.0
 ---

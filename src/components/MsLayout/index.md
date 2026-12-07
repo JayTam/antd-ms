@@ -1,5 +1,6 @@
 ---
-title: MsLayout 布局
+title: MsLayout
+subtitle: 布局
 description: 整合左侧菜单和面包屑与一体的布局组件。
 toc: content
 order: -1

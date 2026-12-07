@@ -1,5 +1,6 @@
 ---
-title: MsModal - 弹窗
+title: MsModal
+subtitle: 弹窗
 description: 实现代码逻辑的模块化与解耦，使用场景和 Antd Modal 保持一致。
 toc: content
 group:

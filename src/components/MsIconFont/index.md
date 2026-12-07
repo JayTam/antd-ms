@@ -1,5 +1,6 @@
 ---
-title: MsIconFont 业务图标
+title: MsIconFont
+subtitle: 业务图标
 description: 业务图标组件，常见于菜单图标，重前端交互的应用或产品。
 toc: content
 order: 2

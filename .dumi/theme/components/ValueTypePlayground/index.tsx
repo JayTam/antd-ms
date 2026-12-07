@@ -1,11 +1,11 @@
 import type { MsFormColumns, MsFormColumnType } from '../../../../src/components/MsForm';
 import MsForm from '../../../../src/components/MsForm';
 import MsTable from '../../../../src/components/MsTable';
-import type { MsTableColumns } from '../../../../src/components/MsTable';
+import type { MsTableColumnType, MsTableColumns } from '../../../../src/components/MsTable';
 import MsDescriptions from '../../../../src/components/MsDescriptions';
 import type { MsDescriptionsColumns } from '../../../../src/components/MsDescriptions';
 import moment from 'moment';
-import { useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import './index.less';
 
 /**
@@ -155,18 +155,26 @@ type Props = {
 
 export default function ValueTypePlayground({ embedded = false }: Props) {
   const [valueType, setValueType] = useState<DemoValueType>('select');
-  const [pickerOpen, setPickerOpen] = useState(false);
   const [pulse, setPulse] = useState(false);
 
   const meta = VALUE_TYPE_OPTIONS.find((item) => item.type === valueType) ?? VALUE_TYPE_OPTIONS[0];
   const field = useMemo(() => buildField(valueType), [valueType]);
 
   const formColumns = useMemo<MsFormColumns>(() => [field], [field]);
-  /** 同一热字段开 search，露出 MsTable 筛选区 */
-  const tableColumns = useMemo<MsTableColumns>(
-    () => [{ ...field, search: true } as any],
-    [field],
-  );
+  /**
+   * 与组件库一致：同一列配置驱动表格展示 + 筛选表单。
+   * - filterType 走 MsTable 默认 query
+   * - 选择类默认 onChange 即搜（不要关 submitInQueryWhenChange）
+   * - 不把 Form 的 initialValue 带进表格筛选，否则一进页就被预筛成一行
+   */
+  const tableColumns = useMemo<MsTableColumns>(() => {
+    const { initialValue: _omitInitial, ...columnField } = field;
+    const hot: MsTableColumnType = {
+      ...columnField,
+      search: true,
+    };
+    return [hot];
+  }, [field]);
   /** 同一热字段开 editable，露出 Descriptions 行内编辑 */
   const descColumns = useMemo<MsDescriptionsColumns>(
     () => [
@@ -179,26 +187,55 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
     [field, valueType],
   );
 
-  const tableRequest = async () => ({
-    data: {
-      list: TABLE_ROWS,
-      pageNo: 1,
-      pageSize: 5,
-      total: TABLE_ROWS.length,
+  /** 按 MsTable 约定吃筛选参数，客户端过滤演示数据 */
+  const tableRequest = useCallback(
+    async (params: Record<string, any> = {}) => {
+      const key = String(field.dataIndex);
+      const raw = params[key];
+      const list = TABLE_ROWS.filter((row) => {
+        if (raw === undefined || raw === null || raw === '') return true;
+        const cell = (row as Record<string, unknown>)[key];
+        if (valueType === 'text') {
+          return String(cell ?? '')
+            .toLowerCase()
+            .includes(String(raw).toLowerCase());
+        }
+        if (valueType === 'digit') {
+          return Number(cell) === Number(raw);
+        }
+        if (valueType === 'date') {
+          const want = moment.isMoment(raw) ? raw.format('YYYY-MM-DD') : String(raw).slice(0, 10);
+          return String(cell).slice(0, 10) === want;
+        }
+        return String(cell) === String(raw);
+      });
+      const pageSize = Number(params.pageSize) || 5;
+      const pageNo = Number(params.pageNo) || 1;
+      const start = (pageNo - 1) * pageSize;
+      return {
+        data: {
+          list: list.slice(start, start + pageSize),
+          pageNo,
+          pageSize,
+          total: list.length,
+        },
+      };
     },
-  });
+    [field.dataIndex, valueType],
+  );
 
   const title = String(field.title);
   const dataIndex = String(field.dataIndex);
-  const closeLine = meta.extra ? 7 : 6;
-  const endLine = meta.extra ? 8 : 7;
 
   const handleSelect = (next: DemoValueType) => {
     if (next === valueType) return;
     setValueType(next);
-    setPickerOpen(false);
     setPulse(false);
-    requestAnimationFrame(() => setPulse(true));
+    // 用 rAF 触发一次轻提示，避免连续切换时 class 抖动叠加
+    requestAnimationFrame(() => {
+      setPulse(true);
+      window.setTimeout(() => setPulse(false), 420);
+    });
   };
 
   return (
@@ -229,73 +266,111 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <em>columns.ts · 只改这一列</em>
             </div>
 
-            <div className="ams-code">
+            <div className="ams-code" aria-label="columns 配置">
               <div className="ams-line">
                 <span className="ams-n">1</span>
-                <span>
-                  <span className="ams-k">export const</span> columns = [
-                </span>
+                <code>
+                  <span className="ams-k">const</span> columns = [
+                </code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">2</span>
-                <span>{'  {'}</span>
+                <code>{'  {'}</code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">3</span>
-                <span>
+                <code>
                   {'    '}
                   <span className="ams-p">title</span>: <span className="ams-s">'{title}'</span>,
-                </span>
+                </code>
               </div>
               <div className="ams-line">
                 <span className="ams-n">4</span>
-                <span>
+                <code>
                   {'    '}
                   <span className="ams-p">dataIndex</span>: <span className="ams-s">'{dataIndex}'</span>,
-                </span>
+                </code>
               </div>
               <div className="ams-line ams-hot">
                 <span className="ams-n">5</span>
-                <span className="ams-hot-row">
+                <code>
                   {'    '}
-                  <span className="ams-p">valueType</span>:{' '}
-                  <span className="ams-token">
-                    <span className="ams-s">'</span>
-                    <button
-                      type="button"
-                      className="ams-type-btn"
-                      aria-haspopup="listbox"
-                      aria-expanded={pickerOpen}
-                      aria-controls="ams-type-list"
-                      onClick={() => setPickerOpen((open) => !open)}
-                    >
-                      {valueType}
-                    </button>
-                    <span className="ams-s">'</span>
-                  </span>
-                  ,
-                </span>
+                  <span className="ams-p">valueType</span>: <span className="ams-s">'</span>
+                  <button
+                    type="button"
+                    className="ams-type-btn"
+                    aria-controls="ams-type-list"
+                    aria-label={`当前 valueType 为 ${valueType}，点击切换到下一类型`}
+                    onClick={() => {
+                      const idx = VALUE_TYPE_OPTIONS.findIndex((item) => item.type === valueType);
+                      const next = VALUE_TYPE_OPTIONS[(idx + 1) % VALUE_TYPE_OPTIONS.length];
+                      handleSelect(next.type);
+                    }}
+                  >
+                    {valueType}
+                  </button>
+                  <span className="ams-s">'</span>,
+                </code>
               </div>
-              {meta.extra ? (
-                <div className="ams-line">
-                  <span className="ams-n">6</span>
-                  <span>
-                    {'    '}
+              {/* 第 6 行恒定：有 extra 显示配置，否则显示真实的 search */}
+              <div className="ams-line">
+                <span className="ams-n">6</span>
+                <code>
+                  {'    '}
+                  {meta.extra ? (
                     <ExtraLine kind={meta.extra} />
-                  </span>
-                </div>
-              ) : null}
-              <div className="ams-line">
-                <span className="ams-n">{closeLine}</span>
-                <span>{'  },'}</span>
+                  ) : (
+                    <>
+                      <span className="ams-p">search</span>: <span className="ams-k">true</span>,
+                    </>
+                  )}
+                </code>
               </div>
               <div className="ams-line">
-                <span className="ams-n">{endLine}</span>
-                <span>]</span>
+                <span className="ams-n">7</span>
+                <code>
+                  {'    '}
+                  {meta.extra ? (
+                    <>
+                      <span className="ams-p">search</span>: <span className="ams-k">true</span>,
+                    </>
+                  ) : (
+                    <>
+                      <span className="ams-p">ellipsis</span>: <span className="ams-k">true</span>,
+                    </>
+                  )}
+                </code>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">8</span>
+                <code>{'  },'}</code>
+              </div>
+              <div className="ams-line">
+                <span className="ams-n">9</span>
+                <code>]</code>
               </div>
             </div>
 
-            {pickerOpen ? (
+            <div className="ams-source-fill" aria-label="配置说明">
+              <p className="ams-source-fill-label">这一列会同步到</p>
+              <ul className="ams-source-ports">
+                <li>
+                  <span>Form</span>
+                  <em>编辑录入</em>
+                </li>
+                <li>
+                  <span>Table</span>
+                  <em>展示 + query 筛选</em>
+                </li>
+                <li>
+                  <span>Descriptions</span>
+                  <em>详情读写</em>
+                </li>
+              </ul>
+            </div>
+
+            <div className="ams-type-dock">
+              <p className="ams-type-dock-label">切换 valueType</p>
               <div className="ams-picker" id="ams-type-list" role="listbox" aria-label="选择 valueType">
                 {VALUE_TYPE_OPTIONS.map((item) => (
                   <button
@@ -310,7 +385,8 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   </button>
                 ))}
               </div>
-            ) : null}
+              <p className="ams-type-dock-hint">{meta.expect}</p>
+            </div>
           </section>
 
           <div className="ams-bridge" aria-hidden="true">
@@ -340,7 +416,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Form</span>
                   <em>可编辑</em>
                 </header>
-                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                <div className={`ams-surface-body ams-surface-form-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsForm
                     key={`form-${valueType}`}
                     noCard
@@ -354,7 +430,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               <article className="ams-surface">
                 <header className="ams-surface-head">
                   <span>Table</span>
-                  <em>search → 带标签筛选表单</em>
+                  <em>columns.search → query 筛选（组件库默认）</em>
                 </header>
                 <div className={`ams-surface-body ams-surface-table-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsTable
@@ -363,11 +439,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                     syncToUrl={false}
                     request={tableRequest}
                     columns={tableColumns}
-                    search={{
-                      filterType: 'search',
-                      searchText: '查询',
-                      resetText: '重置',
-                    }}
+                    // 不覆盖 filterType，走 MsTable 默认 query（选择类 onChange 即搜）
                     pagination={{ pageSize: 5 }}
                     toolbar={{
                       reload: true,
@@ -386,7 +458,7 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
                   <span>Descriptions</span>
                   <em>editable → 编辑弹窗</em>
                 </header>
-                <div className={`ams-surface-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
+                <div className={`ams-surface-body ams-surface-desc-body ams-hot-target${pulse ? ' is-pulse' : ''}`}>
                   <MsDescriptions
                     key={`desc-${valueType}`}
                     noCard
@@ -400,20 +472,6 @@ export default function ValueTypePlayground({ embedded = false }: Props) {
               </article>
             </div>
           </section>
-        </div>
-
-        <div className="ams-quick" role="group" aria-label="快捷切换 valueType">
-          <span className="ams-quick-label">切换 valueType</span>
-          {VALUE_TYPE_OPTIONS.map((item) => (
-            <button
-              key={item.type}
-              type="button"
-              className={item.type === valueType ? 'ams-chip is-active' : 'ams-chip'}
-              onClick={() => handleSelect(item.type)}
-            >
-              {item.label}
-            </button>
-          ))}
         </div>
       </div>
     </section>
