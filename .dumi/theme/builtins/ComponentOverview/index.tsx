@@ -85,7 +85,8 @@ const Overview: React.FC = () => {
                 const url = `${component.link}/`;
                 const ComponentLink = !url.startsWith('http') ? Link : 'a';
                 const name = component.title || component.link;
-                const lead = component.description || component.subtitle || '';
+                // 卡片只展示短副标题；description 常被正文摘录污染，仅用于搜索
+                const lead = (component.subtitle || '').trim();
                 // title 已统一为组件名；兼容旧的「MsX - 中文 / MsX 中文」写法
                 const shortName = name.includes(' - ')
                   ? name.split(' - ')[0]
@@ -98,8 +99,13 @@ const Overview: React.FC = () => {
                     to={url}
                     href={url}
                   >
-                    <p className="ams-overview-name">{shortName}</p>
-                    {lead ? <p className="ams-overview-sub">{lead}</p> : null}
+                    <div className="ams-overview-card-main">
+                      <p className="ams-overview-name">{shortName}</p>
+                      {lead ? <p className="ams-overview-sub">{lead}</p> : null}
+                    </div>
+                    <span className="ams-overview-go" aria-hidden="true">
+                      查看
+                    </span>
                   </ComponentLink>
                 );
               })}
