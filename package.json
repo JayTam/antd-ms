@@ -68,6 +68,7 @@
   },
   "packageManager": "pnpm@10.11.0",
   "dependencies": {
+    "@ant-design/icons": "^6.3.4",
     "@jaytam/icons": "^0.1.0",
     "@jaytam/request-ms": "^0.0.3",
     "@jaytam/schema-render": "^0.0.1",
@@ -76,8 +77,7 @@
     "@wangeditor/editor": "^5.1.23",
     "@wangeditor/editor-for-react": "^1.0.6",
     "ahooks": "^3.7.2",
-    "@ant-design/icons": "^5.6.1",
-    "antd": "5.29.3",
+    "antd": "6.7.3",
     "axios": "^1.2.0",
     "classnames": "^2.3.2",
     "copy-to-clipboard": "3.3.3",
@@ -143,21 +143,24 @@
     "typescript": "^5"
   },
   "peerDependencies": {
-    "react": ">=16.9.0",
-    "react-dom": ">=16.9.0",
+    "@ant-design/icons": "^6.0.0",
+    "antd": "^6.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
     "react-router-dom": "^6.30.0"
   },
   "pnpm": {
     "packageExtensions": {
       "dumi-theme-antd": {
         "dependencies": {
-          "antd": "^5.17.0"
+          "antd": "^6.0.0"
         }
       }
     },
     "peerDependencyRules": {
       "allowedVersions": {
-        "antd": ">=5"
+        "antd": ">=6",
+        "@ant-design/icons": ">=6"
       }
     }
   }
