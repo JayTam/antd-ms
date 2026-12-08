@@ -1,7 +1,7 @@
 import { isArray, isEqual, isNil } from 'lodash-es';
 import type { MsFormColumns } from '..';
 import { LIST_VALUE_TYPES } from '../constants';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import type { FormInstance, FormProps } from 'antd';
 
 export function findFormTabsNamePathList(columns: MsFormColumns = []) {

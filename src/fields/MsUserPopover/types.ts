@@ -4,7 +4,7 @@ import type React from 'react';
 import type { CSSProperties, ReactNode, Ref } from 'react';
 import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
 import type { MsFieldRequest } from '../../hooks/useFieldRequest/types';
-import type { DefaultOptionType } from 'antd/lib/select';
+import type { DefaultOptionType } from 'antd/es/select';
 
 export type DataType = Record<string, any>;
 

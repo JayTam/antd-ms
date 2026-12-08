@@ -1,7 +1,7 @@
 import { SearchOutlined } from '@ant-design/icons';
 import type { InputRef } from 'antd';
 import { Button, Input, Row } from 'antd';
-import type { ColumnType } from 'antd/es/table';
+import type { TableColumnType as ColumnType } from 'antd';
 import { isString } from 'lodash-es';
 import { useRef } from 'react';
 import type { MsTableColumnType } from '../types';

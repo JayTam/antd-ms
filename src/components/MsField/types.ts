@@ -1,6 +1,6 @@
 import type { MsFormColumnType } from '@jaytam/antd-ms';
-import type { FormInstance, FormItemProps } from 'antd';
-import type { TextProps } from 'antd/es/typography/Text';
+import type { FormInstance, FormItemProps, GetProp } from 'antd';
+import { Typography } from 'antd';
 import type { ComponentType, CSSProperties, ReactElement, ReactNode } from 'react';
 import type { MsFiledRequestColumnType } from '../../hooks/useFieldRequest/types';
 
@@ -13,6 +13,8 @@ import type {
   ListComponentMap,
   SelectComponentMap,
 } from './config';
+
+type TextEllipsis = GetProp<typeof Typography.Text, 'ellipsis'>;
 
 type ModeType = MsFormProps['mode'];
 
@@ -109,7 +111,7 @@ export type MsFieldProps<VT extends keyof MsFieldComponentsMap> = {
   /**
    * 只读模式的省略配置，默认是开启的
    */
-  ellipsis?: boolean | TextProps['ellipsis'];
+  ellipsis?: boolean | TextEllipsis;
   /**
    * 字段类型，每个类型都对应一个组件，例如：
    * valueType=text -> MsInput

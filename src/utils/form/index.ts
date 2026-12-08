@@ -1,4 +1,4 @@
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import {
   flatMapDeep,
   isArray,

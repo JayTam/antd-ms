@@ -1,6 +1,6 @@
 import { isTimeInstance, transformToStringDeep } from '@jaytam/antd-ms/utils';
 
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import type { Dayjs } from 'dayjs';
 import dayjs from 'dayjs';
 import { cloneDeep, get, isArray, isNil, set } from 'lodash-es';

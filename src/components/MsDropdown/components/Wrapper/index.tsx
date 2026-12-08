@@ -1,7 +1,7 @@
 import { InfoCircleOutlined } from '@ant-design/icons';
 import type { PopconfirmProps } from 'antd';
 import { Dropdown, Popconfirm } from 'antd';
-import type { MenuItemType } from 'antd/es/menu/interface';
+import type { MenuItemType } from 'rc-menu/lib/interface';
 import cls from 'classnames';
 import type { MenuClickEventHandler } from 'rc-menu/lib/interface';
 import type { ReactNode } from 'react';

@@ -1,8 +1,8 @@
 import { MsEmpty } from '@jaytam/antd-ms/components';
 import { MsArrowDownSmOutlined, MsArrowRightSmOutlined } from '@jaytam/icons';
+import type { GetProp } from 'antd';
 import { Checkbox, Collapse, Input, Typography } from 'antd';
 
-import type { CheckboxGroupProps } from 'antd/es/checkbox';
 import { isNil } from 'lodash-es';
 import { useMemo, useState } from 'react';
 import { groupColumns } from '../../utils/group';
@@ -56,7 +56,7 @@ function ColumnSelect(props: ColumnSelectProps) {
   );
 
   // CheckboxGroup onChange
-  const onChange: CheckboxGroupProps['onChange'] = (selectedKeys) => {
+  const onChange: GetProp<typeof Checkbox.Group, 'onChange'> = (selectedKeys) => {
     setColumnState((prev) =>
       prev.map((state) => ({ ...state, hidden: !selectedKeys.includes(state.id) })),
     );

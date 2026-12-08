@@ -7,7 +7,7 @@ import SelectQueryField from './SelectQueryField';
 
 import './index.less';
 
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import type { SelectQueryProps } from './types';
 import { useLocale } from '@jaytam/antd-ms/locale';
 

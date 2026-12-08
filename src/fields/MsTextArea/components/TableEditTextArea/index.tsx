@@ -1,11 +1,10 @@
-import type { PopoverProps } from 'antd';
+import type { GetProps, GetRef, InputProps, InputRef, PopoverProps } from 'antd';
 import { Input, Popover } from 'antd';
-import type { InputProps, InputRef, TextAreaProps } from 'antd/es/input';
-import type { TextAreaRef } from 'antd/es/input/TextArea';
 import React, { useRef, useState } from 'react';
 import './index.less';
 
-type TableEditTextAreaProps = TextAreaProps;
+type TextAreaRef = GetRef<typeof Input.TextArea>;
+type TableEditTextAreaProps = GetProps<typeof Input.TextArea>;
 
 const TableEditTextArea = React.forwardRef<TextAreaRef, TableEditTextAreaProps>((props, ref) => {
   const { value, onChange, placeholder, disabled } = props;

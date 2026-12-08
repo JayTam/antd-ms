@@ -1,9 +1,8 @@
 import type { MsFormProps, MsTableProps } from '@jaytam/antd-ms';
-import type { RuleObject } from 'antd/es/form';
 import { get, isArray, isFunction, isNil, isObject, isString, isUndefined, omit } from 'lodash-es';
 
 import { MsRequest } from '@jaytam/antd-ms/utils';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath, RuleObject } from 'rc-field-form/lib/interface';
 
 import { defaultContextValue } from '@jaytam/antd-ms/components/MsConfigProvider/provider';
 import { getRegionIdByAzoneCode, listResource } from './services';

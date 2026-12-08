@@ -1,5 +1,7 @@
-import type { TabsType } from 'antd/es/tabs';
+import type { TabsProps } from 'antd';
 import type { MsTabsType } from './types';
+
+type TabsType = NonNullable<TabsProps['type']>;
 
 export const isAntdTabsType = (type?: MsTabsType): type is TabsType => {
   return !['radio', 'text', 'text-block'].includes(type as string);

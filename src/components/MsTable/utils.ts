@@ -1,6 +1,6 @@
 import type { MsFormColumns, MsTableColumns } from '@jaytam/antd-ms';
 import type { FormItemProps } from 'antd';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import { cloneDeep, get, isArray, isNil, set, unset } from 'lodash-es';
 import { parseTags } from '../../fields/MsPresetResourceTags/components/ResourceTagsEditor';
 

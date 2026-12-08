@@ -1,4 +1,4 @@
-import type { DefaultOptionType } from 'antd/lib/select';
+import type { DefaultOptionType } from 'antd/es/select';
 import { isFunction } from 'lodash-es';
 import type { ReactNode } from 'react';
 import React from 'react';

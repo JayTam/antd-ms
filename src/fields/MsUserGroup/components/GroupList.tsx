@@ -2,7 +2,7 @@ import { ApartmentOutlined } from '@ant-design/icons';
 import { useDeepCompareEffect } from 'ahooks';
 import { Checkbox, List, Skeleton, Tooltip } from 'antd';
 
-import type { CheckboxChangeEvent } from 'antd/es/checkbox';
+import type { CheckboxChangeEvent } from 'antd';
 import { last, omit } from 'lodash-es';
 import React, { useMemo, useState } from 'react';
 import { useUserGroup } from '../contexts/userGroup';

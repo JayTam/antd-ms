@@ -1,9 +1,8 @@
 import { MsForm } from '@jaytam/antd-ms/components';
 import { mergeNamePath } from '@jaytam/antd-ms/components/MsForm/utils/namePath';
-import type { FormListOperation } from 'antd';
+import type { FormListFieldData, FormListOperation } from 'antd';
 import { Form, message } from 'antd';
-import type { FormListProps as AntFormListProps, FormListFieldData } from 'antd/es/form';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import { isFunction, isNumber } from 'lodash-es';
 import type { FormTableProps } from '../../MsFormTable/types';
 import type { FormListOperationAction, FormListProps } from '../types';

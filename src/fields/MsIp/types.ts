@@ -1,5 +1,4 @@
 import type { InputProps, InputRef, SelectProps } from 'antd';
-import type { InputFocusOptions } from 'antd/es/input/Input';
 import type { MsFieldBaseProps } from '../../components/MsField/types';
 import type { IpCellProps } from './components/IpCell';
 
@@ -25,7 +24,7 @@ export type MsIpRef = {
   /** 所有输入框的 input ref */
   ips: InputRef[];
   /** 聚焦第一个输入框 */
-  focus: (options?: InputFocusOptions) => void;
+  focus: (options?: Parameters<InputRef['focus']>[0]) => void;
   /** 全部输入框失焦 */
   blur: () => void;
 };

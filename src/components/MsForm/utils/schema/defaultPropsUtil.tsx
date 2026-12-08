@@ -1,6 +1,6 @@
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
 
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import { isFunction, isNil, merge } from 'lodash-es';
 import {
   INPUT_PLACEHOLDER_VALUE_TYPES,

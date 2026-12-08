@@ -1,7 +1,7 @@
 import type { MsVerifyProps } from '@jaytam/antd-ms';
 import MsModal from '@jaytam/antd-ms/components/MsModal';
 import { Alert, Button, Form, Input, Row } from 'antd';
-import type { Rule } from 'antd/es/form';
+import type { FormRule as Rule } from 'antd';
 import { useCallback, useState } from 'react';
 import { getRandomCode } from '../../utils';
 import './index.less';

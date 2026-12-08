@@ -1,7 +1,7 @@
 import type { MsFormColumns, MsTableColumnType } from '@jaytam/antd-ms';
 import { flatColumnsDeep } from '@jaytam/antd-ms/utils';
 import type { FormInstance } from 'antd';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 
 export function findDependenciesList(namePath: NamePath, columns: MsFormColumns) {
   const temp: NamePath[] = [namePath];

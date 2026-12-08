@@ -23,7 +23,7 @@ group:
 import React from 'react';
 import { MsConfigProvider } from '@jaytam/antd-ms';
 import { ConfigProvider } from 'antd';
-import enAntd from 'antd/es/locale/en_US';
+import enAntd from 'antd/locale/en_US';
 import enMs from '@jaytam/antd-ms/esm/locale/en_US';
 
 const IntlApp: React.FC = () => (
