@@ -26,7 +26,13 @@ export type AntdMsTheme = {
     colorErrorActive: string;
     colorErrorBg: string;
   };
+  /** L2 Component Token（可选；MsConfigProvider 以 `theme as any` 注入） */
+  components?: Record<string, any>;
 };
+
+/** 产品色：Tabs 等 L2 与 MsTabs Less 对齐的轻量映射 */
+const PRODUCT_TAB_ITEM = '#78858F';
+const PRODUCT_TAB_HOVER = '#20242E';
 
 export function getAntdTheme(): AntdMsTheme {
   return {
@@ -48,6 +54,13 @@ export function getAntdTheme(): AntdMsTheme {
       colorErrorHover: modifyVars['error-color-hover'],
       colorErrorActive: modifyVars['error-color-active'],
       colorErrorBg: modifyVars['error-color-deprecated-bg'],
+    },
+    components: {
+      Tabs: {
+        itemColor: PRODUCT_TAB_ITEM,
+        itemHoverColor: PRODUCT_TAB_HOVER,
+        itemSelectedColor: modifyVars['primary-color'],
+      },
     },
   };
 }

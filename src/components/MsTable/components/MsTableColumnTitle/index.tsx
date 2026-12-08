@@ -1,8 +1,8 @@
 import { Resizable } from 'react-resizable';
 import './index.less';
 import type { MsTableColumnTitleProps } from './types';
+import { ConfigProvider } from 'antd';
 import React, { useState } from 'react';
-import { ConfigContext } from 'antd/es/config-provider';
 import cls from 'classnames';
 import 'react-resizable/css/styles.css';
 
@@ -15,7 +15,7 @@ function MsTableColumnTitle(props: MsTableColumnTitleProps) {
 
   const resizeWidth = Number(width?.toString().replace('px', ''));
 
-  const { getPrefixCls } = React.useContext(ConfigContext);
+  const { getPrefixCls } = React.useContext(ConfigProvider.ConfigContext);
   const [resizing, setResizing] = useState(false);
 
   if (Number.isNaN(resizeWidth)) {
