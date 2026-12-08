@@ -17,7 +17,8 @@ import { EMPTY_TYPE_ARRAY } from '../RulesConfig/constant';
 import type { BaseRule, RcBasicItem, RcFieldItem } from '../RulesConfig';
 
 import './index.less';
-import moment from 'moment';
+import dayjs from 'dayjs';
+import { isTimeInstance } from '@jaytam/antd-ms/utils';
 import { useLocale } from '@jaytam/antd-ms/locale';
 
 type TooltipVerifyFieldProps = {
@@ -116,7 +117,7 @@ const TooltipVerifyField: React.FC<TooltipVerifyFieldProps> = ({
     if (valueType === 'select' && (fieldConfig as any)?.labelInValue)
       return { value: lineData?.[dataIndex] !== '' ? lineData?.[dataIndex] : void 0 };
     if (lineData?.[dataIndex] !== '' && lineData?.[dataIndex] !== undefined) {
-      if (valueType === 'dateRange' || valueType === 'date') return moment(lineData?.[dataIndex]);
+      if (valueType === 'dateRange' || valueType === 'date') return dayjs(lineData?.[dataIndex]);
       if (lineData?.[dataIndex] === 'false') return false;
       if (lineData?.[dataIndex] === 'true') return true;
       if (hiddenField) return void 0;
@@ -260,8 +261,8 @@ const TooltipVerifyField: React.FC<TooltipVerifyFieldProps> = ({
                     ) {
                       onFieldChange(value?.target?.value || '', dataIndex, valueType);
                     } else {
-                      if (moment.isMoment(value)) {
-                        const formatValue = moment(value).format(
+                      if (isTimeInstance(value) && !(value instanceof Date)) {
+                        const formatValue = dayjs(value).format(
                           fieldConfig?.format ? fieldConfig.format : 'YYYY-MM-DD',
                         );
                         onFieldChange(formatValue, dataIndex, valueType, '');
