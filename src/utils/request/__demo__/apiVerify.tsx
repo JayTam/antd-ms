@@ -4,7 +4,6 @@
  */
 import { Button, Space } from 'antd';
 import dayjs from 'dayjs';
-import moment from 'moment';
 import request from './request';
 
 export interface ResponseData {
@@ -30,7 +29,7 @@ const Page = () => {
           z: 'zzz',
           executeDate1: new Date(),
           executeDate2: dayjs(),
-          executeDate3: moment(),
+          executeDate3: dayjs(),
         },
       );
     } catch (error) {

@@ -1,7 +1,6 @@
 import type { MsFormColumns } from '@jaytam/antd-ms';
 import { leafValueNotNil } from '@jaytam/antd-ms';
 import dayjs from 'dayjs';
-import moment from 'moment';
 import {
   deepMerge,
   flatColumnsDeep,
@@ -23,11 +22,9 @@ describe('trimValuesDeep 递归去空格', () => {
 
   test('时间类型', () => {
     const date = new Date();
-    const momentInstance = moment();
     const dayjsInstance = dayjs();
-    expect(trimValuesDeep({ date, moment: momentInstance, dayjs: dayjsInstance })).toStrictEqual({
+    expect(trimValuesDeep({ date, dayjs: dayjsInstance })).toStrictEqual({
       date,
-      moment: momentInstance,
       dayjs: dayjsInstance,
     });
   });
@@ -154,11 +151,9 @@ describe('trimValuesDeep 递归去空格', () => {
 describe('omitNilDeep 递归剔除 null 和 undefined', () => {
   test('时间类型', () => {
     const date = new Date();
-    const momentInstance = moment();
     const dayjsInstance = dayjs();
-    expect(omitNilDeep({ date, moment: momentInstance, dayjs: dayjsInstance })).toStrictEqual({
+    expect(omitNilDeep({ date, dayjs: dayjsInstance })).toStrictEqual({
       date,
-      moment: momentInstance,
       dayjs: dayjsInstance,
     });
   });
@@ -357,11 +352,9 @@ describe('omitEmptyDeep 递归剔除空元素', () => {
 
   test('时间类型', () => {
     const date = new Date();
-    const momentInstance = moment();
     const dayjsInstance = dayjs();
-    expect(omitEmptyDeep({ date, moment: momentInstance, dayjs: dayjsInstance })).toStrictEqual({
+    expect(omitEmptyDeep({ date, dayjs: dayjsInstance })).toStrictEqual({
       date,
-      moment: momentInstance,
       dayjs: dayjsInstance,
     });
   });
@@ -507,11 +500,9 @@ describe('omitPrivateDeep 递归剔除私有属性', () => {
 
   test('时间类型', () => {
     const date = new Date();
-    const momentInstance = moment();
     const dayjsInstance = dayjs();
-    expect(omitPrivateDeep({ date, moment: momentInstance, dayjs: dayjsInstance })).toStrictEqual({
+    expect(omitPrivateDeep({ date, dayjs: dayjsInstance })).toStrictEqual({
       date,
-      moment: momentInstance,
       dayjs: dayjsInstance,
     });
   });
@@ -552,7 +543,6 @@ describe('omitPrivateDeep 递归剔除私有属性', () => {
 });
 
 describe('transformToStringDeep 深度转换成字符串类型', () => {
-  const m = moment();
   const d = dayjs();
   const date = new Date();
   const originObj = {
@@ -561,7 +551,6 @@ describe('transformToStringDeep 深度转换成字符串类型', () => {
     num: 123,
     undefined: undefined,
     null: null,
-    date: m,
     date1: d,
     date2: date,
     date3: 1691152641991,
@@ -573,7 +562,6 @@ describe('transformToStringDeep 深度转换成字符串类型', () => {
     boolean: 'true',
     null: null,
     num: '123',
-    date: m,
     date1: d,
     date2: date,
     date3: '1691152641991',
@@ -587,7 +575,6 @@ describe('transformToStringDeep 深度转换成字符串类型', () => {
     123,
     undefined,
     null,
-    m,
     d,
     date,
     '1691152641991',
@@ -600,7 +587,6 @@ describe('transformToStringDeep 深度转换成字符串类型', () => {
     '123',
     undefined,
     null,
-    m,
     d,
     date,
     '1691152641991',

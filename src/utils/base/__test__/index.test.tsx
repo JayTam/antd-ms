@@ -1,5 +1,4 @@
 import dayjs from 'dayjs';
-import moment from 'moment';
 
 import {
   cloneDeepWithReactNode,
@@ -9,6 +8,15 @@ import {
   isTimestamp,
   isValueEmpty,
 } from '..';
+
+/** 鸭子类型的 legacy moment-like 对象，用于覆盖 isMoment 分支 */
+function createMomentLike(date = new Date()) {
+  return {
+    _isAMomentObject: true,
+    _d: date,
+    format: () => '',
+  };
+}
 
 describe('基础工具函数', () => {
   test('isTimestamp 时间戳判断', () => {
@@ -35,7 +43,7 @@ describe('基础工具函数', () => {
     expect(isValueEmpty(0)).toBeFalsy();
     expect(isValueEmpty('1')).toBeFalsy();
     expect(isValueEmpty(1)).toBeFalsy();
-    expect(isValueEmpty(moment())).toBeFalsy();
+    expect(isValueEmpty(dayjs())).toBeFalsy();
     expect(isValueEmpty(new Date())).toBeFalsy();
     expect(isValueEmpty(BigInt(0))).toBeFalsy();
     expect(isValueEmpty({ a: 'a' })).toBeFalsy();
@@ -76,7 +84,7 @@ describe('基础工具函数', () => {
   });
 
   test('isTimeInstance', () => {
-    expect(isTimeInstance(moment())).toBeTruthy();
+    expect(isTimeInstance(createMomentLike())).toBeTruthy();
     expect(isTimeInstance(new Date())).toBeTruthy();
     expect(isTimeInstance(dayjs())).toBeTruthy();
   });
@@ -96,8 +104,8 @@ describe('isTimeInstance', () => {
     expect(isTimeInstance(date)).toBe(true);
   });
 
-  it('should return true for a moment object', () => {
-    const m = moment();
+  it('should return true for a duck-typed moment-like object', () => {
+    const m = createMomentLike();
     expect(isTimeInstance(m)).toBe(true);
   });
 
