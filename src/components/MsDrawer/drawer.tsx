@@ -100,7 +100,7 @@ const MsDrawer = (props: MsDrawerProps) => {
         footer={isUndefined(footer) ? defaultFooterRender() : footer}
         onClose={handleClose}
         {...restProps}
-        className={classNames(className, isDualColumn ? 'ms-drawer-no-padding' : undefined)}
+        rootClassName={classNames(className, isDualColumn ? 'ms-drawer-no-padding' : undefined)}
       >
         {extraContentRender}
         <MsDrawerContainer {...props} />

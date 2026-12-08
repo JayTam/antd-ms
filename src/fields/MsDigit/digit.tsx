@@ -16,7 +16,7 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
     props;
   const context = useContext(ConfigProvider.ConfigContext);
   const prefixCls = context.getPrefixCls();
-  const innerRef = useRef<HTMLInputElement>(null);
+  const innerRef = useRef<MsDigitRef>(null);
   const composeRef = useComposeRef(ref, innerRef);
 
   const [focused, setFocused] = useState(false);

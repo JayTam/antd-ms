@@ -4,7 +4,7 @@ import type { BaseOptionType, CascaderRef, DefaultOptionType } from 'antd/es/cas
 import type { PropsWithChildren, ReactElement, Ref } from 'react';
 import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
 
-export type CascaderProps<DataNodeType = any> = Omit<
+export type CascaderProps<DataNodeType extends DefaultOptionType = DefaultOptionType> = Omit<
   AntCascaderProps<DataNodeType>,
   'value' | 'defaultValue' | 'onChange'
 > & {
@@ -16,9 +16,8 @@ export type CascaderProps<DataNodeType = any> = Omit<
   loadChildrenData?: (data: any) => Promise<any>;
 } & MsFiledRequestFieldPropsType;
 
-export type MsCascaderProps<DataNodeType> = MsFieldBasePropsWithRequest<
-  CascaderProps<DataNodeType>
->;
+export type MsCascaderProps<DataNodeType extends DefaultOptionType = DefaultOptionType> =
+  MsFieldBasePropsWithRequest<CascaderProps<DataNodeType>>;
 
 export type MsCascaderRef = Ref<CascaderRef>;
 
