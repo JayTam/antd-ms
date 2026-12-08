@@ -81,7 +81,12 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
   return (
     <MsConfigContext.Provider value={contextValue}>
       <LocaleContext.Provider value={locale || defaultLocaleData}>
-        <ConfigProvider prefixCls={prefixCls} theme={theme as any}>
+        <ConfigProvider
+          prefixCls={prefixCls}
+          theme={theme as any}
+          // antd6 去掉 Tag 默认 marginInlineEnd；保留 2.x 间距以免业务布局塌陷
+          tag={{ styles: { root: { marginInlineEnd: 8 } } }}
+        >
           {content}
         </ConfigProvider>
       </LocaleContext.Provider>

@@ -115,7 +115,7 @@ export default defineConfig({
       .set('@jaytam/request-ms', path.resolve(__dirname, 'packages/ms-request/src'))
       .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
 
-    // Phase B：库与 dumi-theme-antd 统一 antd@5，无需再按 issuer 拆 antd5 alias。
+    // Phase C：库与 dumi-theme-antd 统一 antd@6，无需再按 issuer 拆 antd5 alias。
 
     memo.plugin('monaco-editor-webpack-plugin').use(new MonacoWebpackPlugin());
     return memo;

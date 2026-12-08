@@ -15,5 +15,6 @@ export default defineConfig({
     '@jaytam/antd-ms/locale': path.join(__dirname, 'src/locale'),
     '@jaytam/antd-ms/utils': path.join(__dirname, 'src/utils'),
   },
+  // bundless 模式下 import 留给宿主解析；antd/icons 已为 peerDependencies，勿再打进 dependencies
   // more father 4 config: https://github.com/umijs/father-next/blob/master/docs/config.md
 });

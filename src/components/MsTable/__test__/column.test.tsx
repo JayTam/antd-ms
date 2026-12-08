@@ -60,7 +60,7 @@ describe('MsTable column 列项配置', () => {
         dataIndex: 'text',
         tooltip: '文本提示',
         tooltipProps: {
-          showArrow: false,
+          arrow: false,
         },
       },
     ];

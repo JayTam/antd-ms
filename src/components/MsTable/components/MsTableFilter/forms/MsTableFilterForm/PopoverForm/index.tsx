@@ -73,7 +73,7 @@ function PopoverForm<P, R, D>(props: PopoverFormProps<P, R, D>) {
               }}
             />
           }
-          showArrow={false}
+          arrow={false}
           trigger="click"
           // @ts-ignore antd 文档没有该属性，但是生效的，设置目的是初始化渲染请求 column.request
           forceRender={true}

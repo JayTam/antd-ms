@@ -22,14 +22,14 @@ function MsTablePagination<P, R, D>(props: MsTablePaginationProps<P, R, D>) {
         size="small"
         showSizeChanger
         showTotal={(value) => replaceMessage(currentLocale.countItem, { value })}
-        {...paginationProps}
+        {...(paginationProps as any)}
       />
     );
   }
 
   /* 游标分页器 */
   if (paginationType === 'cursor') {
-    return <MsTableCursorPagination {...paginationProps} />;
+    return <MsTableCursorPagination {...(paginationProps as any)} />;
   }
 
   return <></>;

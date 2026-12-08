@@ -15,8 +15,9 @@ export const FORMATE_TYPE = {
  * @param format 格式化
  * @returns
  */
-export function formateTime(date?: Dayjs | null, format?: DatePickerProps['format']) {
+export function formateTime(date?: Dayjs | Dayjs[] | null, format?: DatePickerProps['format']) {
   if (isNil(date)) return;
+  if (isArray(date)) return formateTime(date[0], format);
 
   const activeFormat = isArray(format) ? format[0] : format;
 

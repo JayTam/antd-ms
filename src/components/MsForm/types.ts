@@ -7,7 +7,6 @@ import type {
   FormProps,
   PopconfirmProps,
   RowProps,
-  StepProps,
   StepsProps,
 } from 'antd';
 import type { NotificationArgsProps as ArgsProps, TableColumnType as ColumnType } from 'antd';
@@ -181,7 +180,7 @@ export type MsFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
 export type MsFormStepItemType<D> = {
   title: React.ReactNode;
   columns: MsFormColumns<D>;
-} & StepProps;
+} & NonNullable<StepsProps['items']>[number];
 
 /** 表单提交栏的配置 */
 export type SubmitterType = {

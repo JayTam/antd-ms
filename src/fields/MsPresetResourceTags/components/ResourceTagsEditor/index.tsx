@@ -78,7 +78,7 @@ const ResourceTagsEditor: FC<ResourceTagsEditorProps> = (props) => {
     <Popover
       open={open}
       onOpenChange={setOpen}
-      showArrow={false}
+      arrow={false}
       overlayClassName="resource-tags-popover"
       content={
         <ResourceTagsSearchForm
@@ -88,7 +88,7 @@ const ResourceTagsEditor: FC<ResourceTagsEditorProps> = (props) => {
           onClose={() => setOpen(false)}
         />
       }
-      destroyTooltipOnHide
+      destroyOnHidden
       trigger="click"
       placement="bottom"
     >

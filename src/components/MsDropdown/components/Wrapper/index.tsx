@@ -90,7 +90,7 @@ const MsDropdownWrapper: React.FC<
   const handlePopConfirm = () => {
     setPopConfirmOpen(false);
     if (menuClickInfo) {
-      menu?.onClick?.(menuClickInfo);
+      menu?.onClick?.(menuClickInfo as any);
     }
   };
 
@@ -104,7 +104,7 @@ const MsDropdownWrapper: React.FC<
       setMenuClickInfo(info);
       setPopConfirmOpen(true);
     } else {
-      menu?.onClick?.(info);
+      menu?.onClick?.(info as any);
     }
   };
 
