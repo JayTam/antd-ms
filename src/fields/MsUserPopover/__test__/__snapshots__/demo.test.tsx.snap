@@ -15,17 +15,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           style="margin-right: 16px;"
         >
           <span
-            aria-describedby="test-id"
             class="user-avatar"
           >
             <div
               style="display: flex; align-items: center;"
             >
               <span
-                class="ant-badge"
+                class="ant-badge css-var-root"
               >
                 <span
-                  class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                  class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                   style="background-color: rgb(164, 205, 134);"
                 >
                   <span
@@ -37,7 +36,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                 </span>
                 <div
                   class="ant-scroll-number-custom-component delete-button"
-                  style="margin-top: 3px; right: 3px;"
+                  style="margin-top: 3px; inset-inline-end: 3px;"
                 >
                   <span
                     aria-label="close-circle"
@@ -75,17 +74,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           style="margin-right: 16px;"
         >
           <span
-            aria-describedby="test-id"
             class="user-avatar"
           >
             <div
               style="display: flex; align-items: center;"
             >
               <span
-                class="ant-badge"
+                class="ant-badge css-var-root"
               >
                 <span
-                  class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                  class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                   style="background-color: rgb(232, 167, 141);"
                 >
                   <span
@@ -97,7 +95,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                 </span>
                 <div
                   class="ant-scroll-number-custom-component delete-button"
-                  style="margin-top: 3px; right: 3px;"
+                  style="margin-top: 3px; inset-inline-end: 3px;"
                 >
                   <span
                     aria-label="close-circle"
@@ -175,31 +173,31 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
 exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopover form.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
       style="padding: 20px;"
     >
       <form
-        class="ant-form ant-form-horizontal"
+        class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
       >
         <div
-          class="ant-row"
-          style="margin-left: -16px; margin-right: -16px;"
+          class="ant-row css-var-root"
+          style="margin-inline: -16px;"
         >
           <div
-            class="ant-col ant-col-24"
-            style="padding-left: 16px; padding-right: 16px;"
+            class="ant-col ant-col-24 css-var-root"
+            style="padding-inline: 16px;"
           >
             <div
-              class="ant-form-item ant-form-item-horizontal"
+              class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
             >
               <div
-                class="ant-row ant-form-item-row"
+                class="ant-row ant-form-item-row css-var-root"
               >
                 <div
-                  class="ant-col ant-form-item-label ant-form-item-label-left"
+                  class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                   style="flex: 0 0 80px;"
                 >
                   <label
@@ -211,7 +209,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                   </label>
                 </div>
                 <div
-                  class="ant-col ant-form-item-control"
+                  class="ant-col ant-form-item-control css-var-root"
                 >
                   <div
                     class="ant-form-item-control-input"
@@ -234,17 +232,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                               style="margin-right: 16px;"
                             >
                               <span
-                                aria-describedby="test-id"
                                 class="user-avatar"
                               >
                                 <div
                                   style="display: flex; align-items: center;"
                                 >
                                   <span
-                                    class="ant-badge"
+                                    class="ant-badge css-var-root"
                                   >
                                     <span
-                                      class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                      class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                       style="background-color: rgb(164, 205, 134);"
                                     >
                                       <span
@@ -256,7 +253,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                     </span>
                                     <div
                                       class="ant-scroll-number-custom-component delete-button"
-                                      style="margin-top: 3px; right: 3px;"
+                                      style="margin-top: 3px; inset-inline-end: 3px;"
                                     >
                                       <span
                                         aria-label="close-circle"
@@ -294,17 +291,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                               style="margin-right: 16px;"
                             >
                               <span
-                                aria-describedby="test-id"
                                 class="user-avatar"
                               >
                                 <div
                                   style="display: flex; align-items: center;"
                                 >
                                   <span
-                                    class="ant-badge"
+                                    class="ant-badge css-var-root"
                                   >
                                     <span
-                                      class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                      class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                       style="background-color: rgb(232, 167, 141);"
                                     >
                                       <span
@@ -316,7 +312,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                     </span>
                                     <div
                                       class="ant-scroll-number-custom-component delete-button"
-                                      style="margin-top: 3px; right: 3px;"
+                                      style="margin-top: 3px; inset-inline-end: 3px;"
                                     >
                                       <span
                                         aria-label="close-circle"
@@ -396,17 +392,17 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           </div>
         </div>
         <div
-          class="ant-row ant-row-space-between"
+          class="ant-row ant-row-space-between css-var-root"
         >
           <div />
           <div
-            class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
+            class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
           >
             <div
               class="ant-space-item"
             >
               <button
-                class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+                class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
                 type="button"
               >
                 <span>
@@ -418,7 +414,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
               class="ant-space-item"
             >
               <button
-                class="ant-btn ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+                class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
                 type="button"
               >
                 <span>
@@ -440,7 +436,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
 exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopover read-mode.tsx 1`] = `
 <div>
   <span
-    class="ant-typography"
+    class="ant-typography css-var-root"
   >
     <div
       class="user-popover"
@@ -455,17 +451,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
             style="margin-right: 16px;"
           >
             <span
-              aria-describedby="test-id"
               class="user-avatar"
             >
               <div
                 style="display: flex; align-items: center;"
               >
                 <span
-                  class="ant-badge"
+                  class="ant-badge css-var-root"
                 >
                   <span
-                    class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                    class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                     style="background-color: rgb(164, 205, 134);"
                   >
                     <span
@@ -489,17 +484,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
             style="margin-right: 16px;"
           >
             <span
-              aria-describedby="test-id"
               class="user-avatar"
             >
               <div
                 style="display: flex; align-items: center;"
               >
                 <span
-                  class="ant-badge"
+                  class="ant-badge css-var-root"
                 >
                   <span
-                    class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                    class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                     style="background-color: rgb(232, 167, 141);"
                   >
                     <span
@@ -554,17 +548,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           style="margin-right: 16px;"
         >
           <span
-            aria-describedby="test-id"
             class="user-avatar"
           >
             <div
               style="display: flex; align-items: center;"
             >
               <span
-                class="ant-badge"
+                class="ant-badge css-var-root"
               >
                 <span
-                  class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                  class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                   style="background-color: rgb(164, 205, 134);"
                 >
                   <span
@@ -588,17 +581,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           style="margin-right: 16px;"
         >
           <span
-            aria-describedby="test-id"
             class="user-avatar"
           >
             <div
               style="display: flex; align-items: center;"
             >
               <span
-                class="ant-badge"
+                class="ant-badge css-var-root"
               >
                 <span
-                  class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                  class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                   style="background-color: rgb(232, 167, 141);"
                 >
                   <span
@@ -610,7 +602,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                 </span>
                 <div
                   class="ant-scroll-number-custom-component delete-button"
-                  style="margin-top: 3px; right: 3px;"
+                  style="margin-top: 3px; inset-inline-end: 3px;"
                 >
                   <span
                     aria-label="close-circle"
@@ -648,17 +640,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           style="margin-right: 16px;"
         >
           <span
-            aria-describedby="test-id"
             class="user-avatar"
           >
             <div
               style="display: flex; align-items: center;"
             >
               <span
-                class="ant-badge"
+                class="ant-badge css-var-root"
               >
                 <span
-                  class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                  class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                   style="background-color: rgb(232, 167, 141);"
                 >
                   <span
@@ -670,7 +661,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                 </span>
                 <div
                   class="ant-scroll-number-custom-component delete-button"
-                  style="margin-top: 3px; right: 3px;"
+                  style="margin-top: 3px; inset-inline-end: 3px;"
                 >
                   <span
                     aria-label="close-circle"
@@ -772,7 +763,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
 exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopover table.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -785,28 +776,28 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           class="ms-table-filter"
         >
           <div
-            class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
+            class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
+            style="margin-inline: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
-              class="ant-col"
-              style="padding-left: 4px; padding-right: 4px;"
+              class="ant-col css-var-root"
+              style="padding-inline: 4px;"
             >
               <div
-                class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
+                class="ant-row ant-row-no-wrap ant-row-top css-var-root"
+                style="margin-inline: -4px; row-gap: 8px;"
               >
                 <div
-                  class="ant-col"
-                  style="padding-left: 4px; padding-right: 4px;"
+                  class="ant-col css-var-root"
+                  style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal ms-query-form"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
                     id="MsTableForm"
                   >
                     <div
-                      class="ant-row"
-                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
+                      class="ant-row css-var-root"
+                      style="margin-inline: -4px; row-gap: 8px;"
                     />
                     <input
                       style="display: none;"
@@ -816,17 +807,17 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
               </div>
             </div>
             <div
-              class="ant-col"
-              style="padding-left: 4px; padding-right: 4px;"
+              class="ant-col css-var-root"
+              style="padding-inline: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-dropdown-trigger"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-dropdown-trigger"
                     type="button"
                   >
                     <span
@@ -858,8 +849,7 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                   class="ant-space-item"
                 >
                   <button
-                    aria-describedby="test-id"
-                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
                     type="button"
                   >
                     <span
@@ -892,7 +882,9 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
           </div>
         </div>
         <div
-          class="ant-spin-nested-loading"
+          aria-busy="false"
+          aria-live="polite"
+          class="ant-spin css-var-root"
         >
           <div
             class="ant-spin-container"
@@ -901,16 +893,18 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
               class="ms-table-content"
             >
               <div
-                class="ant-table-wrapper"
+                class="css-var-root ant-table-css-var ant-table-wrapper"
               >
                 <div
-                  class="ant-spin-nested-loading"
+                  aria-busy="false"
+                  aria-live="polite"
+                  class="ant-spin css-var-root"
                 >
                   <div
                     class="ant-spin-container"
                   >
                     <div
-                      class="ant-table ant-table-small ant-table-scroll-horizontal"
+                      class="ant-table ant-table-small css-var-root ant-table-css-var ant-table-fix-start-shadow ant-table-fix-end-shadow ant-table-scroll-horizontal"
                     >
                       <div
                         class="ant-table-container"
@@ -1014,62 +1008,63 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                               <tr
                                 aria-hidden="true"
                                 class="ant-table-measure-row"
-                                tabindex="-1"
+                                inert=""
+                                style="height: 0px; visibility: hidden;"
                               >
-                                <th
-                                  class="ant-table-measure-cell"
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     单个人员
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     多个人员
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     折叠人员
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     实例名称
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     IP地址
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     网络类型
                                   </div>
-                                </th>
+                                </td>
                               </tr>
                               <tr
                                 class="ant-table-row ant-table-row-level-0"
@@ -1085,17 +1080,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <span
-                                        aria-describedby="test-id"
                                         class="user-avatar"
                                       >
                                         <div
                                           style="display: flex; align-items: center;"
                                         >
                                           <span
-                                            class="ant-badge"
+                                            class="ant-badge css-var-root"
                                           >
                                             <span
-                                              class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                              class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                               style="background-color: rgb(164, 205, 134);"
                                             >
                                               <span
@@ -1127,14 +1121,13 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <div
-                                        class="ant-avatar-group"
+                                        class="ant-avatar-group css-var-root ant-avatar-css-var"
                                       >
                                         <span
-                                          aria-describedby="test-id"
                                           class="user-avatar"
                                         >
                                           <span
-                                            class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                            class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                             style="background: rgb(171, 180, 199);"
                                           >
                                             <span
@@ -1160,14 +1153,13 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <div
-                                        class="ant-avatar-group"
+                                        class="ant-avatar-group css-var-root ant-avatar-css-var"
                                       >
                                         <span
-                                          aria-describedby="test-id"
                                           class="user-avatar"
                                         >
                                           <span
-                                            class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                            class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                             style="background: rgb(171, 180, 199);"
                                           >
                                             <span
@@ -1216,17 +1208,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <span
-                                        aria-describedby="test-id"
                                         class="user-avatar"
                                       >
                                         <div
                                           style="display: flex; align-items: center;"
                                         >
                                           <span
-                                            class="ant-badge"
+                                            class="ant-badge css-var-root"
                                           >
                                             <span
-                                              class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                              class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                               style="background-color: rgb(164, 205, 134);"
                                             >
                                               <span
@@ -1258,14 +1249,13 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <div
-                                        class="ant-avatar-group"
+                                        class="ant-avatar-group css-var-root ant-avatar-css-var"
                                       >
                                         <span
-                                          aria-describedby="test-id"
                                           class="user-avatar"
                                         >
                                           <span
-                                            class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                            class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                             style="background: rgb(171, 180, 199);"
                                           >
                                             <span
@@ -1291,14 +1281,13 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <div
-                                        class="ant-avatar-group"
+                                        class="ant-avatar-group css-var-root ant-avatar-css-var"
                                       >
                                         <span
-                                          aria-describedby="test-id"
                                           class="user-avatar"
                                         >
                                           <span
-                                            class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                            class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                             style="background: rgb(171, 180, 199);"
                                           >
                                             <span
@@ -1347,17 +1336,16 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <span
-                                        aria-describedby="test-id"
                                         class="user-avatar"
                                       >
                                         <div
                                           style="display: flex; align-items: center;"
                                         >
                                           <span
-                                            class="ant-badge"
+                                            class="ant-badge css-var-root"
                                           >
                                             <span
-                                              class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                              class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                               style="background-color: rgb(164, 205, 134);"
                                             >
                                               <span
@@ -1389,14 +1377,13 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <div
-                                        class="ant-avatar-group"
+                                        class="ant-avatar-group css-var-root ant-avatar-css-var"
                                       >
                                         <span
-                                          aria-describedby="test-id"
                                           class="user-avatar"
                                         >
                                           <span
-                                            class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                            class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                             style="background: rgb(171, 180, 199);"
                                           >
                                             <span
@@ -1422,14 +1409,13 @@ exports[`MsFieldMsUserPopover 组件 demo 测试 正确渲染 MsFieldMsUserPopov
                                       style="width: 100%;"
                                     >
                                       <div
-                                        class="ant-avatar-group"
+                                        class="ant-avatar-group css-var-root ant-avatar-css-var"
                                       >
                                         <span
-                                          aria-describedby="test-id"
                                           class="user-avatar"
                                         >
                                           <span
-                                            class="ant-avatar ant-avatar-sm ant-avatar-circle"
+                                            class="ant-avatar ant-avatar-sm ant-avatar-circle css-var-root ant-avatar-css-var"
                                             style="background: rgb(171, 180, 199);"
                                           >
                                             <span

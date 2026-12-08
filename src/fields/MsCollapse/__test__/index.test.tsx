@@ -1,3 +1,4 @@
+import { getAntIcon } from '../../../tests/utils';
 import { MsField } from '@jaytam/antd-ms';
 import { act, fireEvent, render, waitFor } from '@testing-library/react';
 import { useState } from 'react';
@@ -43,9 +44,9 @@ describe('MsField-select，autoSelect=first', () => {
     const Test = setUp();
     const { findByTitle, findByRole } = render(<Test />);
     // 加载中
-    await expect(findByRole('img', { name: 'loading' })).resolves.toBeInTheDocument();
+    await waitFor(() => expect(getAntIcon('loading')).toBeInTheDocument());
     // 等到加载完毕
-    await waitFor(() => findByRole('img', { name: 'down' }));
+    await waitFor(() => expect(getAntIcon('down')).toBeInTheDocument());
     // 断言是否
     await expect(findByTitle('label=选项一 / key=1 / value=11')).resolves.toBeInTheDocument();
   });
@@ -53,20 +54,20 @@ describe('MsField-select，autoSelect=first', () => {
   test('当前有选中项，可选项更新，重新触发选中第一项', async () => {
     const Test = setUp();
     const { findByTitle, findByRole } = render(<Test />);
-    await waitFor(() => findByRole('img', { name: 'down' }));
+    await waitFor(() => expect(getAntIcon('down')).toBeInTheDocument());
     const refreshBtn = await findByRole('img', { name: 'sync' });
     act(() => {
       fireEvent.click(refreshBtn);
     });
-    await expect(findByRole('img', { name: 'loading' })).resolves.toBeInTheDocument();
-    await waitFor(() => findByRole('img', { name: 'down' }));
+    await waitFor(() => expect(getAntIcon('loading')).toBeInTheDocument());
+    await waitFor(() => expect(getAntIcon('down')).toBeInTheDocument());
     await expect(findByTitle('label=选项一 / key=2 / value=12')).resolves.toBeInTheDocument();
   });
 
   test('当前有选中项，可选项更新，重新触发选中第一项', async () => {
     const Test = setUp();
     const { findByTitle, findByRole, findByText, queryByRole } = render(<Test />);
-    await waitFor(() => findByRole('img', { name: 'down' }));
+    await waitFor(() => expect(getAntIcon('down')).toBeInTheDocument());
     await expect(findByTitle('label=选项一 / key=1 / value=11')).resolves.toBeInTheDocument();
     const clearBtn = await findByText('清空选项');
     act(() => {
@@ -77,7 +78,7 @@ describe('MsField-select，autoSelect=first', () => {
     act(() => {
       fireEvent.click(refreshBtn);
     });
-    await waitFor(() => findByRole('img', { name: 'down' }));
+    await waitFor(() => expect(getAntIcon('down')).toBeInTheDocument());
     await expect(findByTitle('label=选项一 / key=2 / value=12')).resolves.toBeInTheDocument();
   });
 });

@@ -6,44 +6,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-fa
     style="display: flex; align-items: center; width: 300px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -62,10 +50,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-fa
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span
@@ -102,44 +90,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-fi
     style="display: flex; align-items: center; width: 300px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -158,10 +134,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-fi
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span
@@ -198,44 +174,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-nu
     style="display: flex; align-items: center; width: 300px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -254,10 +218,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-nu
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span
@@ -294,44 +258,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-va
     style="display: flex; align-items: center; width: 300px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -350,10 +302,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-va
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span
@@ -387,46 +339,34 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect auto-va
 exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect basic.tsx 1`] = `
 <div>
   <div
-    class="ant-select ant-select-outlined ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+    class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-selector"
+      class="ant-select-content"
     >
-      <span
-        class="ant-select-selection-wrap"
-      >
-        <span
-          class="ant-select-selection-search"
-        >
-          <input
-            aria-autocomplete="list"
-            aria-controls="rc_select_TEST_OR_SSR_list"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            aria-owns="rc_select_TEST_OR_SSR_list"
-            autocomplete="off"
-            class="ant-select-selection-search-input"
-            id="rc_select_TEST_OR_SSR"
-            role="combobox"
-            type="search"
-            value=""
-          />
-        </span>
-        <span
-          class="ant-select-selection-placeholder"
-        />
-      </span>
+      <div
+        class="ant-select-placeholder"
+      />
+      <input
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+        autocomplete="new-password"
+        class="ant-select-input"
+        id="test-id"
+        role="combobox"
+        type="text"
+        value=""
+      />
     </div>
-    <span
-      aria-hidden="true"
-      class="ant-select-arrow"
-      style="user-select: none;"
-      unselectable="on"
+    <div
+      class="ant-select-suffix"
     >
       <span
+        aria-hidden="true"
         aria-label="down"
-        class="anticon anticon-down ant-select-suffix"
+        class="anticon anticon-down"
         role="img"
       >
         <svg
@@ -443,7 +383,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect basic.t
           />
         </svg>
       </span>
-    </span>
+    </div>
   </div>
 </div>
 `;
@@ -451,65 +391,45 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect basic.t
 exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect checked.tsx 1`] = `
 <div>
   <div
-    class="ant-select ant-select-outlined ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+    class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-selector"
+      class="ant-select-content"
     >
-      <span
-        class="ant-select-selection-wrap"
+      <div
+        class="ant-select-content-item ant-select-content-item-prefix"
+        style="opacity: 1;"
       >
         <div
-          class="ant-select-selection-overflow"
-        >
-          <div
-            class="ant-select-selection-overflow-item ant-select-selection-overflow-item-suffix"
-            style="opacity: 1;"
-          >
-            <div
-              class="ant-select-selection-search"
-              style="width: 0px;"
-            >
-              <input
-                aria-autocomplete="list"
-                aria-controls="rc_select_TEST_OR_SSR_list"
-                aria-expanded="false"
-                aria-haspopup="listbox"
-                aria-owns="rc_select_TEST_OR_SSR_list"
-                autocomplete="off"
-                class="ant-select-selection-search-input"
-                id="rc_select_TEST_OR_SSR"
-                readonly=""
-                role="combobox"
-                style="opacity: 0;"
-                type="search"
-                unselectable="on"
-                value=""
-              />
-              <span
-                aria-hidden="true"
-                class="ant-select-selection-search-mirror"
-              >
-                 
-              </span>
-            </div>
-          </div>
-        </div>
-        <span
-          class="ant-select-selection-placeholder"
+          class="ant-select-placeholder"
         />
-      </span>
+      </div>
+      <div
+        class="ant-select-content-item ant-select-content-item-suffix"
+        style="opacity: 1;"
+      >
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          style="--select-input-width: 0;"
+          type="text"
+          value=""
+        />
+      </div>
     </div>
-    <span
-      aria-hidden="true"
-      class="ant-select-arrow"
-      style="user-select: none;"
-      unselectable="on"
+    <div
+      class="ant-select-suffix"
     >
       <span
+        aria-hidden="true"
         aria-label="down"
-        class="anticon anticon-down ant-select-suffix"
+        class="anticon anticon-down"
         role="img"
       >
         <svg
@@ -526,7 +446,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect checked
           />
         </svg>
       </span>
-    </span>
+    </div>
   </div>
 </div>
 `;
@@ -537,44 +457,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect first.t
     style="display: flex; align-items: center; width: 300px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -593,10 +501,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect first.t
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span
@@ -630,55 +538,43 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect first.t
 exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect label-in-value.tsx 1`] = `
 <div>
   <div
-    class="ant-row"
-    style="margin-left: -10px; margin-right: -10px;"
+    class="ant-row css-var-root"
+    style="margin-inline: -10px;"
   >
     <div
-      class="ant-col"
-      style="padding-left: 10px; padding-right: 10px;"
+      class="ant-col css-var-root"
+      style="padding-inline: 10px;"
     >
       单选：
       <div
-        class="ant-select ant-select-outlined ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+        class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
         style="width: 200px;"
       >
         <div
-          class="ant-select-selector"
+          class="ant-select-content"
         >
-          <span
-            class="ant-select-selection-wrap"
-          >
-            <span
-              class="ant-select-selection-search"
-            >
-              <input
-                aria-autocomplete="list"
-                aria-controls="rc_select_TEST_OR_SSR_list"
-                aria-expanded="false"
-                aria-haspopup="listbox"
-                aria-owns="rc_select_TEST_OR_SSR_list"
-                autocomplete="off"
-                class="ant-select-selection-search-input"
-                id="rc_select_TEST_OR_SSR"
-                role="combobox"
-                type="search"
-                value=""
-              />
-            </span>
-            <span
-              class="ant-select-selection-placeholder"
-            />
-          </span>
+          <div
+            class="ant-select-placeholder"
+          />
+          <input
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            autocomplete="new-password"
+            class="ant-select-input"
+            id="test-id"
+            role="combobox"
+            type="text"
+            value=""
+          />
         </div>
-        <span
-          aria-hidden="true"
-          class="ant-select-arrow"
-          style="user-select: none;"
-          unselectable="on"
+        <div
+          class="ant-select-suffix"
         >
           <span
+            aria-hidden="true"
             aria-label="down"
-            class="anticon anticon-down ant-select-suffix"
+            class="anticon anticon-down"
             role="img"
           >
             <svg
@@ -695,78 +591,58 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect label-i
               />
             </svg>
           </span>
-        </span>
+        </div>
       </div>
       <p>
         字段值：
       </p>
     </div>
     <div
-      class="ant-col"
-      style="padding-left: 10px; padding-right: 10px;"
+      class="ant-col css-var-root"
+      style="padding-inline: 10px;"
     >
       <div>
         多选：
         <div
-          class="ant-select ant-select-outlined ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+          class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
           style="width: 200px;"
         >
           <div
-            class="ant-select-selector"
+            class="ant-select-content"
           >
-            <span
-              class="ant-select-selection-wrap"
+            <div
+              class="ant-select-content-item ant-select-content-item-prefix"
+              style="opacity: 1;"
             >
               <div
-                class="ant-select-selection-overflow"
-              >
-                <div
-                  class="ant-select-selection-overflow-item ant-select-selection-overflow-item-suffix"
-                  style="opacity: 1;"
-                >
-                  <div
-                    class="ant-select-selection-search"
-                    style="width: 0px;"
-                  >
-                    <input
-                      aria-autocomplete="list"
-                      aria-controls="rc_select_TEST_OR_SSR_list"
-                      aria-expanded="false"
-                      aria-haspopup="listbox"
-                      aria-owns="rc_select_TEST_OR_SSR_list"
-                      autocomplete="off"
-                      class="ant-select-selection-search-input"
-                      id="rc_select_TEST_OR_SSR"
-                      readonly=""
-                      role="combobox"
-                      style="opacity: 0;"
-                      type="search"
-                      unselectable="on"
-                      value=""
-                    />
-                    <span
-                      aria-hidden="true"
-                      class="ant-select-selection-search-mirror"
-                    >
-                       
-                    </span>
-                  </div>
-                </div>
-              </div>
-              <span
-                class="ant-select-selection-placeholder"
+                class="ant-select-placeholder"
               />
-            </span>
+            </div>
+            <div
+              class="ant-select-content-item ant-select-content-item-suffix"
+              style="opacity: 1;"
+            >
+              <input
+                aria-autocomplete="list"
+                aria-expanded="false"
+                aria-haspopup="listbox"
+                autocomplete="new-password"
+                class="ant-select-input"
+                id="test-id"
+                role="combobox"
+                style="--select-input-width: 0;"
+                type="text"
+                value=""
+              />
+            </div>
           </div>
-          <span
-            aria-hidden="true"
-            class="ant-select-arrow"
-            style="user-select: none;"
-            unselectable="on"
+          <div
+            class="ant-select-suffix"
           >
             <span
+              aria-hidden="true"
               aria-label="down"
-              class="anticon anticon-down ant-select-suffix"
+              class="anticon anticon-down"
               role="img"
             >
               <svg
@@ -783,7 +659,7 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect label-i
                 />
               </svg>
             </span>
-          </span>
+          </div>
         </div>
       </div>
       <p>
@@ -800,44 +676,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect request
     style="display: flex; align-items: center; width: 200px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -856,10 +720,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect request
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span
@@ -896,44 +760,32 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect search.
     style="display: flex; align-items: center; width: 200px;"
   >
     <div
-      class="ant-select ant-select-outlined initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+      class="ant-select ant-select-outlined initial-loading css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading ant-select-show-search"
       style="width: 100%;"
     >
       <div
-        class="ant-select-selector"
+        class="ant-select-content"
       >
-        <span
-          class="ant-select-selection-wrap"
-        >
-          <span
-            class="ant-select-selection-search"
-          >
-            <input
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          />
-        </span>
+        <div
+          class="ant-select-placeholder"
+        />
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="new-password"
+          class="ant-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
       </div>
-      <span
-        aria-hidden="true"
-        class="ant-select-arrow ant-select-arrow-loading"
-        style="user-select: none;"
-        unselectable="on"
+      <div
+        class="ant-select-suffix ant-select-suffix-loading"
       >
         <span
+          aria-hidden="true"
           aria-label="loading"
           class="anticon anticon-loading anticon-spin"
           role="img"
@@ -952,10 +804,10 @@ exports[`MsFieldMsSelect 组件 demo 测试 正确渲染 MsFieldMsSelect search.
             />
           </svg>
         </span>
-      </span>
+      </div>
     </div>
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-icon-only"
       type="button"
     >
       <span

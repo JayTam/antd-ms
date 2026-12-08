@@ -6,7 +6,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy basic.tsx 1`] = `
     class="ms-copy"
   >
     <button
-      class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -20,7 +20,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy basic.tsx 1`] = `
 exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small"
+    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
   >
     <div
       class="ant-space-item"
@@ -30,7 +30,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
       >
         我是需要复制的文本
         <button
-          class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
           type="button"
         >
           <span
@@ -68,7 +68,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
       >
         我是展示的元素，需要复制的文本在text配置
         <button
-          class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
           type="button"
         >
           <span
@@ -106,7 +106,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy copyable.tsx 1`] = `
       >
         改变复制按钮颜色
         <button
-          class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+          class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
           type="button"
         >
           <span
@@ -165,7 +165,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy ellipsis.tsx 1`] = `
         我是超长的文字描述，我是超长的文字描述，我是超长的文字描述，我是超长的文字描述
       </div>
       <button
-        class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
+        class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action"
         type="button"
       >
         <span
@@ -205,7 +205,7 @@ exports[`MsCopy 组件 demo 测试 正确渲染 MsCopy hover.tsx 1`] = `
   >
     hover 显示复制按钮
     <button
-      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action ms-copy-hover-action"
+      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only ms-copy-action ms-copy-hover-action"
       type="button"
     >
       <span

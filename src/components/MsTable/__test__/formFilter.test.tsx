@@ -154,7 +154,10 @@ describe('MsTable query 筛选器类型', () => {
 
     // await fireClickAntSelectOption('ms-query-merged-select', 'IP地址'); 因为挂载到 body，不是挂载到父元素，换成下面写法
     await act(async () => {
-      const selectDropdownTrigger = document.body.querySelector('.ant-select-selector');
+      const selectDropdownTrigger =
+        document.body.querySelector('.ant-select-selector') ||
+        document.body.querySelector('.ant-select-content') ||
+        document.body.querySelector('.ant-select input');
       if (selectDropdownTrigger) {
         fireEvent.mouseDown(selectDropdownTrigger);
       }
@@ -162,14 +165,17 @@ describe('MsTable query 筛选器类型', () => {
 
     await act(async () => {
       const selectDropdownTrigger = document.querySelector('.rc-virtual-list') as HTMLElement;
-      const option = getByTitle(selectDropdownTrigger, 'IP地址');
+      const option = document.querySelector('.ant-select-item-option[title="IP地址"]') || getByTitle(selectDropdownTrigger, 'IP地址');
       fireEvent.click(option);
     });
     expect(screen.queryByPlaceholderText('请输入IP地址')).not.toBeNull();
     // await fireClickAntSelectOption('ms-query-merged-select', '实例名称'); 因为挂载到 body，不是挂载到父元素，换成下面写法
     await act(async () => {
       // 因为挂载到 body，不是挂载到父元素
-      const selectDropdownTrigger = document.body.querySelector('.ant-select-selector');
+      const selectDropdownTrigger =
+        document.body.querySelector('.ant-select-selector') ||
+        document.body.querySelector('.ant-select-content') ||
+        document.body.querySelector('.ant-select input');
       if (selectDropdownTrigger) {
         fireEvent.mouseDown(selectDropdownTrigger);
       }
@@ -177,7 +183,7 @@ describe('MsTable query 筛选器类型', () => {
 
     await act(async () => {
       const selectDropdownTrigger = document.querySelector('.rc-virtual-list') as HTMLElement;
-      const option = getByTitle(selectDropdownTrigger, '实例名称');
+      const option = document.querySelector('.ant-select-item-option[title="实例名称"]') || getByTitle(selectDropdownTrigger, '实例名称');
       fireEvent.click(option);
     });
     expect(screen.queryByPlaceholderText('请输入实例名称')).not.toBeNull();

@@ -14,7 +14,6 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
         class="ms-doc-tips"
       >
         <span
-          aria-describedby="test-id"
           aria-label="question-circle"
           class="anticon anticon-question-circle"
           role="img"
@@ -40,7 +39,7 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
       </div>
     </div>
     <div
-      class="ant-divider ant-divider-horizontal"
+      class="ant-divider css-var-root ant-divider-horizontal ant-divider-rail"
       role="separator"
     />
     <div
@@ -56,7 +55,6 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
         class="ms-doc-tips"
       >
         <span
-          aria-describedby="test-id"
           aria-label="question-circle"
           class="anticon anticon-question-circle"
           role="img"
@@ -82,7 +80,7 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
       </div>
     </div>
     <div
-      class="ant-divider ant-divider-horizontal"
+      class="ant-divider css-var-root ant-divider-horizontal ant-divider-rail"
       role="separator"
     />
     <div>
@@ -97,7 +95,9 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
       >
         <div>
           <div
-            class="ant-spin-nested-loading"
+            aria-busy="false"
+            aria-live="polite"
+            class="ant-spin css-var-root"
           >
             <div
               class="ant-spin-container"

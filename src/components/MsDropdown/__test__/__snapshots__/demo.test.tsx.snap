@@ -4,7 +4,7 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown children.tsx 1`] 
 <div>
   <div>
     <a
-      class="ant-dropdown-trigger ms-dropdown"
+      class="ant-dropdown-trigger"
     >
       自定义的children
     </a>
@@ -15,17 +15,16 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown children.tsx 1`] 
 exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown confirm.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
   >
     <div
       class="ant-space-item"
     >
       <div
-        aria-describedby="test-id"
-        class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-card"
+        class="ms-dropdown-trigger ms-dropdown-trigger-card"
       >
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
+          class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content css-var-root"
           style="column-gap: 8px; row-gap: 8px;"
         >
           <div
@@ -69,12 +68,10 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown confirm.tsx 1`] =
         class="ant-space-compact ant-space-compact-block ant-dropdown-button ms-dropdown"
       >
         <button
-          class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-compact-item ant-btn-compact-first-item"
+          class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-compact-item ant-btn-compact-first-item"
           type="button"
         >
-          <span
-            aria-describedby="test-id"
-          >
+          <span>
             button
           </span>
         </button>
@@ -110,7 +107,7 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown confirm.tsx 1`] =
 exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small"
+    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
     style="font-size: 14px;"
   >
     <div
@@ -130,46 +127,50 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     <div
       class="ant-space-item"
     >
-      <div
-        class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-text"
+      <span
+        class="ant-dropdown-trigger"
       >
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
-          style="column-gap: 8px; row-gap: 8px;"
+          class="ant-dropdown-trigger ms-dropdown-trigger ms-dropdown-trigger-text"
         >
           <div
-            class="ant-space-item"
-          >
-            text样式
-          </div>
-          <div
-            class="ant-space-item"
+            class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content css-var-root"
+            style="column-gap: 8px; row-gap: 8px;"
           >
             <div
-              class="ms-trigger-arrow"
+              class="ant-space-item"
             >
-              <span
-                class="anticon"
-                role="img"
-                style="font-size: 12px; color: rgb(152, 162, 170);"
+              text样式
+            </div>
+            <div
+              class="ant-space-item"
+            >
+              <div
+                class="ms-trigger-arrow"
               >
-                <svg
-                  aria-hidden="true"
-                  class=""
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  width="1em"
+                <span
+                  class="anticon"
+                  role="img"
+                  style="font-size: 12px; color: rgb(152, 162, 170);"
                 >
-                  <use
-                    xlink:href="#icon-xiala1"
-                  />
-                </svg>
-              </span>
+                  <svg
+                    aria-hidden="true"
+                    class=""
+                    fill="currentColor"
+                    focusable="false"
+                    height="1em"
+                    width="1em"
+                  >
+                    <use
+                      xlink:href="#icon-xiala1"
+                    />
+                  </svg>
+                </span>
+              </div>
             </div>
           </div>
         </div>
-      </div>
+      </span>
     </div>
     <div
       class="ant-space-item"
@@ -191,95 +192,103 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
       class="ant-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
+        class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
       >
         <div
           class="ant-space-item"
         >
-          <div
-            class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-button"
+          <span
+            class="ant-dropdown-trigger"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
-              style="column-gap: 8px; row-gap: 8px;"
+              class="ant-dropdown-trigger ms-dropdown-trigger ms-dropdown-trigger-button"
             >
               <div
-                class="ant-space-item"
-              >
-                按钮
-              </div>
-              <div
-                class="ant-space-item"
+                class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content css-var-root"
+                style="column-gap: 8px; row-gap: 8px;"
               >
                 <div
-                  class="ms-trigger-arrow"
+                  class="ant-space-item"
                 >
-                  <span
-                    class="anticon"
-                    role="img"
-                    style="font-size: 12px; color: rgb(152, 162, 170);"
+                  按钮
+                </div>
+                <div
+                  class="ant-space-item"
+                >
+                  <div
+                    class="ms-trigger-arrow"
                   >
-                    <svg
-                      aria-hidden="true"
-                      class=""
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      width="1em"
+                    <span
+                      class="anticon"
+                      role="img"
+                      style="font-size: 12px; color: rgb(152, 162, 170);"
                     >
-                      <use
-                        xlink:href="#icon-xiala1"
-                      />
-                    </svg>
-                  </span>
+                      <svg
+                        aria-hidden="true"
+                        class=""
+                        fill="currentColor"
+                        focusable="false"
+                        height="1em"
+                        width="1em"
+                      >
+                        <use
+                          xlink:href="#icon-xiala1"
+                        />
+                      </svg>
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          </span>
         </div>
         <div
           class="ant-space-item"
         >
-          <div
-            class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-button ms-dropdown-trigger-button-primary"
+          <span
+            class="ant-dropdown-trigger"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
-              style="column-gap: 8px; row-gap: 8px;"
+              class="ant-dropdown-trigger ms-dropdown-trigger ms-dropdown-trigger-button ms-dropdown-trigger-button-primary"
             >
               <div
-                class="ant-space-item"
-              >
-                主色按钮
-              </div>
-              <div
-                class="ant-space-item"
+                class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content css-var-root"
+                style="column-gap: 8px; row-gap: 8px;"
               >
                 <div
-                  class="ms-trigger-arrow"
+                  class="ant-space-item"
                 >
-                  <span
-                    class="anticon"
-                    role="img"
-                    style="font-size: 12px;"
+                  主色按钮
+                </div>
+                <div
+                  class="ant-space-item"
+                >
+                  <div
+                    class="ms-trigger-arrow"
                   >
-                    <svg
-                      aria-hidden="true"
-                      class=""
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      width="1em"
+                    <span
+                      class="anticon"
+                      role="img"
+                      style="font-size: 12px;"
                     >
-                      <use
-                        xlink:href="#icon-xiala1"
-                      />
-                    </svg>
-                  </span>
+                      <svg
+                        aria-hidden="true"
+                        class=""
+                        fill="currentColor"
+                        focusable="false"
+                        height="1em"
+                        width="1em"
+                      >
+                        <use
+                          xlink:href="#icon-xiala1"
+                        />
+                      </svg>
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          </span>
         </div>
       </div>
     </div>
@@ -302,46 +311,50 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     <div
       class="ant-space-item"
     >
-      <div
-        class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-card"
+      <span
+        class="ant-dropdown-trigger"
       >
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
-          style="column-gap: 8px; row-gap: 8px;"
+          class="ant-dropdown-trigger ms-dropdown-trigger ms-dropdown-trigger-card"
         >
           <div
-            class="ant-space-item"
-          >
-            card样式
-          </div>
-          <div
-            class="ant-space-item"
+            class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content css-var-root"
+            style="column-gap: 8px; row-gap: 8px;"
           >
             <div
-              class="ms-trigger-arrow"
+              class="ant-space-item"
             >
-              <span
-                class="anticon"
-                role="img"
-                style="font-size: 12px; color: rgb(152, 162, 170);"
+              card样式
+            </div>
+            <div
+              class="ant-space-item"
+            >
+              <div
+                class="ms-trigger-arrow"
               >
-                <svg
-                  aria-hidden="true"
-                  class=""
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  width="1em"
+                <span
+                  class="anticon"
+                  role="img"
+                  style="font-size: 12px; color: rgb(152, 162, 170);"
                 >
-                  <use
-                    xlink:href="#icon-xiala1"
-                  />
-                </svg>
-              </span>
+                  <svg
+                    aria-hidden="true"
+                    class=""
+                    fill="currentColor"
+                    focusable="false"
+                    height="1em"
+                    width="1em"
+                  >
+                    <use
+                      xlink:href="#icon-xiala1"
+                    />
+                  </svg>
+                </span>
+              </div>
             </div>
           </div>
         </div>
-      </div>
+      </span>
     </div>
   </div>
 </div>

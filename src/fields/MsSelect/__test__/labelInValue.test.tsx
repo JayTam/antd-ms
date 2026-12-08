@@ -2,6 +2,30 @@ import { MsField } from '@jaytam/antd-ms';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { useState } from 'react';
 
+const openSelect = () => {
+  const select =
+    document.querySelector('.ant-select-selector') ||
+    document.querySelector('.ant-select-content') ||
+    document.querySelector('.ant-select input') ||
+    document.querySelector('.ant-select');
+  if (select) {
+    fireEvent.mouseDown(select);
+    fireEvent.click(select);
+  }
+};
+
+const clickOption = (label: string) => {
+  const option =
+    (document.querySelector(
+      `.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option[title="${label}"]`,
+    ) as HTMLElement | null) ||
+    (document.querySelector(
+      `.ant-select-item-option[title="${label}"]`,
+    ) as HTMLElement | null) ||
+    screen.getByText(label);
+  fireEvent.click(option);
+};
+
 const setup = async (initialValue: any, fieldProps: any = {}) => {
   const Test = () => {
     const [value, onChange] = useState(initialValue);
@@ -40,12 +64,11 @@ describe('MsSelect labelInValue', () => {
     expect(valueNode.textContent).toBe('1');
 
     await act(async () => {
-      const select = document.querySelector('.ant-select-selector');
-      if (select) fireEvent.mouseDown(select);
+      openSelect();
     });
 
     await act(async () => {
-      fireEvent.click(screen.getByTitle('选项二'));
+      clickOption('选项二');
     });
 
     expect(valueNode.textContent).toBe('2');
@@ -57,12 +80,11 @@ describe('MsSelect labelInValue', () => {
     expect(valueNode.textContent).toBe(JSON.stringify({ label: '选项一', value: '1' }));
 
     await act(async () => {
-      const select = document.querySelector('.ant-select-selector');
-      if (select) fireEvent.mouseDown(select);
+      openSelect();
     });
 
     await act(async () => {
-      fireEvent.click(screen.getByTitle('选项二'));
+      clickOption('选项二');
     });
 
     expect(valueNode.textContent).toBe(JSON.stringify({ label: '选项二', value: '2' }));
@@ -74,16 +96,15 @@ describe('MsSelect labelInValue', () => {
     expect(valueNode.textContent).toBe(JSON.stringify([{ label: '选项一', value: '1' }]));
 
     await act(async () => {
-      const select = document.querySelector('.ant-select-selector');
-      if (select) fireEvent.mouseDown(select);
+      openSelect();
     });
 
     await act(async () => {
-      fireEvent.click(screen.getByTitle('选项二'));
+      clickOption('选项二');
     });
 
     await act(async () => {
-      fireEvent.click(screen.getByTitle('选项三'));
+      clickOption('选项三');
     });
 
     expect(valueNode.textContent).toBe(

@@ -3,7 +3,7 @@
 exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -19,8 +19,7 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              aria-describedby="test-id"
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
             >
               菜单类型
             </h3>
@@ -30,10 +29,11 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
           style="padding-bottom: 16px;"
         >
           <div
-            class="ant-radio-group ant-radio-group-outline"
+            class="ant-radio-group ant-radio-group-outline css-var-root ant-radio-css-var"
+            role="radiogroup"
           >
             <label
-              class="ant-radio-button-wrapper ant-radio-button-wrapper-checked"
+              class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-root ant-radio-css-var"
             >
               <span
                 class="ant-radio-button ant-radio-button-checked"
@@ -45,9 +45,6 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                   type="radio"
                   value="1"
                 />
-                <span
-                  class="ant-radio-button-inner"
-                />
               </span>
               <span
                 class="ant-radio-button-label"
@@ -56,7 +53,7 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
               </span>
             </label>
             <label
-              class="ant-radio-button-wrapper"
+              class="ant-radio-button-wrapper css-var-root ant-radio-css-var"
             >
               <span
                 class="ant-radio-button"
@@ -66,9 +63,6 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                   name="test-id"
                   type="radio"
                   value="2"
-                />
-                <span
-                  class="ant-radio-button-inner"
                 />
               </span>
               <span
@@ -83,41 +77,41 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
           class="ms-table-filter"
         >
           <div
-            class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
+            class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
+            style="margin-inline: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
-              class="ant-col"
-              style="padding-left: 4px; padding-right: 4px;"
+              class="ant-col css-var-root"
+              style="padding-inline: 4px;"
             >
               <div
-                class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
+                class="ant-row ant-row-no-wrap ant-row-top css-var-root"
+                style="margin-inline: -4px; row-gap: 8px;"
               >
                 <div
-                  class="ant-col"
-                  style="padding-left: 4px; padding-right: 4px;"
+                  class="ant-col css-var-root"
+                  style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal ms-query-form"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
                     id="MsTableForm"
                   >
                     <div
-                      class="ant-row"
-                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
+                      class="ant-row css-var-root"
+                      style="margin-inline: -4px; row-gap: 8px;"
                     >
                       <div
-                        class="ant-col"
-                        style="padding-left: 4px; padding-right: 4px;"
+                        class="ant-col css-var-root"
+                        style="padding-inline: 4px;"
                       >
                         <div
-                          class="ant-form-item ant-form-item-horizontal"
+                          class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                         >
                           <div
-                            class="ant-row ant-form-item-row"
+                            class="ant-row ant-form-item-row css-var-root"
                           >
                             <div
-                              class="ant-col ant-form-item-control"
+                              class="ant-col ant-form-item-control css-var-root"
                             >
                               <div
                                 class="ant-form-item-control-input"
@@ -125,91 +119,83 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                                 <div
                                   class="ant-form-item-control-input-content"
                                 >
-                                  <span
-                                    class="ant-input-group ant-input-group-compact ms-select-query"
+                                  <div
+                                    class="ant-space-compact ant-input-group css-var-root ant-input-group-compact ms-select-query"
                                   >
-                                    <span
-                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
+                                    <div
+                                      class="ant-space-compact ant-input-search css-var-root ms-select-query-search"
                                     >
                                       <span
-                                        class="ant-input-wrapper ant-input-group"
+                                        class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
                                       >
+                                        <input
+                                          class="ant-input"
+                                          id="MsTableForm_ip"
+                                          placeholder="请输入IP地址(新窗口打开)"
+                                          type="search"
+                                          value=""
+                                        />
                                         <span
-                                          class="ant-input-affix-wrapper ant-input-outlined"
-                                        >
-                                          <input
-                                            class="ant-input"
-                                            id="MsTableForm_ip"
-                                            placeholder="请输入IP地址(新窗口打开)"
-                                            type="search"
-                                            value=""
-                                          />
-                                          <span
-                                            class="ant-input-suffix"
-                                          >
-                                            <button
-                                              class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              tabindex="-1"
-                                              type="button"
-                                            >
-                                              <span
-                                                aria-label="close-circle"
-                                                class="anticon anticon-close-circle"
-                                                role="img"
-                                              >
-                                                <svg
-                                                  aria-hidden="true"
-                                                  data-icon="close-circle"
-                                                  fill="currentColor"
-                                                  fill-rule="evenodd"
-                                                  focusable="false"
-                                                  height="1em"
-                                                  viewBox="64 64 896 896"
-                                                  width="1em"
-                                                >
-                                                  <path
-                                                    d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-                                                  />
-                                                </svg>
-                                              </span>
-                                            </button>
-                                          </span>
-                                        </span>
-                                        <span
-                                          class="ant-input-group-addon"
+                                          class="ant-input-suffix"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
+                                            aria-label="Clear"
+                                            class="ant-input-clear-icon ant-input-clear-icon-hidden"
                                             type="button"
                                           >
                                             <span
-                                              class="ant-btn-icon"
+                                              aria-label="close-circle"
+                                              class="anticon anticon-close-circle"
+                                              role="img"
                                             >
-                                              <span
-                                                aria-label="search"
-                                                class="anticon anticon-search"
-                                                role="img"
+                                              <svg
+                                                aria-hidden="true"
+                                                data-icon="close-circle"
+                                                fill="currentColor"
+                                                fill-rule="evenodd"
+                                                focusable="false"
+                                                height="1em"
+                                                viewBox="64 64 896 896"
+                                                width="1em"
                                               >
-                                                <svg
-                                                  aria-hidden="true"
-                                                  data-icon="search"
-                                                  fill="currentColor"
-                                                  focusable="false"
-                                                  height="1em"
-                                                  viewBox="64 64 896 896"
-                                                  width="1em"
-                                                >
-                                                  <path
-                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                  />
-                                                </svg>
-                                              </span>
+                                                <path
+                                                  d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
+                                                />
+                                              </svg>
                                             </span>
                                           </button>
                                         </span>
                                       </span>
-                                    </span>
-                                  </span>
+                                      <button
+                                        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+                                        type="button"
+                                      >
+                                        <span
+                                          class="ant-btn-icon"
+                                        >
+                                          <span
+                                            aria-label="search"
+                                            class="anticon anticon-search"
+                                            role="img"
+                                          >
+                                            <svg
+                                              aria-hidden="true"
+                                              data-icon="search"
+                                              fill="currentColor"
+                                              focusable="false"
+                                              height="1em"
+                                              viewBox="64 64 896 896"
+                                              width="1em"
+                                            >
+                                              <path
+                                                d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                              />
+                                            </svg>
+                                          </span>
+                                        </span>
+                                      </button>
+                                    </div>
+                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -225,18 +211,17 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
               </div>
             </div>
             <div
-              class="ant-col"
-              style="padding-left: 4px; padding-right: 4px;"
+              class="ant-col css-var-root"
+              style="padding-inline: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    aria-describedby="test-id"
-                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
@@ -268,7 +253,7 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-dropdown-trigger"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-dropdown-trigger"
                     type="button"
                   >
                     <span
@@ -300,8 +285,7 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                   class="ant-space-item"
                 >
                   <button
-                    aria-describedby="test-id"
-                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
                     type="button"
                   >
                     <span
@@ -334,7 +318,9 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-spin-nested-loading"
+          aria-busy="false"
+          aria-live="polite"
+          class="ant-spin css-var-root"
         >
           <div
             class="ant-spin-container"
@@ -343,16 +329,18 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
               class="ms-table-content"
             >
               <div
-                class="ant-table-wrapper"
+                class="css-var-root ant-table-css-var ant-table-wrapper"
               >
                 <div
-                  class="ant-spin-nested-loading"
+                  aria-busy="false"
+                  aria-live="polite"
+                  class="ant-spin css-var-root"
                 >
                   <div
                     class="ant-spin-container"
                   >
                     <div
-                      class="ant-table ant-table-small ant-table-empty ant-table-scroll-horizontal"
+                      class="ant-table ant-table-small ant-table-empty css-var-root ant-table-css-var ant-table-fix-start-shadow ant-table-fix-end-shadow ant-table-scroll-horizontal"
                     >
                       <div
                         class="ant-table-container"
@@ -430,44 +418,45 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                               <tr
                                 aria-hidden="true"
                                 class="ant-table-measure-row"
-                                tabindex="-1"
+                                inert=""
+                                style="height: 0px; visibility: hidden;"
                               >
-                                <th
-                                  class="ant-table-measure-cell"
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     实例ID/实例名称
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     IP地址(新窗口打开)
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     网络类型
                                   </div>
-                                </th>
-                                <th
-                                  class="ant-table-measure-cell"
+                                </td>
+                                <td
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    class="ant-table-measure-cell-content"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
                                     运行状态
                                   </div>
-                                </th>
+                                </td>
                               </tr>
                               <tr
                                 class="ant-table-placeholder"
@@ -477,7 +466,7 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                                   colspan="4"
                                 >
                                   <div
-                                    class="ant-empty ant-empty-normal"
+                                    class="css-var-root ant-empty ant-empty-normal"
                                   >
                                     <div
                                       class="ant-empty-image"
@@ -508,10 +497,10 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                                             stroke="#d9d9d9"
                                           >
                                             <path
-                                              d="M55 12.76L44.854 1.258C44.367.474 43.656 0 42.907 0H21.093c-.749 0-1.46.474-1.947 1.257L9 12.761V22h46v-9.24z"
+                                              d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
                                             />
                                             <path
-                                              d="M41.613 15.931c0-1.605.994-2.93 2.227-2.931H55v18.137C55 33.26 53.68 35 52.05 35h-40.1C10.32 35 9 33.259 9 31.137V13h11.16c1.233 0 2.227 1.323 2.227 2.928v.022c0 1.605 1.005 2.901 2.237 2.901h14.752c1.232 0 2.237-1.308 2.237-2.913v-.007z"
+                                              d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
                                               fill="#fafafa"
                                             />
                                           </g>
@@ -539,17 +528,17 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
               class="ms-table-content-footer"
             >
               <div
-                class="ant-row ant-row-space-between ant-row-middle"
+                class="ant-row ant-row-space-between ant-row-middle css-var-root"
                 style="margin-top: 16px;"
               >
                 <div
-                  class="ant-col"
+                  class="ant-col css-var-root"
                 />
                 <div
-                  class="ant-col"
+                  class="ant-col css-var-root"
                 >
                   <ul
-                    class="ant-pagination ant-pagination-mini"
+                    class="ant-pagination ant-pagination-small ant-pagination-mini css-var-root"
                   >
                     <li
                       class="ant-pagination-total-text"
@@ -557,13 +546,14 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                       共 0 项
                     </li>
                     <li
-                      aria-disabled="true"
                       class="ant-pagination-prev ant-pagination-disabled"
-                      title="Previous Page"
                     >
                       <button
+                        aria-disabled="true"
+                        aria-label="Previous Page"
                         class="ant-pagination-item-link"
                         disabled=""
+                        role="button"
                         tabindex="-1"
                         type="button"
                       >
@@ -590,23 +580,27 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                     </li>
                     <li
                       class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-disabled"
-                      tabindex="0"
                       title="1"
                     >
                       <a
+                        aria-disabled="true"
+                        aria-label="Page 1"
                         rel="nofollow"
+                        role="button"
+                        tabindex="-1"
                       >
                         1
                       </a>
                     </li>
                     <li
-                      aria-disabled="true"
                       class="ant-pagination-next ant-pagination-disabled"
-                      title="Next Page"
                     >
                       <button
+                        aria-disabled="true"
+                        aria-label="Next Page"
                         class="ant-pagination-item-link"
                         disabled=""
+                        role="button"
                         tabindex="-1"
                         type="button"
                       >
@@ -635,50 +629,33 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                       class="ant-pagination-options"
                     >
                       <div
-                        aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
-                          class="ant-select-selector"
+                          class="ant-select-content ant-select-content-has-value"
+                          title="10 / page"
                         >
-                          <span
-                            class="ant-select-selection-wrap"
-                          >
-                            <span
-                              class="ant-select-selection-search"
-                            >
-                              <input
-                                aria-autocomplete="list"
-                                aria-controls="rc_select_TEST_OR_SSR_list"
-                                aria-expanded="false"
-                                aria-haspopup="listbox"
-                                aria-label="Page Size"
-                                aria-owns="rc_select_TEST_OR_SSR_list"
-                                autocomplete="off"
-                                class="ant-select-selection-search-input"
-                                id="rc_select_TEST_OR_SSR"
-                                role="combobox"
-                                type="search"
-                                value=""
-                              />
-                            </span>
-                            <span
-                              class="ant-select-selection-item"
-                              title="10 / page"
-                            >
-                              10 / page
-                            </span>
-                          </span>
+                          10 / page
+                          <input
+                            aria-autocomplete="list"
+                            aria-expanded="false"
+                            aria-haspopup="listbox"
+                            aria-label="Page Size"
+                            autocomplete="new-password"
+                            class="ant-select-input"
+                            id="test-id"
+                            role="combobox"
+                            type="text"
+                            value=""
+                          />
                         </div>
-                        <span
-                          aria-hidden="true"
-                          class="ant-select-arrow"
-                          style="user-select: none;"
-                          unselectable="on"
+                        <div
+                          class="ant-select-suffix"
                         >
                           <span
+                            aria-hidden="true"
                             aria-label="down"
-                            class="anticon anticon-down ant-select-suffix"
+                            class="anticon anticon-down"
                             role="img"
                           >
                             <svg
@@ -695,7 +672,7 @@ exports[`MsInstance 组件 demo 测试 正确渲染 MsInstance basic.tsx 1`] = `
                               />
                             </svg>
                           </span>
-                        </span>
+                        </div>
                       </div>
                     </li>
                   </ul>
