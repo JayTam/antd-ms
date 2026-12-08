@@ -1,16 +1,14 @@
 import { ConfigProvider } from 'antd';
-import zh from 'antd/es/locale/zh_CN';
-import en from 'antd/es/locale/en_US';
-import moment from 'moment';
+import en from 'antd/locale/en_US';
+import zh from 'antd/locale/zh_CN';
+import dayjs from 'dayjs';
+import 'dayjs/locale/zh-cn';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 
 import { MsConfigProvider } from '../src/components';
 import en_US from '../src/locale/en_US';
 import zh_CN from '../src/locale/zh_CN';
 import { LocaleContext } from './theme/context/locale';
-
-//@ts-ignore
-import 'moment/locale/zh-cn';
 
 function scrollSidebarSelectedIntoView() {
   const selected = document.querySelector(
@@ -56,8 +54,8 @@ function scheduleSidebarScroll() {
 }
 
 /**
- * 外层包 MsConfigProvider + antd@4 ConfigProvider（组件 demo 仍用库内 antd4）。
- * 站点壳层的 antd@5 ConfigProvider 由 dumi-theme-antd 的 GlobalLayout 提供。
+ * Phase B：库与文档统一 antd@5。外层 MsConfigProvider 注入 theme/prefixCls；
+ * 再包一层 antd ConfigProvider 负责 locale。
  */
 export function rootContainer(container: ReactNode) {
   return <DocsProviders>{container}</DocsProviders>;
@@ -75,7 +73,7 @@ function DocsProviders({ children }: { children: ReactNode }) {
   );
 
   useEffect(() => {
-    moment.locale(locale === 'zh' ? 'zh-cn' : 'en');
+    dayjs.locale(locale === 'zh' ? 'zh-cn' : 'en');
   }, [locale]);
 
   // 侧栏选中滚动：不可从 app.tsx import umi（循环依赖会白屏），改听 history API

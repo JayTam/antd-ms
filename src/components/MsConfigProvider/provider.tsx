@@ -1,11 +1,10 @@
 import { useUnmount } from 'ahooks';
-import { ConfigProvider, message, notification } from 'antd';
+import { App, ConfigProvider, message, notification } from 'antd';
 import LocalForage from 'localforage';
 import { forOwn } from 'lodash-es';
-import { createContext, useContext, useMemo } from 'react';
+import { createContext, useContext } from 'react';
 
 import { antdMsTheme } from '../../design/antdTheme';
-import type { LocaleType } from '../../locale';
 import { defaultLocaleData, LocaleContext } from '../../locale';
 import { Provider as NiceModalProvider } from '../NiceModal';
 import useSentry from './hooks/useSentry';
@@ -42,17 +41,6 @@ export const useConfig = () => {
   return useContext(MsConfigContext);
 };
 
-/** antd 主版本（用于 theme / App 能力探测，避免硬依赖 antd5 类型） */
-function getAntdMajor(): number {
-  try {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const ver = require('antd/package.json')?.version as string | undefined;
-    return Number.parseInt(ver?.split('.')[0] ?? '4', 10) || 4;
-  } catch {
-    return 4;
-  }
-}
-
 const MsConfigProvider = (props: MsConfigProviderProps) => {
   const {
     sentryInfo = {},
@@ -68,7 +56,6 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
   useSentry(sentryInfo);
 
   const store = useStore(storeNameSpace);
-  const antdMajor = useMemo(() => getAntdMajor(), []);
 
   // 切换微应用，销毁提示组件
   useUnmount(() => {
@@ -87,24 +74,16 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
   };
 
   let content = <NiceModalProvider>{children}</NiceModalProvider>;
-
-  // antd5+：注入 Design Token；可选 App 包裹（静态方法走上下文）
-  if (antdMajor >= 5) {
-    const AntdApp = (require('antd') as typeof import('antd')).App;
-    if (withApp && AntdApp) {
-      content = <AntdApp>{content}</AntdApp>;
-    }
-  }
-
-  const configProviderProps: Record<string, unknown> = { prefixCls };
-  if (antdMajor >= 5 && theme) {
-    configProviderProps.theme = theme;
+  if (withApp) {
+    content = <App>{content}</App>;
   }
 
   return (
     <MsConfigContext.Provider value={contextValue}>
       <LocaleContext.Provider value={locale || defaultLocaleData}>
-        <ConfigProvider {...configProviderProps}>{content}</ConfigProvider>
+        <ConfigProvider prefixCls={prefixCls} theme={theme as any}>
+          {content}
+        </ConfigProvider>
       </LocaleContext.Provider>
     </MsConfigContext.Provider>
   );

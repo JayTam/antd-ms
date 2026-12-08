@@ -37,7 +37,7 @@
     "dayjs": "1.11.13",
     "moment": "^2.29.2",
     "lodash-es": "^4.17.21",
-    "antd": "4.24.16",
+    "antd": "5.29.3",
     "crypto-js": "^4.1.1"
   },
   "devDependencies": {
