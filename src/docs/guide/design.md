@@ -10,13 +10,33 @@ group:
 
 根据设计规范，完成公共样式的封装，以便保证各项目内使用的颜色统一且符合设计规范，故而提供如下能力：
 
-1. 导出一个 `modifyVars`配置对象，在项目中通过配置 `less loader`统一覆盖 `antd`的默认样式，使得 `antd`组件样式与 devops 设计规范 保持一致。
+1. ~~导出一个 `modifyVars`配置对象，在项目中通过配置 `less loader`统一覆盖 `antd`的默认样式。~~ **（即将废弃）**
 2. 导出一个 `less`文件，将 devops 设计规范中的公共样式提取为 `less`变量，项目中引入这个 `less`文件即可使用这些 `less`变量。
 3. 导出一个 `designToken`对象，以便在 `jsx/tsx`文件中也能使用与 `less`变量相同的公共样式。
+4. **推荐（antd v5+ / `@jaytam/antd-ms@3.x`）：** 使用 `getAntdTheme()` / `antdMsTheme`，经 `MsConfigProvider` 的 `theme` / `prefixCls` 注入 antd `ConfigProvider`。
+
+:::warning{title=废弃预告}
+`modifyVars` + less-loader 覆盖 antd Less 变量的方式将在 **`@jaytam/antd-ms@3.0.0`（antd6 peer）移除**。  
+2.x 仍导出 `modifyVars` 以兼容 antd4 宿主；新项目请改用 `getAntdTheme()` + `MsConfigProvider theme`。详见 `docs/research/antd-v4-to-v6-upgrade-plan.md` §6。
+:::
 
 ## 使用方式
 
-### 覆盖 antd 的 less 变量
+### 推荐：Design Token（antd v5+）
+
+```tsx | pure
+import { MsConfigProvider, getAntdTheme } from '@jaytam/antd-ms';
+
+export default () => (
+  <MsConfigProvider theme={getAntdTheme()} prefixCls="ant">
+    <App />
+  </MsConfigProvider>
+);
+```
+
+也可直接使用默认导出的 `antdMsTheme`（与历史 `modifyVars` 主色对齐）。
+
+### 覆盖 antd 的 less 变量（已废弃，仅 2.x / antd4）
 
 通过 `webpack`的 `less loader`使用导出的 `modifyVars`对象覆盖 `antd`的 `less`变量。若是 umi 项目可在 `config/config.ts` 中配置。例如：
 
