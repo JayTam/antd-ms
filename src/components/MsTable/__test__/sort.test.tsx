@@ -3,6 +3,16 @@ import { MsTable } from '@jaytam/antd-ms';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 
+
+/** antd5: sorter icons are role=img inside aria-hidden; prefer class queries. */
+const getSorterUp = () => document.querySelector('.ant-table-column-sorter-up') as HTMLElement;
+const getSorterDown = () => document.querySelector('.ant-table-column-sorter-down') as HTMLElement;
+const clickColumnTitle = (title: string) => {
+  const el = screen.getAllByText(title)[0];
+  fireEvent.click(el);
+};
+
+
 const setup = async (columns: MsTableColumns) => {
   const request = jest.fn().mockReturnValue({
     data: {
@@ -46,8 +56,8 @@ describe('MsTable 表头排序', () => {
         sorter: true,
       },
     ]);
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
   });
 
   test('默认升序', async () => {
@@ -60,7 +70,7 @@ describe('MsTable 表头排序', () => {
         defaultSortOrder: 'ascend',
       },
     ]);
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    expect(getSorterUp()).toHaveClass('active');
     expect(request).toHaveBeenCalledWith(
       expect.objectContaining({ sorter: [{ field: 'ip', order: 'ascend' }] }),
     );
@@ -76,7 +86,7 @@ describe('MsTable 表头排序', () => {
         defaultSortOrder: 'descend',
       },
     ]);
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).toHaveClass('active');
+    expect(getSorterDown()).toHaveClass('active');
   });
 
   test('默认无排序，点击切换一个周期', async () => {
@@ -88,13 +98,13 @@ describe('MsTable 表头排序', () => {
         sorter: true,
       },
     ]);
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).toHaveClass('active');
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterDown()).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
   });
 
   test('默认升序，点击切换一个周期，UI展示正常', async () => {
@@ -107,13 +117,13 @@ describe('MsTable 表头排序', () => {
         defaultSortOrder: 'ascend',
       },
     ]);
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).toHaveClass('active');
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterDown()).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
   });
 
   test('默认降序，点击切换一个周期，UI展示正常', async () => {
@@ -126,13 +136,13 @@ describe('MsTable 表头排序', () => {
         defaultSortOrder: 'descend',
       },
     ]);
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterDown()).toHaveClass('active');
   });
 
   test('默认无排序，点击搜索，排序应该不变', async () => {
@@ -149,11 +159,11 @@ describe('MsTable 表头排序', () => {
         sorter: true,
       },
     ]);
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'search' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
   });
 
   test('默认升序，点击切换一个周期，组装的 request 请求参数正常', async () => {
@@ -171,21 +181,21 @@ describe('MsTable 表头排序', () => {
       expect.objectContaining({ sorter: [{ field: 'ip', order: 'ascend' }] }),
     );
     // 切换降序
-    await act(async () => fireEvent.click(screen.getByText('ip地址')));
+    await act(async () => clickColumnTitle('ip地址'));
     await waitFor(() => expect(request).toHaveBeenCalledTimes(2));
     expect(request).toHaveBeenNthCalledWith(
       2,
       expect.objectContaining({ sorter: [{ field: 'ip', order: 'descend' }] }),
     );
     // 取消排序
-    await act(async () => fireEvent.click(screen.getByText('ip地址')));
+    await act(async () => clickColumnTitle('ip地址'));
     await waitFor(() => expect(request).toHaveBeenCalledTimes(3));
     expect(request).not.toHaveBeenNthCalledWith(
       3,
       expect.objectContaining({ sorter: [{ field: 'ip', order: 'ascend' }] }),
     );
     // 切换升序
-    await act(async () => fireEvent.click(screen.getByText('ip地址')));
+    await act(async () => clickColumnTitle('ip地址'));
     await waitFor(() => expect(request).toHaveBeenCalledTimes(4));
     expect(request).toHaveBeenNthCalledWith(
       4,
@@ -207,14 +217,14 @@ describe('MsTable 表头排序', () => {
         sorter: true,
       },
     ]);
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
     // 点击排序
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'search' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).not.toHaveClass('active');
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).not.toHaveClass('active');
+    expect(getSorterUp()).not.toHaveClass('active');
+    expect(getSorterDown()).not.toHaveClass('active');
   });
 
   test('默认升序，点击排序之后，重新搜索，排序应该还原升序', async () => {
@@ -233,11 +243,11 @@ describe('MsTable 表头排序', () => {
       },
     ]);
     // 点击排序
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-down' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterDown()).toHaveClass('active');
     // 搜索
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'search' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    expect(getSorterUp()).toHaveClass('active');
   });
 
   test('默认无序，点击排序之后，再点下一页，排序应该不变', async () => {
@@ -250,11 +260,11 @@ describe('MsTable 表头排序', () => {
       },
     ]);
     // 点击排序
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
     // 下一页
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'right' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    expect(getSorterUp()).toHaveClass('active');
   });
 
   test('默认无序，点击排序之后，再点刷新，排序应该不变', async () => {
@@ -267,12 +277,12 @@ describe('MsTable 表头排序', () => {
       },
     ]);
     // 点击排序
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
     await waitFor(() => screen.getByRole('img', { name: 'reload' }));
     // 刷新
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'reload' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    expect(getSorterUp()).toHaveClass('active');
   });
 
   test('默认无序，点击排序之后，再点分页器的下一页，排序应该不变', async () => {
@@ -284,10 +294,10 @@ describe('MsTable 表头排序', () => {
         sorter: true,
       },
     ]);
-    act(() => fireEvent.click(screen.getByText('ip地址')));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    act(() => clickColumnTitle('ip地址'));
+    expect(getSorterUp()).toHaveClass('active');
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'right' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    expect(getSorterUp()).toHaveClass('active');
   });
 
   test('默认升序，点击分页器的下一页，排序应该不变', async () => {
@@ -301,6 +311,6 @@ describe('MsTable 表头排序', () => {
       },
     ]);
     await act(async () => fireEvent.click(screen.getByRole('img', { name: 'right' })));
-    expect(screen.getByRole('presentation', { name: 'caret-up' })).toHaveClass('active');
+    expect(getSorterUp()).toHaveClass('active');
   });
 });

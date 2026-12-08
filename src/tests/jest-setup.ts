@@ -22,3 +22,6 @@ configure({
   defaultHidden: true,
   asyncUtilTimeout: 3000,
 });
+
+// antd 5+ CSS-in-JS hash classes are unstable across StyleProvider hashes
+expect.addSnapshotSerializer(require('./serializers/antdCssHash'));

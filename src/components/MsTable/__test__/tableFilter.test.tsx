@@ -11,6 +11,12 @@ import {
 } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 
+/** antd5 表头可能渲染双份 measure 节点，取第一个 filter 图标即可 */
+const getFilterIcon = (scope?: ParentNode | null) => {
+  const root: ParentNode = scope ?? document;
+  return root.querySelector('[aria-label="filter"]') as HTMLElement;
+};
+
 const globalRequest = jest.fn().mockReturnValue({
   data: {
     pageNo: 1,
@@ -67,7 +73,7 @@ describe('MsTable 表头筛选', () => {
         },
       ],
     });
-    expect(screen.getByRole('img', { name: 'filter' }).parentElement).not.toHaveClass('active');
+    expect(getFilterIcon().parentElement).not.toHaveClass('active');
   });
 
   test('单个单选', async () => {
@@ -88,10 +94,11 @@ describe('MsTable 表头筛选', () => {
       ],
     });
 
-    await act(async () => fireEvent.click(screen.getByRole('img', { name: 'filter' })));
-    await act(async () => fireEvent.click(screen.getByText('专有网络')));
-    await act(async () => fireEvent.click(screen.getByText('OK', {})));
-    expect(screen.getByRole('img', { name: 'filter' }).parentElement).toHaveClass('active');
+    await act(async () => fireEvent.click(getFilterIcon()));
+    const singleMenu = document.querySelector('.ant-table-filter-dropdown') as HTMLElement;
+    await act(async () => fireEvent.click(getByText(singleMenu, '专有网络')));
+    await act(async () => fireEvent.click(getByText(singleMenu, 'OK')));
+    expect(getFilterIcon().parentElement).toHaveClass('active');
     await waitFor(() => expect(request).toHaveBeenCalledTimes(2));
     expect(request).toHaveBeenCalledWith(expect.objectContaining({ network: '1' }));
   });
@@ -114,14 +121,14 @@ describe('MsTable 表头筛选', () => {
       ],
     });
 
-    await act(async () => fireEvent.click(screen.getByRole('img', { name: 'filter' })));
+    await act(async () => fireEvent.click(getFilterIcon()));
 
     const filterMenu = document.querySelector('.ant-table-filter-dropdown') as HTMLElement;
 
     await act(async () => fireEvent.click(getByText(filterMenu, '专有网络')));
     await act(async () => fireEvent.click(getByText(filterMenu, '私有网络')));
-    await act(async () => fireEvent.click(getByText(filterMenu, 'OK', {})));
-    expect(screen.getByRole('img', { name: 'filter' }).parentElement).toHaveClass('active');
+    await act(async () => fireEvent.click(getByText(filterMenu, 'OK')));
+    expect(getFilterIcon().parentElement).toHaveClass('active');
     await waitFor(() => expect(request).toHaveBeenCalledTimes(2));
     expect(request).toHaveBeenCalledWith(expect.objectContaining({ network: ['1', '2'] }));
   });
@@ -168,16 +175,17 @@ describe('MsTable 表头筛选', () => {
     await waitFor(() => expect(request).toHaveBeenCalledTimes(2));
     expect(request).toHaveBeenNthCalledWith(2, expect.objectContaining({ network: '1' }));
 
-    // 第二项筛选
+    // 第二项筛选：antd5 可能残留上一列 dropdown 节点，取最后一个可见菜单
     await act(async () =>
       fireEvent.click(getByRole(theadStatusElement, 'img', { name: 'filter' })),
     );
-    await act(async () => fireEvent.click(screen.getByText('运行中')));
-    await act(async () => {
-      for (const el of screen.getAllByText('OK')) {
-        fireEvent.click(el);
-      }
-    });
+    const dropdowns = Array.from(
+      document.querySelectorAll('.ant-table-filter-dropdown'),
+    ) as HTMLElement[];
+    const statusMenu =
+      dropdowns.reverse().find((el) => el.offsetParent !== null) ?? dropdowns[0];
+    await act(async () => fireEvent.click(getByText(statusMenu, '运行中')));
+    await act(async () => fireEvent.click(getByText(statusMenu, 'OK')));
     expect(getByRole(theadNetworkElement, 'img', { name: 'filter' }).parentElement).toHaveClass(
       'active',
     );
