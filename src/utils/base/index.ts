@@ -1,7 +1,6 @@
 import { shouldSkipTypeHandling } from '@jaytam/antd-ms/utils';
 import dayjs from 'dayjs';
 import { cloneDeepWith, isEmpty, isNil, isNumber, isObject } from 'lodash-es';
-import moment from 'moment';
 import type { ReactNode } from 'react';
 import React from 'react';
 
@@ -124,14 +123,11 @@ export function emptyTextRender(text?: ReactNode, defaultEmptyText: string | fal
 }
 
 /**
- * 判断是否是 moment 实例，instanceof 可能会版本冲突不够健壮
+ * 判断是否是 moment 实例（鸭子类型），避免直接依赖 moment 包
  * @param value
  */
 function isMoment(obj: any): boolean {
-  return (
-    obj instanceof moment ||
-    (obj && typeof obj === 'object' && obj._isAMomentObject && !isNaN(obj._d.getTime()))
-  );
+  return !!(obj && typeof obj === 'object' && obj._isAMomentObject && !isNaN(obj._d.getTime()));
 }
 
 /**

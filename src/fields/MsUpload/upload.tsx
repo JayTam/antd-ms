@@ -1,6 +1,7 @@
 import { useDeepCompareEffect } from 'ahooks';
 import { Image, Modal, Upload } from 'antd';
-import type { RcFile, UploadFile, UploadProps } from 'antd/es/upload/interface';
+import type { UploadFile, UploadProps } from 'antd';
+import type { RcFile } from 'antd/es/upload';
 import classNames from 'classnames';
 import { isArray, isNil } from 'lodash-es';
 import { forwardRef, useState } from 'react';

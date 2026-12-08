@@ -269,7 +269,7 @@ describe('MsDescriptions', () => {
       const el = screen.getByText('打开弹窗');
       fireEvent.click(el);
     });
-    const content: any = document.querySelector('.ant-modal-content');
+    const content: any = document.querySelector('.ant-modal-content') || document.querySelector('.ant-modal');
     expect(content).toBeInTheDocument();
     expect(getByText(content, '文本')).toBeInTheDocument();
     expect(queryByText(content, '选择器')).toBeNull();

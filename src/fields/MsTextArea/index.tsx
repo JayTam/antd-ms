@@ -1,5 +1,5 @@
 import { Input } from 'antd';
-import { forwardRef } from 'react';
+import { forwardRef, type ReactNode } from 'react';
 
 import useModeRender from '../../hooks/useModeRender';
 import ClickEditWrap from '../components/ClickEditWrap';
@@ -13,7 +13,7 @@ const MsTextArea = forwardRef((props: MsTextAreaProps, ref: MsTextAreaRef) => {
 
   const editDom = <TextArea ref={ref} {...fieldProps} />;
 
-  const readDom = fieldProps?.value;
+  const readDom = fieldProps?.value as ReactNode;
 
   const clickEditDom = (
     <ClickEditWrap readDom={readDom} readOnly={fieldProps?.readOnly}>

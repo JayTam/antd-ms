@@ -1,4 +1,4 @@
-import { fireEvent, getByTestId, getByTitle, render } from '@testing-library/react';
+import { fireEvent, getByTestId, getByText, render, screen } from '@testing-library/react';
 import { act, type ReactNode } from 'react';
 import { MemoryRouter } from 'react-router';
 import { MsConfigProvider } from '../components';
@@ -48,7 +48,7 @@ export const asyncRenderPreset = async (
 };
 
 /**
- * 触发 antd select 组件中可选项的点击事件
+ * 触发 antd select 组件中可选项的点击事件（兼容 antd5/6 DOM）
  * @param selectTestId 选择器testid，需通过 data-testid='network' 设置
  * @param optionLabel 选项的 label 名
  */
@@ -60,17 +60,42 @@ export async function fireClickAntSelectOption(
   const select = getByTestId(container, selectTestId);
 
   await act(async () => {
-    // 选择器只能从这个元素触发
-    const selectDropdownTrigger = select.querySelector('.ant-select-selector');
-    if (selectDropdownTrigger) {
-      fireEvent.mouseDown(selectDropdownTrigger);
-    }
+    // antd5: .ant-select-selector；antd6: .ant-select-content / combobox input
+    const selectDropdownTrigger =
+      select.querySelector('.ant-select-selector') ||
+      select.querySelector('.ant-select-content') ||
+      select.querySelector('input.ant-select-input') ||
+      select;
+    fireEvent.mouseDown(selectDropdownTrigger);
+    fireEvent.click(selectDropdownTrigger);
   });
 
   await act(async () => {
-    const option = getByTitle(select, optionLabel);
+    const byTitle =
+      (select.querySelector(`[title="${optionLabel}"]`) as HTMLElement | null) ||
+      (document.querySelector(
+        `.ant-select-dropdown:not(.ant-select-dropdown-hidden) [title="${optionLabel}"]`,
+      ) as HTMLElement | null);
+    const option =
+      byTitle ||
+      (document.querySelector(
+        `.ant-select-item-option[title="${optionLabel}"]`,
+      ) as HTMLElement | null) ||
+      getByText(
+        document.querySelector('.ant-select-dropdown:not(.ant-select-dropdown-hidden)') ||
+          document.body,
+        optionLabel,
+      );
     fireEvent.click(option);
   });
+}
+
+/** antd6 下 suffix 图标常带 aria-hidden，优先用 class 查询 */
+export function getAntIcon(name: string, scope: ParentNode = document) {
+  return (
+    (scope.querySelector(`.anticon-${name}`) as HTMLElement | null) ||
+    screen.queryByRole('img', { name, hidden: true })
+  );
 }
 
 /**

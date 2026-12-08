@@ -3,12 +3,11 @@ import type {
   CheckboxProps,
   FormInstance,
   PaginationProps,
+  TableColumnType as ColumnType,
   TableProps,
   TooltipProps,
 } from 'antd';
-import type { ColumnType } from 'antd/es/table';
-import type { NamePath } from 'antd/es/form/interface';
-import type { TableRowSelection } from 'antd/es/table/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import type { RenderedCell } from 'rc-table/lib/interface';
 import type React from 'react';
 import type { CSSProperties, ReactNode } from 'react';
@@ -16,8 +15,9 @@ import type { MsActionsProps } from '../MsActions';
 import type { MsBaseFormColumnType, MsFormColumns, MsFormProps } from '../MsForm/types';
 import type { MsTitleProps } from '../MsTitle/types';
 import type { ComponentRequestProps } from '../types';
-import type { MsViewFormTypes } from './components/MsTableFilter/forms/MsTableViewForm/types';
 import type { ColumnStateListType } from './components/MsTableColumnContainer/types';
+
+type TableRowSelection<T> = NonNullable<TableProps<T>['rowSelection']>;
 
 export type QueryType = {
   current?: number;
@@ -299,7 +299,6 @@ export interface MsTableProps<P = object, R = any, D = any>
   columnExport?: MsTableColumnExportType;
   /** 内置属性 */
   _fullscreenRef?: any;
-  viewForm?: MsViewFormTypes;
 }
 
 /**
@@ -358,7 +357,6 @@ export type MsTableSearchType<P, R, D> = {
     | 'query'
     | 'search'
     | 'aggr'
-    | 'view'
     | 'filter'
     | 'query-filter'
     | 'light-query'

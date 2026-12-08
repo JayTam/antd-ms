@@ -51,7 +51,7 @@ function MsTagsForm<P, R, D>(props: MsTagsFormProps<P, R, D>) {
       column: {
         ...newColumn,
         // 如果没有值，则隐藏筛选标签
-        hideInForm: isNil(get(query, newColumn?.dataIndex ?? [])),
+        hideInForm: isNil(get(query, (newColumn?.dataIndex ?? []) as any)),
         // 纯 field 渲染，不需要额外嵌套的
         plainReadField: true,
         fieldReadRender: (

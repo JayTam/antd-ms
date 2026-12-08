@@ -86,9 +86,11 @@ export function groupColumnStateByFixed(columnStateList: ColumnStateListType, lo
 export function normalFixed(fixed: MsTableColumnType['fixed']) {
   switch (fixed) {
     case 'left':
+    case 'start':
     case true:
       return 'left';
     case 'right':
+    case 'end':
       return 'right';
     case undefined:
     case false: {

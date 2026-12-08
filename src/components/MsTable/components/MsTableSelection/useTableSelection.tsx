@@ -1,8 +1,10 @@
 import { useControllableValue, useUpdateEffect } from 'ahooks';
-import type { TableRowSelection } from 'antd/es/table/interface';
+import type { TableProps } from 'antd';
 import { isArray, isFunction, isObject, omit } from 'lodash-es';
 import { useMemo, useRef, useState } from 'react';
 import type { MsTableProps } from '../../types';
+
+type TableRowSelection<T> = NonNullable<TableProps<T>['rowSelection']>;
 
 type ExtraProps<P, R, D> = { res: any; dataSource: MsTableProps<P, R, D>['dataSource'] };
 

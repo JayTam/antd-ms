@@ -271,7 +271,7 @@ MsConfigProvider → antd ConfigProvider theme={{ token, components, algorithm }
 原则：**库内多阶段 / 对外一次 major。** 2.x 继续发 antd4 补丁；不在 2.x 上 peer 宽到 5/6。  
 **删除清单先于 antd major 落地**：缩小样式/发布面后再做 Phase B/C（本文档只列清单，**不**在研究 PR 里删代码）。
 
-### Phase A0 — 计划删除清单（仍在 2.x / antd4；**执行时另开 PR**）
+### Phase A0 — 计划删除清单（仍在 2.x / antd4；**执行 PR 落地中/已落地**）
 
 目的：在升 antd5/6 之前拿掉低使用与废弃面，避免为其做 Token/DOM/peer 迁移。
 

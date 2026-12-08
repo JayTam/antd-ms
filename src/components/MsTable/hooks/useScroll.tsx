@@ -1,7 +1,6 @@
 import { isNil, isNumber, merge, omit } from 'lodash-es';
 import { useMemo, useRef } from 'react';
 
-import { useDevopsLayoutContext } from '../../MsDevopsLayout/context';
 import { useMsLayout } from '../../MsLayout/context';
 import { TABLE_SPACE } from '../constants';
 
@@ -56,7 +55,6 @@ function useScroll<P, R, D>(props: MsTableProps<P, R, D>, extraProps: ExtraProps
   const [footerAreaRect] = useDomRect(footerAreaRef.current, deps);
   const [tableFooterAreaRect] = useDomRect(tableFooterAreaRef.current, deps);
   const MsLayoutContext = useMsLayout();
-  const DevopsLayoutContext = useDevopsLayoutContext();
 
   const tableScroll = useMemo(() => {
     if (scroll.y === 'auto-content') {
@@ -71,12 +69,8 @@ function useScroll<P, R, D>(props: MsTableProps<P, R, D>, extraProps: ExtraProps
         const footerHeight = footerAreaRect?.height ?? 0;
         // 表格容器的padding
         const cardPaddingHeight = noCard ? 0 : 20;
-        // 页面容器的底部padding，MsLayout下12px，MsDevopsLayout下16px
-        const containerBottomHeight = MsLayoutContext.inContext
-          ? 12
-          : DevopsLayoutContext.inContext
-          ? 16
-          : 0;
+        // 页面容器的底部padding，MsLayout 下 12px
+        const containerBottomHeight = MsLayoutContext.inContext ? 12 : 0;
 
         const tableY =
           viewport.height -
@@ -101,7 +95,6 @@ function useScroll<P, R, D>(props: MsTableProps<P, R, D>, extraProps: ExtraProps
     footerAreaRect?.height,
     noCard,
     MsLayoutContext.inContext,
-    DevopsLayoutContext.inContext,
   ]);
 
   function scrollToFirstRow() {

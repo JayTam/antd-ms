@@ -1,6 +1,6 @@
 # ADR-0003: 洋葱式发布——子包先于主包上 npm
 
-- 状态: Accepted
+- 状态: Accepted（antd6 升级路径见下方「修订」）
 - 日期: 2026-07-21
 - 决策者: JayTam
 
@@ -39,3 +39,13 @@
 - 主包 `antd-ms` 的 deps 版本必须与子包实际发布的版本对齐（详见 ADR-0005）。
 - 发布顺序固定：**icons → request-ms → schema-render → antd-ms**，不可乱序。
 - 任何子包发布失败，整个发布链路阻塞。
+
+## 修订（antd v4→v6 升级，2026-12）
+
+升级权威计划 `docs/research/antd-v4-to-v6-upgrade-plan.md` 已拍板：
+
+- **`@jaytam/request-ms` 废弃**，不升 antd peer、不入 antd6 洋葱；2.x 仍可短暂构建/再导出，**3.0.0 移除依赖与再导出**。
+- Phase A0 已删除 **`@jaytam/ms-flow` / `@jaytam/ms-gantt`** 及一批低使用组件。
+- antd6 对外发布洋葱修订为：**icons → schema-render → antd-ms@3.0.0**（不再含 request-ms / ms-flow / ms-gantt）。
+
+本 ADR 关于 2.25.0 首次上 npm 的历史决策仍然成立；后续 major 发布以升级计划为准。

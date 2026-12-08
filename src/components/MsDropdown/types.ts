@@ -1,7 +1,9 @@
-import type { DropDownProps, PopconfirmProps } from 'antd';
-import type { DropdownButtonProps } from 'antd/es/dropdown';
+import type { DropDownProps, GetProps, PopconfirmProps } from 'antd';
+import { Dropdown } from 'antd';
 import type { MenuItemType } from 'rc-menu/lib/interface';
 import type { ReactNode } from 'react';
+
+type DropdownButtonProps = GetProps<typeof Dropdown.Button>;
 
 /** MsDropDown和MsDropDown.Button公用传参 */
 export type MsDropDownCommonProps = DropDownProps & DropdownExtraType;

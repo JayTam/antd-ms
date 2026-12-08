@@ -77,7 +77,7 @@ function MsTableQueryFilterForm<P, R, D>(props: MsTableQueryFilterFormProps<P, R
 
   useMount(() => {
     if (mountInitialValues) {
-      form.setFieldsValue(mountInitialValues);
+      form.setFieldsValue(mountInitialValues as any);
     }
   });
 

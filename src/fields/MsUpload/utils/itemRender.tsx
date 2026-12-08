@@ -23,13 +23,22 @@ export const itemRender = ({
   const fileName = file.name;
   const fileExtension = fileName?.substring(fileName.lastIndexOf('.') + 1).toLowerCase();
 
+  const resolveShowIcon = (
+    icon?: boolean | ((file: UploadFile) => boolean),
+    fallback = false,
+  ): boolean => {
+    if (isBoolean(icon)) return icon;
+    if (typeof icon === 'function') return icon(file);
+    return fallback;
+  };
+
   // 是否可下载
   let isShowDownload: boolean = false;
   if (file?.status === 'done') {
     if (isBoolean(showUploadList)) {
       isShowDownload = showUploadList;
     } else if (showUploadList?.showDownloadIcon !== undefined) {
-      isShowDownload = showUploadList?.showDownloadIcon;
+      isShowDownload = resolveShowIcon(showUploadList?.showDownloadIcon);
     } else {
       isShowDownload = type === 'edit' ? true : false;
     }
@@ -40,7 +49,7 @@ export const itemRender = ({
   if (isBoolean(showUploadList)) {
     isShowRemove = showUploadList;
   } else if (showUploadList?.showRemoveIcon !== undefined) {
-    isShowRemove = showUploadList?.showRemoveIcon;
+    isShowRemove = resolveShowIcon(showUploadList?.showRemoveIcon);
   } else {
     isShowRemove = type === 'edit' ? true : false;
   }
@@ -50,7 +59,7 @@ export const itemRender = ({
   if (isBoolean(showUploadList)) {
     isPreview = showUploadList;
   } else if (showUploadList?.showPreviewIcon !== undefined) {
-    isPreview = showUploadList?.showPreviewIcon;
+    isPreview = resolveShowIcon(showUploadList?.showPreviewIcon);
   } else {
     isPreview = type === 'edit' ? true : false;
   }

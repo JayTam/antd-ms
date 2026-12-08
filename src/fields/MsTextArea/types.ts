@@ -1,7 +1,10 @@
-import type { TextAreaProps } from 'antd/es/input';
-import type { TextAreaRef } from 'antd/es/input/TextArea';
+import type { GetProps, GetRef } from 'antd';
+import { Input } from 'antd';
 import type { Ref } from 'react';
 import type { MsFieldBaseProps } from '../../components/MsField/types';
+
+type TextAreaProps = GetProps<typeof Input.TextArea>;
+type TextAreaRef = GetRef<typeof Input.TextArea>;
 
 export type MsTextAreaProps = MsFieldBaseProps<TextAreaProps>;
 

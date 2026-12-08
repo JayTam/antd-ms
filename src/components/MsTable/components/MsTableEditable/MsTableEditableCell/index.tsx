@@ -3,8 +3,7 @@ import { SELECT_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants'
 import { transformColumnsToSchema } from '@jaytam/antd-ms/components/MsForm/utils/schema';
 import { cloneDeepWithReactNode } from '@jaytam/antd-ms/utils';
 import { SchemaRender } from '@jaytam/schema-render';
-import { Form, Popconfirm } from 'antd';
-import { ConfigContext } from 'antd/es/config-provider';
+import { ConfigProvider, Form, Popconfirm } from 'antd';
 import cs from 'classnames';
 import { isNil, merge } from 'lodash-es';
 import React from 'react';
@@ -26,7 +25,7 @@ function EditableCell(props: any) {
   const form = Form.useFormInstance();
   const { editable: globalEditable, globalEditing, tableAreaRef } = useTableEditableContext();
   const { editing: rowEditing, setEditing: setRowEditing, loading } = useEditableRowContext();
-  const { getPrefixCls } = React.useContext(ConfigContext);
+  const { getPrefixCls } = React.useContext(ConfigProvider.ConfigContext);
   const { currentLocale, globalLocale, fullLocale } = useLocale('MsTable');
   // 是否可编辑
   const rowEditable = isNil(column) ? false : column?.editable ?? globalEditable;

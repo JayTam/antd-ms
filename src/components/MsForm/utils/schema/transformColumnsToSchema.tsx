@@ -2,7 +2,7 @@ import type { MsFormColumns, MsFormColumnType } from '@jaytam/antd-ms';
 import { cloneDeepWithReactNode, leafValueNotNil } from '@jaytam/antd-ms/utils';
 import { SchemaRender } from '@jaytam/schema-render';
 import type { FormInstance, FormListFieldData } from 'antd';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import { isArray, isFunction, isNil, pick } from 'lodash-es';
 import { LIST_VALUE_TYPES, OBJECT_VALUE_TYPES } from '../../constants';
 import { mergeNamePath } from '../namePath';

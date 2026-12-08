@@ -7,11 +7,9 @@ import type {
   FormProps,
   PopconfirmProps,
   RowProps,
-  StepProps,
   StepsProps,
 } from 'antd';
-import type { ArgsProps } from 'antd/es/notification';
-import type { ColumnType } from 'antd/es/table';
+import type { NotificationArgsProps as ArgsProps, TableColumnType as ColumnType } from 'antd';
 import type { EllipsisConfig } from 'antd/es/typography/Base';
 import type { NamePath, ValidateErrorEntity } from 'rc-field-form/lib/interface';
 import type React from 'react';
@@ -182,7 +180,7 @@ export type MsFormProps<P = object, R = object, D = DefaultPostRes<R>> = Omit<
 export type MsFormStepItemType<D> = {
   title: React.ReactNode;
   columns: MsFormColumns<D>;
-} & StepProps;
+} & NonNullable<StepsProps['items']>[number];
 
 /** 表单提交栏的配置 */
 export type SubmitterType = {

@@ -1,5 +1,5 @@
 import { useDeepCompareEffect } from 'ahooks';
-import type { ColumnType } from 'antd/es/table';
+import type { TableColumnType as ColumnType } from 'antd';
 import { cloneDeep } from 'lodash-es';
 import { useMemo, useState } from 'react';
 import type { ResizableProps } from 'react-resizable';

@@ -27,7 +27,7 @@ function MsTableQueryForm<P, R, D>(props: MsTableQueryFormProps<P, R, D>) {
 
   useMount(() => {
     if (mountInitialValues) {
-      form.setFieldsValue(mountInitialValues);
+      form.setFieldsValue(mountInitialValues as any);
     }
   });
 

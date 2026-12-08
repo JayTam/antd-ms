@@ -1,16 +1,15 @@
 import { useUnmount } from 'ahooks';
-import { message, notification } from 'antd';
+import { App, ConfigProvider, message, notification } from 'antd';
 import LocalForage from 'localforage';
 import { forOwn } from 'lodash-es';
 import { createContext, useContext } from 'react';
 
+import { antdMsTheme } from '../../design/antdTheme';
+import { defaultLocaleData, LocaleContext } from '../../locale';
 import { Provider as NiceModalProvider } from '../NiceModal';
-import type { MsConfigContextType, MsConfigProviderProps } from './types';
-
 import useSentry from './hooks/useSentry';
 import useStore, { DB_NAME } from './hooks/useStore';
-import type { LocaleType } from '../../locale';
-import { defaultLocaleData, LocaleContext } from '../../locale';
+import type { MsConfigContextType, MsConfigProviderProps } from './types';
 
 /**
  * MsConfigProvider 默认值
@@ -18,6 +17,9 @@ import { defaultLocaleData, LocaleContext } from '../../locale';
 export const defaultContextValue: MsConfigContextType = {
   resourceApiVersion: 'v1',
   store: LocalForage.createInstance({ name: DB_NAME }),
+  prefixCls: 'ant',
+  theme: antdMsTheme,
+  withApp: true,
 };
 
 export const MsConfigContext = createContext<MsConfigContextType>(defaultContextValue);
@@ -40,7 +42,16 @@ export const useConfig = () => {
 };
 
 const MsConfigProvider = (props: MsConfigProviderProps) => {
-  const { sentryInfo = {}, storeNameSpace = 'ms-space', children, locale, ...restProps } = props;
+  const {
+    sentryInfo = {},
+    storeNameSpace = 'ms-space',
+    children,
+    locale,
+    prefixCls = 'ant',
+    theme = antdMsTheme,
+    withApp = true,
+    ...restProps
+  } = props;
 
   useSentry(sentryInfo);
 
@@ -52,10 +63,32 @@ const MsConfigProvider = (props: MsConfigProviderProps) => {
     message.destroy();
   });
 
+  const contextValue: MsConfigContextType = {
+    ...restProps,
+    store,
+    storeNameSpace,
+    sentryInfo,
+    prefixCls,
+    theme,
+    withApp,
+  };
+
+  let content = <NiceModalProvider>{children}</NiceModalProvider>;
+  if (withApp) {
+    content = <App>{content}</App>;
+  }
+
   return (
-    <MsConfigContext.Provider value={{ ...restProps, store, storeNameSpace, sentryInfo }}>
+    <MsConfigContext.Provider value={contextValue}>
       <LocaleContext.Provider value={locale || defaultLocaleData}>
-        <NiceModalProvider>{children}</NiceModalProvider>
+        <ConfigProvider
+          prefixCls={prefixCls}
+          theme={theme as any}
+          // antd6 去掉 Tag 默认 marginInlineEnd；保留 2.x 间距以免业务布局塌陷
+          tag={{ styles: { root: { marginInlineEnd: 8 } } }}
+        >
+          {content}
+        </ConfigProvider>
       </LocaleContext.Provider>
     </MsConfigContext.Provider>
   );

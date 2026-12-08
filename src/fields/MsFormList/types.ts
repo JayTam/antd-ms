@@ -1,15 +1,19 @@
 import type { MsFormColumns } from '@jaytam/antd-ms';
 import type {
   ButtonProps,
+  FormInstance,
   FormListFieldData,
   FormListOperation,
+  GetProps,
   PopconfirmProps,
   RowProps,
 } from 'antd';
-import type { FormListProps as AntFormListProps, FormInstance } from 'antd/es/form';
-import type { NamePath } from 'antd/es/form/interface';
+import { Form } from 'antd';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import type { ReactNode, Ref } from 'react';
 import type { MsFieldBaseProps } from '../../components/MsField/types';
+
+type AntFormListProps = GetProps<typeof Form.List>;
 
 export type FormListOperationAction = {
   add: () => Promise<boolean | undefined>;

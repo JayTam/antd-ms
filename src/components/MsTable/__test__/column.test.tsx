@@ -1,6 +1,7 @@
 import type { MsTableColumns, MsTableProps } from '@jaytam/antd-ms';
 import { MsTable } from '@jaytam/antd-ms';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { getAntIcon } from '../../../tests/utils';
 import userEvent from '@testing-library/user-event';
 import { useState } from 'react';
 import { MemoryRouter } from 'react-router';
@@ -49,7 +50,7 @@ describe('MsTable column 列项配置', () => {
     ];
     await setup({ columns });
     expect(screen.getByPlaceholderText('请输入表单名')).toBeInTheDocument();
-    expect(screen.getByText('表格名')).toBeInTheDocument();
+    expect(screen.getAllByText('表格名')[0]).toBeInTheDocument();
   });
 
   test('column.tooltip 和 column.tooltipProps', async () => {
@@ -60,12 +61,12 @@ describe('MsTable column 列项配置', () => {
         dataIndex: 'text',
         tooltip: '文本提示',
         tooltipProps: {
-          showArrow: false,
+          arrow: false,
         },
       },
     ];
     await setup({ columns });
-    const tooltipEl = screen.getByRole('img', { name: 'question-circle' });
+    const tooltipEl = screen.getAllByRole('img', { name: 'question-circle' })[0];
     expect(tooltipEl).toBeInTheDocument();
     await user.hover(tooltipEl);
     const tooltipContentEL = await screen.findByRole('tooltip');
@@ -230,7 +231,7 @@ describe('MsTable column 列项配置', () => {
     ];
     await setup({ columns, pagination: false });
     // 根据下拉框的下箭头来判断
-    expect(screen.getByRole('img', { name: 'down' })).toBeInTheDocument();
+    expect(getAntIcon('down')).toBeInTheDocument();
   });
 
   test('column.valueEnum，表格列项能通过 valueEnum 映射，column.valueEnumFiledNames 修改映射', async () => {
@@ -407,7 +408,10 @@ describe('MsTable column 列项配置', () => {
       },
     ];
     await setup({ columns });
-    const selectElement = document.querySelector(`[type='search'][id='${TABLE_FORM_NAME}_select']`);
+    // antd6 Select 输入框 type 多为 text，不再固定为 search
+    const selectElement =
+      document.querySelector(`[id='${TABLE_FORM_NAME}_select']`) ||
+      document.querySelector(`[type='search'][id='${TABLE_FORM_NAME}_select']`);
     if (selectElement) {
       await userEvent.click(selectElement);
     }

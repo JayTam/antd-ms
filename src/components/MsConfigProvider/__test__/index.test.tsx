@@ -44,4 +44,25 @@ describe('MsConfigProvider', () => {
 
     expect(window).toHaveProperty('__SENTRY__');
   });
+
+  test('prefixCls / theme 写入 context', async () => {
+    function ThemeChild() {
+      const { prefixCls, theme } = MsConfigProvider.useConfig();
+      return (
+        <>
+          <span>{prefixCls}</span>
+          <span data-testid="has-theme">{theme ? 'yes' : 'no'}</span>
+        </>
+      );
+    }
+
+    await asyncRenderPreset(
+      <MsConfigProvider prefixCls="ms">
+        <ThemeChild />
+      </MsConfigProvider>,
+    );
+
+    expect(screen.getByText('ms')).toBeInTheDocument();
+    expect(screen.getByTestId('has-theme')).toHaveTextContent('yes');
+  });
 });

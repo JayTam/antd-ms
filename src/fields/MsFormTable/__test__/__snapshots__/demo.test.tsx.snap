@@ -6,24 +6,24 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -35,7 +35,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -48,15 +48,15 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
                       id="list"
                     >
                       <div
-                        class="ant-row box-tabs-nav-list"
-                        style="margin: -4px -4px -4px -4px;"
+                        class="ant-row box-tabs-nav-list css-var-root"
+                        style="margin-inline: -4px; row-gap: 8px;"
                       >
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <button
-                            class="ant-btn ant-btn-default box-tabs-add"
+                            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined box-tabs-add"
                             type="button"
                           >
                             <span
@@ -98,18 +98,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
         </div>
       </div>
       <div
-        class="ant-row ant-row-space-between"
+        class="ant-row ant-row-space-between css-var-root"
       >
         <div />
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center"
+          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             <button
-              class="ant-btn ant-btn-default"
+              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
               type="button"
             >
               <span>
@@ -121,7 +120,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs bas
             class="ant-space-item"
           >
             <button
-              class="ant-btn ant-btn-primary"
+              class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
               type="button"
             >
               <span>
@@ -145,24 +144,24 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -174,7 +173,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -187,12 +186,12 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                       id="list"
                     >
                       <div
-                        class="ant-row box-tabs-nav-list"
-                        style="margin: -4px -4px -4px -4px;"
+                        class="ant-row box-tabs-nav-list css-var-root"
+                        style="margin-inline: -4px; row-gap: 8px;"
                       >
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <div
                             aria-controls="box-tabs-4-tabpanel-0"
@@ -203,7 +202,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                             tabindex="0"
                           >
                             <span
-                              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line box-tabs-tab-title"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line box-tabs-tab-title css-var-root"
                             >
                               选项0
                             </span>
@@ -230,11 +229,11 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                           </div>
                         </div>
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <button
-                            class="ant-btn ant-btn-default box-tabs-add"
+                            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined box-tabs-add"
                             type="button"
                           >
                             <span
@@ -275,21 +274,21 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                           role="tabpanel"
                         >
                           <div
-                            class="ant-row"
-                            style="margin-left: -10px; margin-right: -10px;"
+                            class="ant-row css-var-root"
+                            style="margin-inline: -10px;"
                           >
                             <div
-                              class="ant-col ant-col-24"
-                              style="padding-left: 10px; padding-right: 10px;"
+                              class="ant-col ant-col-24 css-var-root"
+                              style="padding-inline: 10px;"
                             >
                               <div
-                                class="ant-form-item"
+                                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                               >
                                 <div
-                                  class="ant-row ant-form-item-row"
+                                  class="ant-row ant-form-item-row css-var-root"
                                 >
                                   <div
-                                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                   >
                                     <label
                                       class="ant-form-item-no-colon"
@@ -300,7 +299,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                     </label>
                                   </div>
                                   <div
-                                    class="ant-col ant-form-item-control"
+                                    class="ant-col ant-form-item-control css-var-root"
                                   >
                                     <div
                                       class="ant-form-item-control-input"
@@ -309,7 +308,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                         class="ant-form-item-control-input-content"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                           style="width: 100%;"
                                         >
                                           <input
@@ -322,10 +321,10 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
+                                              aria-label="Clear"
                                               class="ant-input-clear-icon"
-                                              role="button"
-                                              tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -347,7 +346,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                       </div>
@@ -357,17 +356,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                               </div>
                             </div>
                             <div
-                              class="ant-col ant-col-24"
-                              style="padding-left: 10px; padding-right: 10px;"
+                              class="ant-col ant-col-24 css-var-root"
+                              style="padding-inline: 10px;"
                             >
                               <div
-                                class="ant-form-item"
+                                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                               >
                                 <div
-                                  class="ant-row ant-form-item-row"
+                                  class="ant-row ant-form-item-row css-var-root"
                                 >
                                   <div
-                                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                   >
                                     <label
                                       class="ant-form-item-no-colon"
@@ -378,7 +377,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                     </label>
                                   </div>
                                   <div
-                                    class="ant-col ant-form-item-control"
+                                    class="ant-col ant-form-item-control css-var-root"
                                   >
                                     <div
                                       class="ant-form-item-control-input"
@@ -387,7 +386,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                         class="ant-form-item-control-input-content"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                           style="width: 100%;"
                                         >
                                           <input
@@ -400,10 +399,10 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
+                                              aria-label="Clear"
                                               class="ant-input-clear-icon"
-                                              role="button"
-                                              tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -425,7 +424,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                       </div>
@@ -446,18 +445,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
         </div>
       </div>
       <div
-        class="ant-row ant-row-space-between"
+        class="ant-row ant-row-space-between css-var-root"
       >
         <div />
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center"
+          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             <button
-              class="ant-btn ant-btn-default"
+              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
               type="button"
             >
               <span>
@@ -469,7 +467,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs del
             class="ant-space-item"
           >
             <button
-              class="ant-btn ant-btn-primary"
+              class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
               type="button"
             >
               <span>
@@ -493,24 +491,24 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -522,7 +520,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -531,12 +529,13 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-radio-group ant-radio-group-outline ms-radio"
+                      class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
                       id="depended"
+                      role="radiogroup"
                       style="width: 100%;"
                     >
                       <label
-                        class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item"
+                        class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item css-var-root ant-radio-css-var"
                       >
                         <span
                           class="ant-radio-button ant-radio-button-checked"
@@ -544,33 +543,33 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                           <input
                             checked=""
                             class="ant-radio-button-input"
+                            name="depended"
                             type="radio"
                             value="show"
                           />
-                          <span
-                            class="ant-radio-button-inner"
-                          />
                         </span>
-                        <span>
+                        <span
+                          class="ant-radio-button-label"
+                        >
                           显示
                         </span>
                       </label>
                       <label
-                        class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item"
+                        class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-root ant-radio-css-var"
                       >
                         <span
                           class="ant-radio-button"
                         >
                           <input
                             class="ant-radio-button-input"
+                            name="depended"
                             type="radio"
                             value="hidden"
                           />
-                          <span
-                            class="ant-radio-button-inner"
-                          />
                         </span>
-                        <span>
+                        <span
+                          class="ant-radio-button-label"
+                        >
                           隐藏
                         </span>
                       </label>
@@ -582,17 +581,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -604,7 +603,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -617,15 +616,15 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
                       id="list"
                     >
                       <div
-                        class="ant-row box-tabs-nav-list"
-                        style="margin: -4px -4px -4px -4px;"
+                        class="ant-row box-tabs-nav-list css-var-root"
+                        style="margin-inline: -4px; row-gap: 8px;"
                       >
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <button
-                            class="ant-btn ant-btn-default box-tabs-add"
+                            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined box-tabs-add"
                             type="button"
                           >
                             <span
@@ -667,18 +666,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
         </div>
       </div>
       <div
-        class="ant-row ant-row-space-between"
+        class="ant-row ant-row-space-between css-var-root"
       >
         <div />
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center"
+          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             <button
-              class="ant-btn ant-btn-default"
+              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
               type="button"
             >
               <span>
@@ -690,7 +688,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs dep
             class="ant-space-item"
           >
             <button
-              class="ant-btn ant-btn-primary"
+              class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
               type="button"
             >
               <span>
@@ -714,24 +712,24 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -743,7 +741,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -756,15 +754,15 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
                       id="tabs"
                     >
                       <div
-                        class="ant-row box-tabs-nav-list"
-                        style="margin: -4px -4px -4px -4px;"
+                        class="ant-row box-tabs-nav-list css-var-root"
+                        style="margin-inline: -4px; row-gap: 8px;"
                       >
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <button
-                            class="ant-btn ant-btn-default box-tabs-add"
+                            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined box-tabs-add"
                             type="button"
                           >
                             <span
@@ -806,18 +804,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
         </div>
       </div>
       <div
-        class="ant-row ant-row-space-between"
+        class="ant-row ant-row-space-between css-var-root"
       >
         <div />
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center"
+          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             <button
-              class="ant-btn ant-btn-default"
+              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
               type="button"
             >
               <span>
@@ -829,7 +826,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs des
             class="ant-space-item"
           >
             <button
-              class="ant-btn ant-btn-primary"
+              class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
               type="button"
             >
               <span>
@@ -853,24 +850,24 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -882,7 +879,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -895,12 +892,12 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                       id="list"
                     >
                       <div
-                        class="ant-row box-tabs-nav-list"
-                        style="margin: -4px -4px -4px -4px;"
+                        class="ant-row box-tabs-nav-list css-var-root"
+                        style="margin-inline: -4px; row-gap: 8px;"
                       >
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <div
                             aria-controls="box-tabs-1-tabpanel-0"
@@ -911,7 +908,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                             tabindex="0"
                           >
                             <span
-                              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line box-tabs-tab-title"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line box-tabs-tab-title css-var-root"
                             >
                               选项0
                             </span>
@@ -919,11 +916,11 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                           </div>
                         </div>
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <button
-                            class="ant-btn ant-btn-default box-tabs-add"
+                            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined box-tabs-add"
                             type="button"
                           >
                             <span
@@ -971,21 +968,21 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                           role="tabpanel"
                         >
                           <div
-                            class="ant-row"
-                            style="margin-left: -10px; margin-right: -10px;"
+                            class="ant-row css-var-root"
+                            style="margin-inline: -10px;"
                           >
                             <div
-                              class="ant-col ant-col-24"
-                              style="padding-left: 10px; padding-right: 10px;"
+                              class="ant-col ant-col-24 css-var-root"
+                              style="padding-inline: 10px;"
                             >
                               <div
-                                class="ant-form-item"
+                                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                               >
                                 <div
-                                  class="ant-row ant-form-item-row"
+                                  class="ant-row ant-form-item-row css-var-root"
                                 >
                                   <div
-                                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                   >
                                     <label
                                       class="ant-form-item-no-colon"
@@ -996,7 +993,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                     </label>
                                   </div>
                                   <div
-                                    class="ant-col ant-form-item-control"
+                                    class="ant-col ant-form-item-control css-var-root"
                                   >
                                     <div
                                       class="ant-form-item-control-input"
@@ -1005,7 +1002,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                         class="ant-form-item-control-input-content"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                           style="width: 100%;"
                                         >
                                           <input
@@ -1018,10 +1015,10 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
+                                              aria-label="Clear"
                                               class="ant-input-clear-icon"
-                                              role="button"
-                                              tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -1043,7 +1040,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                       </div>
@@ -1053,17 +1050,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                               </div>
                             </div>
                             <div
-                              class="ant-col ant-col-24"
-                              style="padding-left: 10px; padding-right: 10px;"
+                              class="ant-col ant-col-24 css-var-root"
+                              style="padding-inline: 10px;"
                             >
                               <div
-                                class="ant-form-item"
+                                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                               >
                                 <div
-                                  class="ant-row ant-form-item-row"
+                                  class="ant-row ant-form-item-row css-var-root"
                                 >
                                   <div
-                                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                   >
                                     <label
                                       class="ant-form-item-no-colon"
@@ -1074,7 +1071,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                     </label>
                                   </div>
                                   <div
-                                    class="ant-col ant-form-item-control"
+                                    class="ant-col ant-form-item-control css-var-root"
                                   >
                                     <div
                                       class="ant-form-item-control-input"
@@ -1083,7 +1080,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                         class="ant-form-item-control-input-content"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                           style="width: 100%;"
                                         >
                                           <input
@@ -1096,10 +1093,10 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
+                                              aria-label="Clear"
                                               class="ant-input-clear-icon"
-                                              role="button"
-                                              tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -1121,7 +1118,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                       </div>
@@ -1142,18 +1139,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
         </div>
       </div>
       <div
-        class="ant-row ant-row-space-between"
+        class="ant-row ant-row-space-between css-var-root"
       >
         <div />
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center"
+          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             <button
-              class="ant-btn ant-btn-default"
+              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
               type="button"
             >
               <span>
@@ -1165,7 +1161,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs lim
             class="ant-space-item"
           >
             <button
-              class="ant-btn ant-btn-primary"
+              class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
               type="button"
             >
               <span>
@@ -1189,24 +1185,24 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nes
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -1218,7 +1214,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nes
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -1231,15 +1227,15 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nes
                       id="list"
                     >
                       <div
-                        class="ant-row box-tabs-nav-list"
-                        style="margin: -4px -4px -4px -4px;"
+                        class="ant-row box-tabs-nav-list css-var-root"
+                        style="margin-inline: -4px; row-gap: 8px;"
                       >
                         <div
-                          class="ant-col"
-                          style="padding: 4px 4px 4px 4px;"
+                          class="ant-col css-var-root"
+                          style="padding-inline: 4px;"
                         >
                           <button
-                            class="ant-btn ant-btn-default box-tabs-add"
+                            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined box-tabs-add"
                             type="button"
                           >
                             <span
@@ -1280,17 +1276,17 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nes
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -1302,7 +1298,7 @@ exports[`MsFieldMsFormTabs 组件 demo 测试 正确渲染 MsFieldMsFormTabs nes
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"

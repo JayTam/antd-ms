@@ -114,7 +114,7 @@ function App() {
               {
                 title: '资源组',
                 dataIndex: 'resourceGroup',
-                render: (_, record) => {
+                render: (_: any, record: any) => {
                   return record.orderInstanceInfos
                     .map(
                       (orderInstanceInfo: any) =>
@@ -126,7 +126,7 @@ function App() {
               {
                 title: '跳转链接',
                 dataIndex: 'link',
-                render: (_, record) => {
+                render: (_: any, record: any) => {
                   return record.orderInstanceInfos
                     .map((orderInstanceInfo: any) => orderInstanceInfo?.resource?.resourceUrl)
                     .join(', ');

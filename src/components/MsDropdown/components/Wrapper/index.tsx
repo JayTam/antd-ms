@@ -1,7 +1,7 @@
 import { InfoCircleOutlined } from '@ant-design/icons';
 import type { PopconfirmProps } from 'antd';
 import { Dropdown, Popconfirm } from 'antd';
-import type { MenuItemType } from 'antd/es/menu/hooks/useItems';
+import type { MenuItemType } from 'rc-menu/lib/interface';
 import cls from 'classnames';
 import type { MenuClickEventHandler } from 'rc-menu/lib/interface';
 import type { ReactNode } from 'react';
@@ -79,18 +79,18 @@ const MsDropdownWrapper: React.FC<
     ? renderChildren?.({ open: innerOpen || popConfirmOpen })
     : children;
 
-  const handleOpenChange = (v: boolean) => {
+  const handleOpenChange = (v: boolean, info: { source: 'trigger' | 'menu' }) => {
     if (popConfirmOpen) {
       return;
     }
     setInnerOpen(v);
-    onOpenChange?.(v);
+    onOpenChange?.(v, info);
   };
 
   const handlePopConfirm = () => {
     setPopConfirmOpen(false);
     if (menuClickInfo) {
-      menu?.onClick?.(menuClickInfo);
+      menu?.onClick?.(menuClickInfo as any);
     }
   };
 
@@ -104,7 +104,7 @@ const MsDropdownWrapper: React.FC<
       setMenuClickInfo(info);
       setPopConfirmOpen(true);
     } else {
-      menu?.onClick?.(info);
+      menu?.onClick?.(info as any);
     }
   };
 

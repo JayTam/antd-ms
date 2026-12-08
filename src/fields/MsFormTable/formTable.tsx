@@ -4,8 +4,8 @@ import { isArray, isFunction, isNil, isObject } from 'lodash-es';
 import { useComposeRef } from 'rc-util/lib/ref';
 import React, { useRef } from 'react';
 
-import type { NamePath } from 'antd/es/form/interface';
-import type { ColumnType } from 'antd/es/table';
+import type { NamePath } from 'rc-field-form/lib/interface';
+import type { TableColumnType as ColumnType } from 'antd';
 import FormListActions from '../MsFormList/components/FormListActions';
 import FormListAddButton from '../MsFormList/components/FormListAddButton';
 import FormListWrapper from '../MsFormList/components/FormListWrapper';

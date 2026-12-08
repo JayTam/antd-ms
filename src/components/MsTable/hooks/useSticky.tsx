@@ -1,4 +1,3 @@
-import { useDevopsLayoutContext } from '../../MsDevopsLayout/context';
 import { useMsLayout } from '../../MsLayout/context';
 import type { MsTableProps } from '../types';
 
@@ -9,7 +8,6 @@ import type { MsTableProps } from '../types';
 function useSticky<P, R, D>(props: MsTableProps<P, R, D>): MsTableProps<P, R, D>['sticky'] {
   const { sticky } = props;
   const layout = useMsLayout();
-  const devopsLayout = useDevopsLayoutContext();
 
   if (sticky === true) {
     if (layout.inContext) {
@@ -20,18 +18,6 @@ function useSticky<P, R, D>(props: MsTableProps<P, R, D>): MsTableProps<P, R, D>
         offsetSummary: -msLayoutPadding,
         getContainer() {
           return layout?.pageRef?.current ?? document.body;
-        },
-      };
-    }
-
-    if (devopsLayout.inContext) {
-      const devopsLayoutPadding = 16;
-      return {
-        offsetHeader: -devopsLayoutPadding,
-        offsetScroll: -devopsLayoutPadding,
-        offsetSummary: -devopsLayoutPadding,
-        getContainer() {
-          return devopsLayout?.pageRef?.current ?? document.body;
         },
       };
     }

@@ -8,7 +8,7 @@ group:
 
 # 安装
 
-`@jaytam/antd-ms@2.x` 是基于 `antd@4.x` 开发的，目前还不支持 `antd@5.x`，如果有相关需求请联系我们。
+`@jaytam/antd-ms@2.x` 基于 `antd@4.x`。正在推进 **antd v4→v6** 升级；对外目标为 **`@jaytam/antd-ms@3.0.0`（peer `antd@^6`）**，详见 `docs/research/antd-v4-to-v6-upgrade-plan.md`。2.x 线继续服务 antd4 消费者。
 
 ## 前置依赖
 

@@ -1,9 +1,9 @@
 import { isTimeInstance, transformToStringDeep } from '@jaytam/antd-ms/utils';
 
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
+import type { Dayjs } from 'dayjs';
+import dayjs from 'dayjs';
 import { cloneDeep, get, isArray, isNil, set } from 'lodash-es';
-import type { Moment } from 'moment';
-import moment from 'moment';
 import type { MsTableColumns } from '../../MsTable';
 import type { MsTableFormColumns } from '../../MsTable/types';
 import { flatTableColumns } from '../../MsTable/utils/fomColumns';
@@ -112,7 +112,7 @@ function stringifyTimeValues(values: Record<string, any> = {}, namePathList: Nam
 /**
  * 时间实例的 valueOf，获取时间戳
  */
-function stringifyTime(date: Moment | string | number) {
+function stringifyTime(date: Dayjs | string | number) {
   if (isTimeInstance(date)) {
     return date.valueOf()?.toString();
   }
@@ -120,18 +120,18 @@ function stringifyTime(date: Moment | string | number) {
 }
 
 /**
- * 将时间类型转换成 moment 实例，date类型也需要转换成 moment
+ * 将时间类型转换成 dayjs 实例，date类型也需要转换成 dayjs
  */
-export function parseTime(date?: Moment | string | number) {
+export function parseTime(date?: Dayjs | string | number | Date) {
   if (isNil(date)) return date;
 
   if (isTimeInstance(date)) {
     // date 类型
     if (date instanceof Date) {
-      return moment(Number(date));
+      return dayjs(Number(date));
     }
     // moment，dayjs 类型直接返回
     return date;
   }
-  return moment(Number(date));
+  return dayjs(Number(date));
 }

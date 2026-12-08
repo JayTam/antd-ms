@@ -44,7 +44,7 @@ function MsTableFilterForm<P, R, D>(props: MsTableFilterFormProps<P, R, D>) {
 
   useMount(() => {
     if (mountInitialValues) {
-      form.setFieldsValue(mountInitialValues);
+      form.setFieldsValue(mountInitialValues as any);
     }
   });
 

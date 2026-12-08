@@ -3,6 +3,7 @@
  * 分栏弹窗Layout
  */
 import { Spin } from 'antd';
+import type { ReactNode } from 'react';
 import type { MsModalProps } from '../../types';
 import './index.less';
 const DualColumn = (props: MsModalProps) => {
@@ -17,6 +18,9 @@ const DualColumn = (props: MsModalProps) => {
     rightContentWidth = 375,
     rightContentRender,
   } = props;
+
+  // antd5 Modal.footer can be a render function; DualColumn only renders ReactNode
+  const footerNode = typeof footer === 'function' ? null : (footer as ReactNode);
 
   // 宽度可以传递百分比 像素以及具体数值(转换成px)
   let width = '375px';
@@ -37,7 +41,7 @@ const DualColumn = (props: MsModalProps) => {
             {title && <div className="ms-dual-column-left-title">{title}</div>}
             {children}
           </div>
-          {footer && <div className="ms-dual-column-modal-footer">{footer}</div>}
+          {footerNode && <div className="ms-dual-column-modal-footer">{footerNode}</div>}
         </div>
         {rightContentRender && (
           <div className="ms-dual-column-modal-right" style={{ width }}>

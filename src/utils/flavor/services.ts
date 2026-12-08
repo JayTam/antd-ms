@@ -1,4 +1,4 @@
-import { MsRequest } from '../../utils';
+import { MsRequest } from '@jaytam/request-ms';
 
 const request = new MsRequest({});
 

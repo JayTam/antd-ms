@@ -68,7 +68,7 @@ function MsAdvanceForm<P, R, D>(props: MsAdvanceFormProps<P, R, D>) {
   // 手动设置初始值，便于 resetFields 还原真实的初始值
   useMount(() => {
     if (mountInitialValues) {
-      form.setFieldsValue(mountInitialValues);
+      form.setFieldsValue(mountInitialValues as any);
     }
   });
 

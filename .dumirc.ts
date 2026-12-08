@@ -65,7 +65,6 @@ export default defineConfig({
     },
     rtl: false,
     showLineNum: true,
-    // 组件库 demo 仍基于 antd4，关闭站点暗色切换避免 demo 观感错乱
     prefersColor: {
       default: 'light',
       switch: false,
@@ -114,41 +113,16 @@ export default defineConfig({
     memo.resolve.alias
       .set('@jaytam/icons', path.resolve(__dirname, 'packages/ms-icons/src'))
       .set('@jaytam/request-ms', path.resolve(__dirname, 'packages/ms-request/src'))
-      .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'))
-      .set('@jaytam/ms-flow', path.resolve(__dirname, 'packages/ms-flow/src'))
-      .set('@jaytam/ms-gantt', path.resolve(__dirname, 'packages/ms-gantt/src'));
+      .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
 
-    // dumi-theme-antd 需要 antd@5，库与 demo 仍用 antd@4。
-    // 按 issuer/context 把主题相关的 `antd` 解析到 devDependency `antd5`（npm:antd@5）。
-    const themeAntdIssuers =
-      /dumi-theme-antd|antd-token-previewer|@ant-design\/cssinjs|@emotion\/(react|css|server)/;
-    memo.plugin('antd5-for-dumi-theme').use(
-      class Antd5ForDumiThemePlugin {
-        apply(compiler: any) {
-          compiler.hooks.normalModuleFactory.tap('Antd5ForDumiThemePlugin', (nmf: any) => {
-            nmf.hooks.beforeResolve.tap('Antd5ForDumiThemePlugin', (resolveData: any) => {
-              if (!resolveData?.request) return;
-              const req: string = resolveData.request;
-              if (req !== 'antd' && !req.startsWith('antd/')) return;
-              const issuer = resolveData.contextInfo?.issuer || '';
-              const context = resolveData.context || '';
-              if (themeAntdIssuers.test(issuer) || themeAntdIssuers.test(context)) {
-                resolveData.request = req.replace(/^antd(?=\/|$)/, 'antd5');
-              }
-            });
-          });
-        }
-      },
-    );
+    // Phase C：库与 dumi-theme-antd 统一 antd@6，无需再按 issuer 拆 antd5 alias。
 
     memo.plugin('monaco-editor-webpack-plugin').use(new MonacoWebpackPlugin());
     return memo;
   },
-  // @visactor/vdataset（ms-gantt 的 vtable 传递依赖）产物含 BigInt 字面量。
-  // umi 默认 Terser target 含 es2015，esbuild 在压缩阶段拒转 BigInt 字面量。
-  // 改用 swc 压缩器绕开 Terser 的 target 兼容性检查。
+  // 部分依赖产物含 BigInt 字面量；umi 默认 Terser target 含 es2015，esbuild 压缩会拒转。
+  // 用 swc 压缩并提高浏览器 target，避免 docs 构建失败。
   jsMinifier: 'swc',
-  // 浏览器 target 提到 chrome87（BigInt 起支持）。
   targets: { chrome: 87 },
   extraRemarkPlugins: [remarkMeta],
   analytics: {

@@ -33,14 +33,10 @@ export type UploadEditProps = {
 
 type UploadRenderType = React.ReactNode | ((loading?: boolean) => React.ReactNode);
 
-export type ShowUploadListProps = {
-  showPreviewIcon?: boolean;
-  showRemoveIcon?: boolean;
-  showDownloadIcon?: boolean;
-  previewIcon?: React.ReactNode | ((file: UploadFile) => React.ReactNode);
-  removeIcon?: React.ReactNode | ((file: UploadFile) => React.ReactNode);
-  downloadIcon?: React.ReactNode | ((file: UploadFile) => React.ReactNode);
-};
+/** antd5: ShowUploadListInterface renamed conceptually; keep local alias for itemRender */
+export type ShowUploadListProps = NonNullable<
+  Exclude<AntUploadProps['showUploadList'], boolean | undefined>
+>;
 
 export type PreviewType = {
   open?: boolean;

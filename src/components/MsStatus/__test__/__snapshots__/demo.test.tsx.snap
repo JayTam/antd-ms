@@ -4,12 +4,11 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
 <div>
   <div>
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center"
-      style="flex-wrap: wrap; margin-bottom: -8px;"
+      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      style="flex-wrap: wrap;"
     >
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -27,7 +26,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -45,7 +43,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -63,7 +60,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -81,7 +77,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -100,17 +95,16 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
     </div>
   </div>
   <div
-    class="ant-divider ant-divider-horizontal"
+    class="ant-divider css-var-root ant-divider-horizontal ant-divider-rail"
     role="separator"
   />
   <div>
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center"
-      style="flex-wrap: wrap; margin-bottom: -8px;"
+      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      style="flex-wrap: wrap;"
     >
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -128,7 +122,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -146,7 +139,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -164,7 +156,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -182,7 +173,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -200,7 +190,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -218,7 +207,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -236,7 +224,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -254,7 +241,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -272,7 +258,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -290,7 +275,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -308,7 +292,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -326,7 +309,6 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="padding-bottom: 8px;"
       >
         <div
           class="ms-status"
@@ -350,16 +332,15 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
 exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
-    style="flex-wrap: wrap; margin-bottom: -8px;"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(18, 176, 44); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(18, 176, 44);"
       >
         <span
           class="ms-status-text"
@@ -370,11 +351,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(0, 110, 255); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(0, 110, 255);"
       >
         <span
           class="ms-status-text"
@@ -385,11 +365,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(245, 69, 69); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(245, 69, 69);"
       >
         <span
           class="ms-status-text"
@@ -400,11 +379,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(255, 136, 0); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(255, 136, 0);"
       >
         <span
           class="ms-status-text"
@@ -415,11 +393,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(230, 232, 235); color: rgb(70, 79, 92);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(70, 79, 92); background-color: rgb(230, 232, 235);"
       >
         <span
           class="ms-status-text"
@@ -430,20 +407,19 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
   </div>
   <div
-    class="ant-divider ant-divider-horizontal"
+    class="ant-divider css-var-root ant-divider-horizontal ant-divider-rail"
     role="separator"
   />
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
-    style="flex-wrap: wrap; margin-bottom: -8px;"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(235, 91, 84); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(235, 91, 84);"
       >
         <span
           class="ms-status-text"
@@ -454,11 +430,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(240, 145, 48); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(240, 145, 48);"
       >
         <span
           class="ms-status-text"
@@ -469,11 +444,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(202, 181, 74); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(202, 181, 74);"
       >
         <span
           class="ms-status-text"
@@ -484,11 +458,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(64, 179, 103); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(64, 179, 103);"
       >
         <span
           class="ms-status-text"
@@ -499,11 +472,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(82, 139, 255); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(82, 139, 255);"
       >
         <span
           class="ms-status-text"
@@ -514,11 +486,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(36, 174, 169); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(36, 174, 169);"
       >
         <span
           class="ms-status-text"
@@ -529,11 +500,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(230, 232, 235); color: rgb(70, 79, 92);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(70, 79, 92); background-color: rgb(230, 232, 235);"
       >
         <span
           class="ms-status-text"
@@ -544,11 +514,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(59, 141, 181); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(59, 141, 181);"
       >
         <span
           class="ms-status-text"
@@ -559,11 +528,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(158, 126, 233); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(158, 126, 233);"
       >
         <span
           class="ms-status-text"
@@ -574,11 +542,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(205, 95, 122); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(205, 95, 122);"
       >
         <span
           class="ms-status-text"
@@ -589,11 +556,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(121, 163, 78); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(121, 163, 78);"
       >
         <span
           class="ms-status-text"
@@ -604,11 +570,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
-        style="background-color: rgb(103, 113, 188); color: rgb(255, 255, 255);"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(103, 113, 188);"
       >
         <span
           class="ms-status-text"
@@ -624,7 +589,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
 exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -640,7 +605,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
             class="ms-title"
           >
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -649,7 +614,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
             </div>
           </div>
           <div
-            class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+            class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
           >
             <span
               class="ant-skeleton-input"
@@ -658,10 +623,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-skeleton ant-skeleton-active"
+          class="ant-skeleton ant-skeleton-active css-var-root"
         >
           <div
-            class="ant-skeleton-content"
+            class="ant-skeleton-section"
           >
             <h3
               class="ant-skeleton-title"
@@ -687,7 +652,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
 exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -700,41 +665,41 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
           class="ms-table-filter"
         >
           <div
-            class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top css-var-root"
+            style="margin-inline: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
-              class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              class="ant-col css-var-root"
+              style="padding-inline: 4px;"
             >
               <div
-                class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                class="ant-row ant-row-no-wrap ant-row-top css-var-root"
+                style="margin-inline: -4px; row-gap: 8px;"
               >
                 <div
-                  class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  class="ant-col css-var-root"
+                  style="padding-inline: 4px;"
                 >
                   <form
-                    class="ant-form ant-form-horizontal ms-query-form"
+                    class="ant-form ant-form-horizontal css-var-root ant-form-css-var ms-query-form"
                     id="MsTableForm"
                   >
                     <div
-                      class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      class="ant-row css-var-root"
+                      style="margin-inline: -4px; row-gap: 8px;"
                     >
                       <div
-                        class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        class="ant-col css-var-root"
+                        style="padding-inline: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                         >
                           <div
-                            class="ant-row ant-form-item-row"
+                            class="ant-row ant-form-item-row css-var-root"
                           >
                             <div
-                              class="ant-col ant-form-item-control"
+                              class="ant-col ant-form-item-control css-var-root"
                             >
                               <div
                                 class="ant-form-item-control-input"
@@ -743,44 +708,36 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
-                                      class="ant-select-selector"
+                                      class="ant-select-content"
                                     >
-                                      <span
-                                        class="ant-select-selection-search"
-                                      >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
+                                      <div
+                                        class="ant-select-placeholder"
                                       >
                                         运行状态
-                                      </span>
+                                      </div>
+                                      <input
+                                        aria-autocomplete="list"
+                                        aria-expanded="false"
+                                        aria-haspopup="listbox"
+                                        autocomplete="new-password"
+                                        class="ant-select-input"
+                                        id="MsTableForm_status"
+                                        role="combobox"
+                                        type="text"
+                                        value=""
+                                      />
                                     </div>
-                                    <span
-                                      aria-hidden="true"
-                                      class="ant-select-arrow"
-                                      style="user-select: none;"
-                                      unselectable="on"
+                                    <div
+                                      class="ant-select-suffix"
                                     >
                                       <span
+                                        aria-hidden="true"
                                         aria-label="down"
-                                        class="anticon anticon-down ant-select-suffix"
+                                        class="anticon anticon-down"
                                         role="img"
                                       >
                                         <svg
@@ -797,7 +754,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                           />
                                         </svg>
                                       </span>
-                                    </span>
+                                    </div>
                                   </div>
                                 </div>
                               </div>
@@ -814,22 +771,21 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
               </div>
             </div>
             <div
-              class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              class="ant-col css-var-root"
+              style="padding-inline: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
               >
                 <div
                   class="ant-space-item"
-                  style="margin-right: 8px;"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -855,30 +811,33 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                 </div>
                 <div
                   class="ant-space-item"
-                  style="margin-right: 8px;"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-dropdown-trigger"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-dropdown-trigger"
                     type="button"
                   >
                     <span
-                      aria-label="column-height"
-                      class="anticon anticon-column-height"
-                      role="img"
+                      class="ant-btn-icon"
                     >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="column-height"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
+                      <span
+                        aria-label="column-height"
+                        class="anticon anticon-column-height"
+                        role="img"
                       >
-                        <path
-                          d="M840 836H184c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h656c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zm0-724H184c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h656c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zM610.8 378c6 0 9.4-7 5.7-11.7L515.7 238.7a7.14 7.14 0 00-11.3 0L403.6 366.3a7.23 7.23 0 005.7 11.7H476v268h-62.8c-6 0-9.4 7-5.7 11.7l100.8 127.5c2.9 3.7 8.5 3.7 11.3 0l100.8-127.5c3.7-4.7.4-11.7-5.7-11.7H548V378h62.8z"
-                        />
-                      </svg>
+                        <svg
+                          aria-hidden="true"
+                          data-icon="column-height"
+                          fill="currentColor"
+                          focusable="false"
+                          height="1em"
+                          viewBox="64 64 896 896"
+                          width="1em"
+                        >
+                          <path
+                            d="M840 836H184c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h656c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zm0-724H184c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h656c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zM610.8 378c6 0 9.4-7 5.7-11.7L515.7 238.7a7.14 7.14 0 00-11.3 0L403.6 366.3a7.23 7.23 0 005.7 11.7H476v268h-62.8c-6 0-9.4 7-5.7 11.7l100.8 127.5c2.9 3.7 8.5 3.7 11.3 0l100.8-127.5c3.7-4.7.4-11.7-5.7-11.7H548V378h62.8z"
+                          />
+                        </svg>
+                      </span>
                     </span>
                   </button>
                 </div>
@@ -886,27 +845,31 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only"
+                    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
                     type="button"
                   >
                     <span
-                      aria-label="setting"
-                      class="anticon anticon-setting"
-                      role="img"
+                      class="ant-btn-icon"
                     >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="setting"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
+                      <span
+                        aria-label="setting"
+                        class="anticon anticon-setting"
+                        role="img"
                       >
-                        <path
-                          d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
-                        />
-                      </svg>
+                        <svg
+                          aria-hidden="true"
+                          data-icon="setting"
+                          fill="currentColor"
+                          focusable="false"
+                          height="1em"
+                          viewBox="64 64 896 896"
+                          width="1em"
+                        >
+                          <path
+                            d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
+                          />
+                        </svg>
+                      </span>
                     </span>
                   </button>
                 </div>
@@ -915,7 +878,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-spin-nested-loading"
+          aria-busy="false"
+          aria-live="polite"
+          class="ant-spin css-var-root"
         >
           <div
             class="ant-spin-container"
@@ -924,16 +889,18 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
               class="ms-table-content"
             >
               <div
-                class="ant-table-wrapper"
+                class="css-var-root ant-table-css-var ant-table-wrapper"
               >
                 <div
-                  class="ant-spin-nested-loading"
+                  aria-busy="false"
+                  aria-live="polite"
+                  class="ant-spin css-var-root"
                 >
                   <div
                     class="ant-spin-container"
                   >
                     <div
-                      class="ant-table ant-table-small ant-table-empty ant-table-scroll-horizontal"
+                      class="ant-table ant-table-small ant-table-empty css-var-root ant-table-css-var ant-table-fix-start-shadow ant-table-fix-end-shadow ant-table-scroll-horizontal"
                     >
                       <div
                         class="ant-table-container"
@@ -968,6 +935,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                               <tr>
                                 <th
                                   class="ant-table-cell ant-table-cell-ellipsis react-resizable"
+                                  scope="col"
                                   title="实例名称"
                                 >
                                   实例名称
@@ -977,6 +945,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 </th>
                                 <th
                                   class="ant-table-cell ant-table-cell-ellipsis react-resizable"
+                                  scope="col"
                                   title="IP地址"
                                 >
                                   IP地址
@@ -986,6 +955,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 </th>
                                 <th
                                   class="ant-table-cell ant-table-cell-ellipsis react-resizable"
+                                  scope="col"
                                   title="网络类型"
                                 >
                                   网络类型
@@ -995,6 +965,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 </th>
                                 <th
                                   class="ant-table-cell ant-table-cell-ellipsis react-resizable"
+                                  scope="col"
                                   title="运行状态"
                                 >
                                   运行状态
@@ -1004,6 +975,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                 </th>
                                 <th
                                   class="ant-table-cell ant-table-cell-ellipsis react-resizable"
+                                  scope="col"
                                   title="操作"
                                 >
                                   操作
@@ -1019,51 +991,52 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                               <tr
                                 aria-hidden="true"
                                 class="ant-table-measure-row"
-                                style="height: 0px; font-size: 0px;"
+                                inert=""
+                                style="height: 0px; visibility: hidden;"
                               >
                                 <td
-                                  style="padding: 0px; border: 0px; height: 0px;"
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    style="height: 0px; overflow: hidden;"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
-                                     
+                                    实例名称
                                   </div>
                                 </td>
                                 <td
-                                  style="padding: 0px; border: 0px; height: 0px;"
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    style="height: 0px; overflow: hidden;"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
-                                     
+                                    IP地址
                                   </div>
                                 </td>
                                 <td
-                                  style="padding: 0px; border: 0px; height: 0px;"
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    style="height: 0px; overflow: hidden;"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
-                                     
+                                    网络类型
                                   </div>
                                 </td>
                                 <td
-                                  style="padding: 0px; border: 0px; height: 0px;"
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    style="height: 0px; overflow: hidden;"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
-                                     
+                                    运行状态
                                   </div>
                                 </td>
                                 <td
-                                  style="padding: 0px; border: 0px; height: 0px;"
+                                  style="padding-top: 0px; padding-bottom: 0px; border-top: 0; border-bottom: 0; height: 0px;"
                                 >
                                   <div
-                                    style="height: 0px; overflow: hidden;"
+                                    style="height: 0px; overflow: hidden; font-weight: bold;"
                                   >
-                                     
+                                    操作
                                   </div>
                                 </td>
                               </tr>
@@ -1075,9 +1048,53 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                                   colspan="5"
                                 >
                                   <div
-                                    class="ant-table-expanded-row-fixed"
-                                    style="width: 0px; position: sticky; left: 0px; overflow: hidden;"
-                                  />
+                                    class="css-var-root ant-empty ant-empty-normal"
+                                  >
+                                    <div
+                                      class="ant-empty-image"
+                                    >
+                                      <svg
+                                        height="41"
+                                        viewBox="0 0 64 41"
+                                        width="64"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                      >
+                                        <title>
+                                          No data
+                                        </title>
+                                        <g
+                                          fill="none"
+                                          fill-rule="evenodd"
+                                          transform="translate(0 1)"
+                                        >
+                                          <ellipse
+                                            cx="32"
+                                            cy="33"
+                                            fill="#f5f5f5"
+                                            rx="32"
+                                            ry="7"
+                                          />
+                                          <g
+                                            fill-rule="nonzero"
+                                            stroke="#d9d9d9"
+                                          >
+                                            <path
+                                              d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
+                                            />
+                                            <path
+                                              d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
+                                              fill="#fafafa"
+                                            />
+                                          </g>
+                                        </g>
+                                      </svg>
+                                    </div>
+                                    <div
+                                      class="ant-empty-description"
+                                    >
+                                      No data
+                                    </div>
+                                  </div>
                                 </td>
                               </tr>
                             </tbody>
@@ -1093,17 +1110,17 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
               class="ms-table-content-footer"
             >
               <div
-                class="ant-row ant-row-space-between ant-row-middle"
+                class="ant-row ant-row-space-between ant-row-middle css-var-root"
                 style="margin-top: 16px;"
               >
                 <div
-                  class="ant-col"
+                  class="ant-col css-var-root"
                 />
                 <div
-                  class="ant-col"
+                  class="ant-col css-var-root"
                 >
                   <ul
-                    class="ant-pagination ant-pagination-mini"
+                    class="ant-pagination ant-pagination-small ant-pagination-mini css-var-root"
                   >
                     <li
                       class="ant-pagination-total-text"
@@ -1111,13 +1128,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                       共 0 项
                     </li>
                     <li
-                      aria-disabled="true"
                       class="ant-pagination-prev ant-pagination-disabled"
-                      title="Previous Page"
                     >
                       <button
+                        aria-disabled="true"
+                        aria-label="Previous Page"
                         class="ant-pagination-item-link"
                         disabled=""
+                        role="button"
                         tabindex="-1"
                         type="button"
                       >
@@ -1144,23 +1162,27 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                     </li>
                     <li
                       class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-disabled"
-                      tabindex="0"
                       title="1"
                     >
                       <a
+                        aria-disabled="true"
+                        aria-label="Page 1"
                         rel="nofollow"
+                        role="button"
+                        tabindex="-1"
                       >
                         1
                       </a>
                     </li>
                     <li
-                      aria-disabled="true"
                       class="ant-pagination-next ant-pagination-disabled"
-                      title="Next Page"
                     >
                       <button
+                        aria-disabled="true"
+                        aria-label="Next Page"
                         class="ant-pagination-item-link"
                         disabled=""
+                        role="button"
                         tabindex="-1"
                         type="button"
                       >
@@ -1189,50 +1211,33 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                       class="ant-pagination-options"
                     >
                       <div
-                        aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
-                          class="ant-select-selector"
+                          class="ant-select-content ant-select-content-has-value"
+                          title="10 / page"
                         >
-                          <span
-                            class="ant-select-selection-search"
-                          >
-                            <input
-                              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="rc_select_TEST_OR_SSR_list"
-                              aria-expanded="false"
-                              aria-haspopup="listbox"
-                              aria-label="Page Size"
-                              aria-owns="rc_select_TEST_OR_SSR_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="rc_select_TEST_OR_SSR"
-                              readonly=""
-                              role="combobox"
-                              style="opacity: 0;"
-                              type="search"
-                              unselectable="on"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-item"
-                            title="10 / page"
-                          >
-                            10 / page
-                          </span>
+                          10 / page
+                          <input
+                            aria-autocomplete="list"
+                            aria-expanded="false"
+                            aria-haspopup="listbox"
+                            aria-label="Page Size"
+                            autocomplete="new-password"
+                            class="ant-select-input"
+                            id="test-id"
+                            role="combobox"
+                            type="text"
+                            value=""
+                          />
                         </div>
-                        <span
-                          aria-hidden="true"
-                          class="ant-select-arrow"
-                          style="user-select: none;"
-                          unselectable="on"
+                        <div
+                          class="ant-select-suffix"
                         >
                           <span
+                            aria-hidden="true"
                             aria-label="down"
-                            class="anticon anticon-down ant-select-suffix"
+                            class="anticon anticon-down"
                             role="img"
                           >
                             <svg
@@ -1249,7 +1254,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `
                               />
                             </svg>
                           </span>
-                        </span>
+                        </div>
                       </div>
                     </li>
                   </ul>
@@ -1268,15 +1273,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
 <div>
   <div>
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center"
-      style="flex-wrap: wrap; margin-bottom: -8px;"
+      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      style="flex-wrap: wrap;"
     >
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <span
-          class="ant-tag ms-status-tag ms-status-tag-xm"
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-xm css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1288,10 +1292,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <span
-          class="ant-tag ms-status-tag ms-status-tag-sm"
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-sm css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1303,10 +1306,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="margin-right: 8px; padding-bottom: 8px;"
       >
         <span
-          class="ant-tag ms-status-tag ms-status-tag-m"
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-m css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1318,10 +1320,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
       </div>
       <div
         class="ant-space-item"
-        style="padding-bottom: 8px;"
       >
         <span
-          class="ant-tag ms-status-tag ms-status-tag-lg"
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-lg css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1339,15 +1340,14 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
 exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
-    style="flex-wrap: wrap; margin-bottom: -8px;"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(18, 176, 44); background: rgba(18, 176, 44, 0.1);"
       >
         <span
@@ -1359,10 +1359,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(0, 110, 255); background: rgba(0, 110, 255, 0.1);"
       >
         <span
@@ -1374,10 +1373,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(245, 69, 69); background: rgba(245, 69, 69, 0.1);"
       >
         <span
@@ -1389,10 +1387,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(255, 136, 0); background: rgba(255, 136, 0, 0.1);"
       >
         <span
@@ -1404,10 +1401,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
       >
         <span
@@ -1419,19 +1415,18 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
   </div>
   <div
-    class="ant-divider ant-divider-horizontal"
+    class="ant-divider css-var-root ant-divider-horizontal ant-divider-rail"
     role="separator"
   />
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
-    style="flex-wrap: wrap; margin-bottom: -8px;"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(245, 69, 69); background: rgb(254, 241, 240);"
       >
         <span
@@ -1443,10 +1438,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(255, 128, 0); background: rgb(255, 244, 232);"
       >
         <span
@@ -1458,10 +1452,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(201, 168, 3); background: rgb(255, 251, 232);"
       >
         <span
@@ -1473,10 +1466,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(18, 176, 44); background: rgb(236, 249, 238);"
       >
         <span
@@ -1488,10 +1480,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(0, 110, 255); background: rgb(234, 243, 255);"
       >
         <span
@@ -1503,10 +1494,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(8, 173, 167); background: rgb(232, 250, 250);"
       >
         <span
@@ -1518,10 +1508,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
       >
         <span
@@ -1533,10 +1522,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(11, 113, 163); background: rgb(234, 243, 247);"
       >
         <span
@@ -1548,10 +1536,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(128, 78, 245); background: rgb(242, 237, 254);"
       >
         <span
@@ -1563,10 +1550,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(214, 84, 148); background: rgb(251, 238, 244);"
       >
         <span
@@ -1578,10 +1564,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(214, 84, 148); background: rgb(251, 238, 244);"
       >
         <span
@@ -1593,10 +1578,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px; padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(120, 149, 57); background: rgb(243, 246, 237);"
       >
         <span
@@ -1608,10 +1592,9 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="padding-bottom: 8px;"
     >
       <span
-        class="ant-tag ms-status-tag"
+        class="ant-tag ant-tag-filled ms-status-tag css-var-root"
         style="color: rgb(49, 64, 173); background: rgb(236, 238, 247);"
       >
         <span
@@ -1628,19 +1611,18 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
 exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-vertical"
-    style="flex-wrap: wrap; margin-bottom: -24px;"
+    class="ant-space ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-root"
+    style="flex-wrap: wrap;"
   >
     <div
       class="ant-space-item"
-      style="margin-bottom: 24px;"
     >
       <div>
         <h3>
           基础标签
         </h3>
         <span
-          class="ant-tag ms-status-tag"
+          class="ant-tag ant-tag-filled ms-status-tag css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1653,14 +1635,13 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 24px;"
     >
       <div>
         <h3>
           省略文本的标签
         </h3>
         <span
-          class="ant-tag ms-status-tag ms-status-ellipsis"
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-ellipsis css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1673,14 +1654,13 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 24px;"
     >
       <div>
         <h3>
           带删除的标签
         </h3>
         <span
-          class="ant-tag ms-status-tag"
+          class="ant-tag ant-tag-filled ms-status-tag css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span
@@ -1689,10 +1669,10 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
             标签
           </span>
           <span
-            aria-label="close"
+            aria-label="Close"
             class="anticon anticon-close ant-tag-close-icon"
-            role="img"
-            tabindex="-1"
+            role="button"
+            tabindex="0"
           >
             <svg
               aria-hidden="true"
@@ -1714,29 +1694,38 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 24px;"
     >
       <div>
         <h3>
           可选中的标签
         </h3>
         <span
-          class="ant-tag ant-tag-checkable"
+          aria-checked="false"
+          class="ant-tag ant-tag-checkable css-var-root"
+          role="checkbox"
+          tabindex="0"
         >
-          <span
-            class="ms-status-text"
-          >
-            未选标签
+          <span>
+            <span
+              class="ms-status-text"
+            >
+              未选标签
+            </span>
           </span>
         </span>
         <span
-          class="ant-tag ant-tag-checkable ant-tag-checkable-checked"
+          aria-checked="true"
+          class="ant-tag ant-tag-checkable ant-tag-checkable-checked css-var-root"
+          role="checkbox"
           style="background: rgb(0, 110, 255);"
+          tabindex="0"
         >
-          <span
-            class="ms-status-text"
-          >
-            选中标签
+          <span>
+            <span
+              class="ms-status-text"
+            >
+              选中标签
+            </span>
           </span>
         </span>
       </div>
@@ -1749,7 +1738,7 @@ exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
           带图标的标签
         </h3>
         <span
-          class="ant-tag ms-status-tag"
+          class="ant-tag ant-tag-filled ms-status-tag css-var-root"
           style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
         >
           <span

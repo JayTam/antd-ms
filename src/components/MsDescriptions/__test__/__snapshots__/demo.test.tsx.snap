@@ -3,7 +3,7 @@
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -13,7 +13,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
             class="ms-title-container"
@@ -22,7 +22,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               class="ms-title"
             >
               <div
-                class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
               >
                 <span
                   class="ant-skeleton-input"
@@ -31,7 +31,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               </div>
             </div>
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -40,30 +40,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
             </div>
           </div>
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="name"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -73,7 +72,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -82,7 +81,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -95,26 +94,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -124,7 +122,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -133,7 +131,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -146,26 +144,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -175,7 +172,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -184,7 +181,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -197,26 +194,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -226,7 +222,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -235,7 +231,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -261,7 +257,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -271,7 +267,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
             class="ms-title-container"
@@ -280,7 +276,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               class="ms-title"
             >
               <h3
-                class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large css-var-root"
               >
                 ECS实例详情
               </h3>
@@ -289,30 +285,30 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               class="ms-title-extra"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center ms-actions"
+                class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
               />
             </div>
           </div>
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="name"
                       title="实例名称"
                     >
@@ -320,7 +316,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -329,48 +325,52 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-row ant-row-no-wrap ant-row-middle"
-                          style="margin-left: -10px; margin-right: -10px;"
+                          class="ant-row ant-row-no-wrap ant-row-middle css-var-root"
+                          style="margin-inline: -10px;"
                         >
                           <div
-                            class="ant-col"
-                            style="padding-left: 10px; padding-right: 10px; max-width: 70%;"
+                            class="ant-col css-var-root"
+                            style="padding-inline: 10px; max-width: 70%;"
                           >
                             <span
-                              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                             >
                               ECS-instance-1667722950291	
                             </span>
                           </div>
                           <div
-                            class="ant-col"
-                            style="padding-left: 10px; padding-right: 10px;"
+                            class="ant-col css-var-root"
+                            style="padding-inline: 10px;"
                           >
                             <div
-                              class="ant-row ant-row-no-wrap ant-row-middle"
+                              class="ant-row ant-row-no-wrap ant-row-middle css-var-root"
                             >
                               <button
-                                class="ant-btn ant-btn-link ant-btn-sm ant-btn-icon-only"
+                                class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only"
                                 type="button"
                               >
                                 <span
-                                  aria-label="copy"
-                                  class="anticon anticon-copy"
-                                  role="img"
+                                  class="ant-btn-icon"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="copy"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
+                                  <span
+                                    aria-label="copy"
+                                    class="anticon anticon-copy"
+                                    role="img"
                                   >
-                                    <path
-                                      d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
-                                    />
-                                  </svg>
+                                    <svg
+                                      aria-hidden="true"
+                                      data-icon="copy"
+                                      fill="currentColor"
+                                      focusable="false"
+                                      height="1em"
+                                      viewBox="64 64 896 896"
+                                      width="1em"
+                                    >
+                                      <path
+                                        d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
+                                      />
+                                    </svg>
+                                  </span>
                                 </span>
                               </button>
                               <div
@@ -388,21 +388,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
                       title="网络类型"
                     >
@@ -410,7 +410,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -419,18 +419,18 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-row ant-row-no-wrap ant-row-middle"
-                          style="margin-left: -10px; margin-right: -10px;"
+                          class="ant-row ant-row-no-wrap ant-row-middle css-var-root"
+                          style="margin-inline: -10px;"
                         >
                           <div
-                            class="ant-col"
-                            style="padding-left: 10px; padding-right: 10px; max-width: 70%;"
+                            class="ant-col css-var-root"
+                            style="padding-inline: 10px; max-width: 70%;"
                           >
                             <span
-                              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                             >
                               <div
-                                class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                                class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                               >
                                 <span
                                   class="ant-skeleton-input ant-skeleton-input-sm"
@@ -439,41 +439,45 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                             </span>
                           </div>
                           <div
-                            class="ant-col"
-                            style="padding-left: 10px; padding-right: 10px;"
+                            class="ant-col css-var-root"
+                            style="padding-inline: 10px;"
                           >
                             <div
-                              class="ant-row ant-row-no-wrap ant-row-middle"
+                              class="ant-row ant-row-no-wrap ant-row-middle css-var-root"
                             >
                               <button
-                                class="ant-btn ant-btn-link ant-btn-sm ant-btn-icon-only"
+                                class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only"
                                 type="button"
                               >
                                 <span
-                                  aria-label="copy"
-                                  class="anticon anticon-copy"
-                                  role="img"
+                                  class="ant-btn-icon"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="copy"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
+                                  <span
+                                    aria-label="copy"
+                                    class="anticon anticon-copy"
+                                    role="img"
                                   >
-                                    <path
-                                      d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
-                                    />
-                                  </svg>
+                                    <svg
+                                      aria-hidden="true"
+                                      data-icon="copy"
+                                      fill="currentColor"
+                                      focusable="false"
+                                      height="1em"
+                                      viewBox="64 64 896 896"
+                                      width="1em"
+                                    >
+                                      <path
+                                        d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
+                                      />
+                                    </svg>
+                                  </span>
                                 </span>
                               </button>
                               <div
                                 style="display: none;"
                               >
                                 <div
-                                  class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                                  class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                                 >
                                   <span
                                     class="ant-skeleton-input ant-skeleton-input-sm"
@@ -490,21 +494,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title="存储空间"
                     >
@@ -512,7 +516,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -521,7 +525,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                         >
                           100
                           <span
@@ -537,21 +541,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title="IP地址"
                     >
@@ -559,7 +563,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -568,7 +572,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                         >
                           192.186.1.1
                         </span>
@@ -579,21 +583,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="updateAt"
                       title="更新时间"
                     >
@@ -601,7 +605,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -610,7 +614,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                         >
                           2024-02-28 14:51:58
                         </span>
@@ -621,21 +625,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
                       title="创建时间"
                     >
@@ -643,7 +647,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -652,7 +656,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                         >
                           2024-02-28 14:51:58
                         </span>
@@ -663,21 +667,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="num"
                       title="节点数"
                     >
@@ -685,7 +689,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -694,7 +698,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                         >
                           3
                           <span
@@ -723,7 +727,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -733,33 +737,32 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.ts
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -769,7 +772,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.ts
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -778,7 +781,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.ts
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -804,7 +807,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.ts
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -814,7 +817,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
             class="ms-title-container"
@@ -823,7 +826,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               class="ms-title"
             >
               <div
-                class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
               >
                 <span
                   class="ant-skeleton-input"
@@ -832,7 +835,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               </div>
             </div>
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -841,30 +844,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
             </div>
           </div>
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -874,7 +876,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -883,7 +885,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -896,26 +898,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -925,7 +926,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -934,7 +935,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -947,26 +948,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -976,7 +976,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -985,7 +985,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -998,26 +998,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -1027,7 +1026,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -1036,7 +1035,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -1062,7 +1061,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfig.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -1072,7 +1071,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
             class="ms-title-container"
@@ -1081,7 +1080,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               class="ms-title"
             >
               <div
-                class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
               >
                 <span
                   class="ant-skeleton-input"
@@ -1090,7 +1089,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               </div>
             </div>
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -1099,30 +1098,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
             </div>
           </div>
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -1132,7 +1130,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -1141,7 +1139,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -1154,26 +1152,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -1183,7 +1180,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -1192,7 +1189,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -1205,26 +1202,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -1234,7 +1230,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -1243,7 +1239,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -1256,26 +1252,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               </div>
             </div>
             <div
-              class="ant-col ant-col-12"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-12 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -1285,7 +1280,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -1294,7 +1289,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -1320,7 +1315,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -1330,15 +1325,15 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-24"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-24 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
                 class="ms-group"
@@ -1351,7 +1346,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                     >
                       分组 - gradient（默认）
                     </h3>
@@ -1361,25 +1356,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                   class="ms-group-content"
                 >
                   <div
-                    class="ant-row"
-                    style="margin-left: -16px; margin-right: -16px;"
+                    class="ant-row css-var-root"
+                    style="margin-inline: -16px;"
                   >
                     <div
-                      class="ant-col ant-col-8"
-                      style="padding-left: 16px; padding-right: 16px;"
+                      class="ant-col ant-col-8 css-var-root"
+                      style="padding-inline: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                       >
                         <div
-                          class="ant-row ant-form-item-row"
+                          class="ant-row ant-form-item-row css-var-root"
                         >
                           <div
-                            class="ant-col ant-form-item-label ant-form-item-label-left"
+                            class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object3_text"
                               title="输入框"
                             >
@@ -1387,7 +1382,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             </label>
                           </div>
                           <div
-                            class="ant-col ant-form-item-control"
+                            class="ant-col ant-form-item-control css-var-root"
                           >
                             <div
                               class="ant-form-item-control-input"
@@ -1396,7 +1391,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                 >
                                   -
                                 </span>
@@ -1407,21 +1402,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       </div>
                     </div>
                     <div
-                      class="ant-col ant-col-8"
-                      style="padding-left: 16px; padding-right: 16px;"
+                      class="ant-col ant-col-8 css-var-root"
+                      style="padding-inline: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                       >
                         <div
-                          class="ant-row ant-form-item-row"
+                          class="ant-row ant-form-item-row css-var-root"
                         >
                           <div
-                            class="ant-col ant-form-item-label ant-form-item-label-left"
+                            class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object3_textArea"
                               title="文本框"
                             >
@@ -1429,7 +1424,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             </label>
                           </div>
                           <div
-                            class="ant-col ant-form-item-control"
+                            class="ant-col ant-form-item-control css-var-root"
                           >
                             <div
                               class="ant-form-item-control-input"
@@ -1438,7 +1433,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                 >
                                   -
                                 </span>
@@ -1453,8 +1448,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-24"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-24 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
                 class="ms-group"
@@ -1467,7 +1462,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
                     >
                       分组 - common
                     </h3>
@@ -1477,25 +1472,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                   class="ms-group-content"
                 >
                   <div
-                    class="ant-row"
-                    style="margin-left: -16px; margin-right: -16px;"
+                    class="ant-row css-var-root"
+                    style="margin-inline: -16px;"
                   >
                     <div
-                      class="ant-col ant-col-8"
-                      style="padding-left: 16px; padding-right: 16px;"
+                      class="ant-col ant-col-8 css-var-root"
+                      style="padding-inline: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                       >
                         <div
-                          class="ant-row ant-form-item-row"
+                          class="ant-row ant-form-item-row css-var-root"
                         >
                           <div
-                            class="ant-col ant-form-item-label ant-form-item-label-left"
+                            class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object1_text"
                               title="输入框"
                             >
@@ -1503,7 +1498,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             </label>
                           </div>
                           <div
-                            class="ant-col ant-form-item-control"
+                            class="ant-col ant-form-item-control css-var-root"
                           >
                             <div
                               class="ant-form-item-control-input"
@@ -1512,7 +1507,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                 >
                                   -
                                 </span>
@@ -1523,21 +1518,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       </div>
                     </div>
                     <div
-                      class="ant-col ant-col-8"
-                      style="padding-left: 16px; padding-right: 16px;"
+                      class="ant-col ant-col-8 css-var-root"
+                      style="padding-inline: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                       >
                         <div
-                          class="ant-row ant-form-item-row"
+                          class="ant-row ant-form-item-row css-var-root"
                         >
                           <div
-                            class="ant-col ant-form-item-label ant-form-item-label-left"
+                            class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object1_textArea"
                               title="文本框"
                             >
@@ -1545,7 +1540,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             </label>
                           </div>
                           <div
-                            class="ant-col ant-form-item-control"
+                            class="ant-col ant-form-item-control css-var-root"
                           >
                             <div
                               class="ant-form-item-control-input"
@@ -1554,7 +1549,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                 >
                                   -
                                 </span>
@@ -1569,8 +1564,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-24"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-24 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
                 class="ms-group"
@@ -1583,7 +1578,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle css-var-root"
                     >
                       分组 - flag
                     </h3>
@@ -1593,25 +1588,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                   class="ms-group-content"
                 >
                   <div
-                    class="ant-row"
-                    style="margin-left: -16px; margin-right: -16px;"
+                    class="ant-row css-var-root"
+                    style="margin-inline: -16px;"
                   >
                     <div
-                      class="ant-col ant-col-8"
-                      style="padding-left: 16px; padding-right: 16px;"
+                      class="ant-col ant-col-8 css-var-root"
+                      style="padding-inline: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                       >
                         <div
-                          class="ant-row ant-form-item-row"
+                          class="ant-row ant-form-item-row css-var-root"
                         >
                           <div
-                            class="ant-col ant-form-item-label ant-form-item-label-left"
+                            class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object2_text"
                               title="输入框"
                             >
@@ -1619,7 +1614,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             </label>
                           </div>
                           <div
-                            class="ant-col ant-form-item-control"
+                            class="ant-col ant-form-item-control css-var-root"
                           >
                             <div
                               class="ant-form-item-control-input"
@@ -1628,7 +1623,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                 >
                                   -
                                 </span>
@@ -1639,21 +1634,21 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       </div>
                     </div>
                     <div
-                      class="ant-col ant-col-8"
-                      style="padding-left: 16px; padding-right: 16px;"
+                      class="ant-col ant-col-8 css-var-root"
+                      style="padding-inline: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                       >
                         <div
-                          class="ant-row ant-form-item-row"
+                          class="ant-row ant-form-item-row css-var-root"
                         >
                           <div
-                            class="ant-col ant-form-item-label ant-form-item-label-left"
+                            class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object2_textArea"
                               title="文本框"
                             >
@@ -1661,7 +1656,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             </label>
                           </div>
                           <div
-                            class="ant-col ant-form-item-control"
+                            class="ant-col ant-form-item-control css-var-root"
                           >
                             <div
                               class="ant-form-item-control-input"
@@ -1670,7 +1665,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                 >
                                   -
                                 </span>
@@ -1685,8 +1680,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-24"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-24 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
                 class="ms-group"
@@ -1699,31 +1694,31 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                     >
                       分组 - 缩进内容
                     </h3>
                   </div>
                 </div>
                 <div
-                  class="ant-form-item"
+                  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                 >
                   <div
-                    class="ant-row ant-form-item-row"
+                    class="ant-row ant-form-item-row css-var-root"
                   >
                     <div
-                      class="ant-col ant-form-item-label ant-form-item-label-left"
+                      class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                       style="flex: 0 0 90px;"
                     >
                       <label
-                        class="ant-form-item-no-colon"
+                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                         title=" "
                       >
                          
                       </label>
                     </div>
                     <div
-                      class="ant-col ant-form-item-control"
+                      class="ant-col ant-form-item-control css-var-root"
                     >
                       <div
                         class="ant-form-item-control-input"
@@ -1735,24 +1730,24 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             class="ms-group-content"
                           >
                             <div
-                              class="ant-row"
-                              style="margin-left: -16px; margin-right: -16px;"
+                              class="ant-row css-var-root"
+                              style="margin-inline: -16px;"
                             >
                               <div
-                                class="ant-col ant-col-8"
-                                style="padding-left: 16px; padding-right: 16px;"
+                                class="ant-col ant-col-8 css-var-root"
+                                style="padding-inline: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                 >
                                   <div
-                                    class="ant-row ant-form-item-row"
+                                    class="ant-row ant-form-item-row css-var-root"
                                   >
                                     <div
-                                      class="ant-col ant-form-item-label ant-form-item-label-left"
+                                      class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object5_text"
                                         title="输入框"
                                       >
@@ -1760,7 +1755,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       </label>
                                     </div>
                                     <div
-                                      class="ant-col ant-form-item-control"
+                                      class="ant-col ant-form-item-control css-var-root"
                                     >
                                       <div
                                         class="ant-form-item-control-input"
@@ -1769,7 +1764,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                           >
                                             -
                                           </span>
@@ -1780,20 +1775,20 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 </div>
                               </div>
                               <div
-                                class="ant-col ant-col-8"
-                                style="padding-left: 16px; padding-right: 16px;"
+                                class="ant-col ant-col-8 css-var-root"
+                                style="padding-inline: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                 >
                                   <div
-                                    class="ant-row ant-form-item-row"
+                                    class="ant-row ant-form-item-row css-var-root"
                                   >
                                     <div
-                                      class="ant-col ant-form-item-label ant-form-item-label-left"
+                                      class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object5_textArea"
                                         title="文本框"
                                       >
@@ -1801,7 +1796,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       </label>
                                     </div>
                                     <div
-                                      class="ant-col ant-form-item-control"
+                                      class="ant-col ant-form-item-control css-var-root"
                                     >
                                       <div
                                         class="ant-form-item-control-input"
@@ -1810,7 +1805,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                           >
                                             -
                                           </span>
@@ -1830,32 +1825,32 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-24"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-24 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
                 class="ms-group"
                 style="width: 100%;"
               >
                 <div
-                  class="ant-form-item"
+                  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                 >
                   <div
-                    class="ant-row ant-form-item-row"
+                    class="ant-row ant-form-item-row css-var-root"
                   >
                     <div
-                      class="ant-col ant-form-item-label ant-form-item-label-left"
+                      class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                       style="flex: 0 0 90px;"
                     >
                       <label
-                        class="ant-form-item-no-colon"
+                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                         title=" "
                       >
                          
                       </label>
                     </div>
                     <div
-                      class="ant-col ant-form-item-control"
+                      class="ant-col ant-form-item-control css-var-root"
                     >
                       <div
                         class="ant-form-item-control-input"
@@ -1870,7 +1865,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                               class="ms-title"
                             >
                               <h3
-                                class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                               >
                                 分组 - 整体缩进
                               </h3>
@@ -1880,24 +1875,24 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             class="ms-group-content"
                           >
                             <div
-                              class="ant-row"
-                              style="margin-left: -16px; margin-right: -16px;"
+                              class="ant-row css-var-root"
+                              style="margin-inline: -16px;"
                             >
                               <div
-                                class="ant-col ant-col-8"
-                                style="padding-left: 16px; padding-right: 16px;"
+                                class="ant-col ant-col-8 css-var-root"
+                                style="padding-inline: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                 >
                                   <div
-                                    class="ant-row ant-form-item-row"
+                                    class="ant-row ant-form-item-row css-var-root"
                                   >
                                     <div
-                                      class="ant-col ant-form-item-label ant-form-item-label-left"
+                                      class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object6_text"
                                         title="输入框"
                                       >
@@ -1905,7 +1900,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       </label>
                                     </div>
                                     <div
-                                      class="ant-col ant-form-item-control"
+                                      class="ant-col ant-form-item-control css-var-root"
                                     >
                                       <div
                                         class="ant-form-item-control-input"
@@ -1914,7 +1909,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                           >
                                             -
                                           </span>
@@ -1925,20 +1920,20 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 </div>
                               </div>
                               <div
-                                class="ant-col ant-col-8"
-                                style="padding-left: 16px; padding-right: 16px;"
+                                class="ant-col ant-col-8 css-var-root"
+                                style="padding-inline: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                 >
                                   <div
-                                    class="ant-row ant-form-item-row"
+                                    class="ant-row ant-form-item-row css-var-root"
                                   >
                                     <div
-                                      class="ant-col ant-form-item-label ant-form-item-label-left"
+                                      class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object6_textArea"
                                         title="文本框"
                                       >
@@ -1946,7 +1941,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       </label>
                                     </div>
                                     <div
-                                      class="ant-col ant-form-item-control"
+                                      class="ant-col ant-form-item-control css-var-root"
                                     >
                                       <div
                                         class="ant-form-item-control-input"
@@ -1955,7 +1950,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-root"
                                           >
                                             -
                                           </span>
@@ -1988,7 +1983,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -2032,7 +2027,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-x-large"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large css-var-root"
             >
               组件自身请求
             </h3>
@@ -2041,7 +2036,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
             class="ms-title-extra"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ms-actions"
+              class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
             />
           </div>
         </div>
@@ -2052,7 +2047,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
             class="ms-descriptions"
           >
             <form
-              class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+              class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
             >
               <div
                 class="ms-title-container"
@@ -2061,7 +2056,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   class="ms-title"
                 >
                   <div
-                    class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                    class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                   >
                     <span
                       class="ant-skeleton-input"
@@ -2070,7 +2065,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                 >
                   <span
                     class="ant-skeleton-input"
@@ -2079,30 +2074,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                 </div>
               </div>
               <div
-                class="ant-row ms-descriptions-content"
-                style="margin-left: -16px; margin-right: -16px;"
+                class="ant-row ms-descriptions-content css-var-root"
+                style="margin-inline: -16px;"
               >
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2112,7 +2106,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2121,7 +2115,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2134,26 +2128,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2163,7 +2156,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2172,7 +2165,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2185,26 +2178,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2214,7 +2206,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2223,7 +2215,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2236,26 +2228,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2265,7 +2256,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2274,7 +2265,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2287,26 +2278,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2316,7 +2306,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2325,7 +2315,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2351,7 +2341,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
             class="ms-descriptions"
           >
             <form
-              class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+              class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
             >
               <div
                 class="ms-title-container"
@@ -2360,7 +2350,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   class="ms-title"
                 >
                   <div
-                    class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                    class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                   >
                     <span
                       class="ant-skeleton-input"
@@ -2369,7 +2359,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                 >
                   <span
                     class="ant-skeleton-input"
@@ -2378,30 +2368,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                 </div>
               </div>
               <div
-                class="ant-row ms-descriptions-content"
-                style="margin-left: -16px; margin-right: -16px;"
+                class="ant-row ms-descriptions-content css-var-root"
+                style="margin-inline: -16px;"
               >
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2411,7 +2400,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2420,7 +2409,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2433,26 +2422,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2462,7 +2450,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2471,7 +2459,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2484,26 +2472,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2513,7 +2500,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2522,7 +2509,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2535,26 +2522,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2564,7 +2550,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2573,7 +2559,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2586,26 +2572,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2615,7 +2600,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2624,7 +2609,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2650,7 +2635,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
             class="ms-descriptions"
           >
             <form
-              class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+              class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
             >
               <div
                 class="ms-title-container"
@@ -2659,7 +2644,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   class="ms-title"
                 >
                   <div
-                    class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                    class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                   >
                     <span
                       class="ant-skeleton-input"
@@ -2668,7 +2653,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                 >
                   <span
                     class="ant-skeleton-input"
@@ -2677,30 +2662,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                 </div>
               </div>
               <div
-                class="ant-row ms-descriptions-content"
-                style="margin-left: -16px; margin-right: -16px;"
+                class="ant-row ms-descriptions-content css-var-root"
+                style="margin-inline: -16px;"
               >
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2710,7 +2694,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2719,7 +2703,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2732,26 +2716,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2761,7 +2744,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2770,7 +2753,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2783,26 +2766,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2812,7 +2794,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2821,7 +2803,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2834,26 +2816,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2863,7 +2844,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2872,7 +2853,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2885,26 +2866,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -2914,7 +2894,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -2923,7 +2903,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -2949,7 +2929,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
             class="ms-descriptions"
           >
             <form
-              class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+              class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
             >
               <div
                 class="ms-title-container ms-title-block"
@@ -2958,7 +2938,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   class="ms-title"
                 >
                   <div
-                    class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                    class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                   >
                     <span
                       class="ant-skeleton-input"
@@ -2967,7 +2947,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                 >
                   <span
                     class="ant-skeleton-input"
@@ -2976,30 +2956,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                 </div>
               </div>
               <div
-                class="ant-row ms-descriptions-content"
-                style="margin-left: -16px; margin-right: -16px;"
+                class="ant-row ms-descriptions-content css-var-root"
+                style="margin-inline: -16px;"
               >
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3009,7 +2988,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -3018,7 +2997,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3031,26 +3010,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3060,7 +3038,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -3069,7 +3047,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3082,26 +3060,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3111,7 +3088,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -3120,7 +3097,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3133,26 +3110,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3162,7 +3138,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -3171,7 +3147,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3184,26 +3160,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   </div>
                 </div>
                 <div
-                  class="ant-col ant-col-8"
-                  style="padding-left: 16px; padding-right: 16px;"
+                  class="ant-col ant-col-8 css-var-root"
+                  style="padding-inline: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                   >
                     <div
-                      class="ant-row ant-form-item-row"
+                      class="ant-row ant-form-item-row css-var-root"
                     >
                       <div
-                        class="ant-col ant-form-item-label ant-form-item-label-left"
+                        class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
-                          title=""
                         >
                           <div
-                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                            class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                           >
                             <span
                               class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3213,7 +3188,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         </label>
                       </div>
                       <div
-                        class="ant-col ant-form-item-control"
+                        class="ant-col ant-form-item-control css-var-root"
                       >
                         <div
                           class="ant-form-item-control-input"
@@ -3222,7 +3197,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <div
-                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                              class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                             >
                               <span
                                 class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3250,7 +3225,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page-request.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -3266,7 +3241,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page-requ
             class="ms-title"
           >
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -3275,7 +3250,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page-requ
             </div>
           </div>
           <div
-            class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+            class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
           >
             <span
               class="ant-skeleton-input"
@@ -3284,10 +3259,10 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page-requ
           </div>
         </div>
         <div
-          class="ant-skeleton ant-skeleton-active"
+          class="ant-skeleton ant-skeleton-active css-var-root"
         >
           <div
-            class="ant-skeleton-content"
+            class="ant-skeleton-section"
           >
             <h3
               class="ant-skeleton-title"
@@ -3313,7 +3288,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page-requ
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -3323,7 +3298,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
             class="ms-title-container"
@@ -3332,7 +3307,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               class="ms-title"
             >
               <div
-                class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
               >
                 <span
                   class="ant-skeleton-input"
@@ -3341,7 +3316,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               </div>
             </div>
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -3350,30 +3325,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
             </div>
           </div>
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3383,7 +3357,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3392,7 +3366,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3405,26 +3379,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3434,7 +3407,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3443,7 +3416,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3456,26 +3429,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3485,7 +3457,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3494,7 +3466,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3507,26 +3479,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="updateAt"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3536,7 +3507,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3545,7 +3516,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3558,26 +3529,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3587,7 +3557,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3596,7 +3566,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3609,26 +3579,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="num"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3638,7 +3607,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3647,7 +3616,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3673,7 +3642,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
 exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered"
+    class="ant-card ant-card-bordered css-var-root"
   >
     <div
       class="ant-card-body"
@@ -3683,7 +3652,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
         class="ms-descriptions"
       >
         <form
-          class="ant-form ant-form-horizontal ant-form-hide-required-mark"
+          class="ant-form ant-form-horizontal ant-form-hide-required-mark css-var-root ant-form-css-var"
         >
           <div
             class="ms-title-container"
@@ -3692,7 +3661,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
               class="ms-title"
             >
               <div
-                class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
               >
                 <span
                   class="ant-skeleton-input"
@@ -3701,7 +3670,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
               </div>
             </div>
             <div
-              class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
             >
               <span
                 class="ant-skeleton-input"
@@ -3710,30 +3679,29 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
             </div>
           </div>
           <div
-            class="ant-row ms-descriptions-content"
-            style="margin-left: -16px; margin-right: -16px;"
+            class="ant-row ms-descriptions-content css-var-root"
+            style="margin-inline: -16px;"
           >
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3743,7 +3711,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3752,7 +3720,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"
@@ -3765,26 +3733,25 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
               </div>
             </div>
             <div
-              class="ant-col ant-col-8"
-              style="padding-left: 16px; padding-right: 16px;"
+              class="ant-col ant-col-8 css-var-root"
+              style="padding-inline: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
               >
                 <div
-                  class="ant-row ant-form-item-row"
+                  class="ant-row ant-form-item-row css-var-root"
                 >
                   <div
-                    class="ant-col ant-form-item-label ant-form-item-label-left"
+                    class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
-                      title=""
                     >
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                       >
                         <span
                           class="ant-skeleton-button ant-skeleton-button-sm"
@@ -3794,7 +3761,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
                     </label>
                   </div>
                   <div
-                    class="ant-col ant-form-item-control"
+                    class="ant-col ant-form-item-control css-var-root"
                   >
                     <div
                       class="ant-form-item-control-input"
@@ -3803,7 +3770,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block css-var-root"
                         >
                           <span
                             class="ant-skeleton-input ant-skeleton-input-sm"

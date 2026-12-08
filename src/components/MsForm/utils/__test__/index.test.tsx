@@ -1,4 +1,5 @@
-import moment from 'moment';
+import dayjs from 'dayjs';
+import { isTimeInstance } from '@jaytam/antd-ms/utils';
 
 import { parseFormValues } from '../formValues';
 import { mergeNamePath } from '../namePath';
@@ -9,7 +10,7 @@ describe('MsForm Utils', () => {
       {
         timeA: new Date(1703149668419),
         timeB: 1703149668419,
-        timeC: moment(1703149668419),
+        timeC: dayjs(1703149668419),
       },
       [
         {
@@ -27,9 +28,9 @@ describe('MsForm Utils', () => {
       ],
     );
 
-    expect(moment.isMoment(values.timeA)).toBe(true);
-    expect(moment.isMoment(values.timeB)).toBe(true);
-    expect(moment.isMoment(values.timeC)).toBe(true);
+    expect(isTimeInstance(values.timeA)).toBe(true);
+    expect(isTimeInstance(values.timeB)).toBe(true);
+    expect(isTimeInstance(values.timeC)).toBe(true);
     expect(values.timeA?.valueOf()).toBe(1703149668419);
     expect(values.timeB?.valueOf()).toBe(1703149668419);
     expect(values.timeC?.valueOf()).toBe(1703149668419);
@@ -40,7 +41,7 @@ describe('MsForm Utils', () => {
       {
         timeA: new Date(1703149668419),
         timeB: 1703149668419,
-        timeC: moment(1703149668419),
+        timeC: dayjs(1703149668419),
       },
       [
         {
@@ -58,9 +59,9 @@ describe('MsForm Utils', () => {
       ],
     );
 
-    expect(moment.isMoment(values.timeA)).toBe(true);
-    expect(moment.isMoment(values.timeB)).toBe(true);
-    expect(moment.isMoment(values.timeC)).toBe(true);
+    expect(isTimeInstance(values.timeA)).toBe(true);
+    expect(isTimeInstance(values.timeB)).toBe(true);
+    expect(isTimeInstance(values.timeC)).toBe(true);
     expect(values.timeA?.valueOf()).toBe(1703149668419);
     expect(values.timeB?.valueOf()).toBe(1703149668419);
     expect(values.timeC?.valueOf()).toBe(1703149668419);
@@ -71,7 +72,7 @@ describe('MsForm Utils', () => {
       {
         timeA: [new Date(1703149668419), new Date(1703151877657)],
         timeB: [1703149668419, 1703151877657],
-        timeC: [moment(1703149668419), moment(1703151877657)],
+        timeC: [dayjs(1703149668419), dayjs(1703151877657)],
       },
       [
         {
@@ -89,9 +90,9 @@ describe('MsForm Utils', () => {
       ],
     );
 
-    expect(values.timeA.every(moment.isMoment)).toBe(true);
-    expect(values.timeB.every(moment.isMoment)).toBe(true);
-    expect(values.timeC.every(moment.isMoment)).toBe(true);
+    expect(values.timeA.every(isTimeInstance)).toBe(true);
+    expect(values.timeB.every(isTimeInstance)).toBe(true);
+    expect(values.timeC.every(isTimeInstance)).toBe(true);
     expect(values.timeA.map((time: any) => time.valueOf())).toEqual([1703149668419, 1703151877657]);
     expect(values.timeB.map((time: any) => time.valueOf())).toEqual([1703149668419, 1703151877657]);
     expect(values.timeC.map((time: any) => time.valueOf())).toEqual([1703149668419, 1703151877657]);
@@ -102,7 +103,7 @@ describe('MsForm Utils', () => {
       {
         timeA: [new Date(1703149668419), new Date(1703151877657)],
         timeB: [1703149668419, 1703151877657],
-        timeC: [moment(1703149668419), moment(1703151877657)],
+        timeC: [dayjs(1703149668419), dayjs(1703151877657)],
       },
       [
         {
@@ -120,15 +121,15 @@ describe('MsForm Utils', () => {
       ],
     );
 
-    expect(values.timeA.every(moment.isMoment)).toBe(true);
-    expect(values.timeB.every(moment.isMoment)).toBe(true);
-    expect(values.timeC.every(moment.isMoment)).toBe(true);
+    expect(values.timeA.every(isTimeInstance)).toBe(true);
+    expect(values.timeB.every(isTimeInstance)).toBe(true);
+    expect(values.timeC.every(isTimeInstance)).toBe(true);
     expect(values.timeA.map((time: any) => time.valueOf())).toEqual([1703149668419, 1703151877657]);
     expect(values.timeB.map((time: any) => time.valueOf())).toEqual([1703149668419, 1703151877657]);
     expect(values.timeC.map((time: any) => time.valueOf())).toEqual([1703149668419, 1703151877657]);
   });
 
-  test('初始值 Date 类型自动转换成 Moment', () => {
+  test('初始值 Date 类型自动转换成 Dayjs', () => {
     const values = parseFormValues(
       {
         time: { A: new Date(1703149668419) },
@@ -141,7 +142,7 @@ describe('MsForm Utils', () => {
       ],
     );
 
-    expect(values.time.A instanceof moment).toBe(true);
+    expect(dayjs.isDayjs(values.time.A)).toBe(true);
     expect(values.time.A?.valueOf()).toBe(1703149668419);
   });
 });

@@ -11,7 +11,7 @@ export type SwitchProps = AntSwitchProps & {
 
 export type MsSwitchProps = MsFieldBaseProps<SwitchProps>;
 
-export type MsSwitchRef = Ref<HTMLElement>;
+export type MsSwitchRef = Ref<HTMLButtonElement>;
 
 export type MsSwitchContextType = {
   handleConfirm: () => void;

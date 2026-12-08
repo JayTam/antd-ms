@@ -1,5 +1,5 @@
 import { Input } from 'antd';
-import { forwardRef } from 'react';
+import { forwardRef, type ReactNode } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import enhanceField from '../enhanceField';
 import './index.less';
@@ -10,7 +10,7 @@ const MsInputSearch = forwardRef((props: MsInputSearchProps, ref: MsInputSearchR
 
   const editDom = <Input.Search ref={ref} allowClear {...fieldProps} className="ms-field-search" />;
 
-  const readDom = fieldProps?.value;
+  const readDom = fieldProps?.value as ReactNode;
 
   return useModeRender(props, editDom, readDom);
 });

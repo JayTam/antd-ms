@@ -1,7 +1,7 @@
 import { useControllableValue, useUpdateEffect } from 'ahooks';
 import { Checkbox, Select } from 'antd';
 
-import type { CheckboxChangeEvent } from 'antd/es/checkbox';
+import type { CheckboxChangeEvent } from 'antd';
 import { includes, isNil, omit } from 'lodash-es';
 import { forwardRef, useMemo, useState } from 'react';
 import type { SelectProps } from '../../types';

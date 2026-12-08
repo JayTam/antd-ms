@@ -1,7 +1,7 @@
 import React from 'react';
 
 export type PopoverContextContextType = {
-  popoverRef?: React.RefObject<HTMLDivElement>;
+  popoverRef?: React.RefObject<HTMLElement | null>;
 };
 
 export const PopoverContext = React.createContext<PopoverContextContextType>({});

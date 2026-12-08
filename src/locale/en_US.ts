@@ -41,10 +41,6 @@ export const localeValues: LocaleType = {
     depreciateTip:
       'Please use items for better performance, this API will be deprecated in future versions',
   },
-  MsDevopsLayout: {
-    expandNav: 'Expand Navigation',
-    foldNav: 'Fold Navigation',
-  },
   MsPage: {
     pageError:
       "'Neither MsPage nor MsSubPage have request configured. Please check all MsPage and MsSubPage in the current context.'",
@@ -114,28 +110,6 @@ export const localeValues: LocaleType = {
   MsLayout: {
     errorTip: 'Sorry, something went wrong here. You can choose to',
     backHome: 'Back to Home',
-  },
-  MsViewList: {
-    view: 'View',
-    deleteConfirm: 'Are you sure you want to delete this view?',
-    nameTip: 'Please enter a view name',
-    lengthTip: 'View name can be up to 20 characters',
-    tipsText: 'Instructions',
-    addText: 'Add View',
-    sortText: 'Sort Views',
-    emptyText: 'No Data',
-    add: 'Create View',
-    edit: 'Edit View',
-    save: 'Save View',
-    saveAs: 'Save as New View',
-    confirmOverwrite: 'Confirm overwriting the view?',
-    tipOverwrite: 'The original conditions of the current view will be overwritten',
-    advancedFilter: 'Advanced Filter',
-    foldFilter: 'Fold Filter',
-    toAdd: 'Go to Add',
-    noCondition: 'No Conditions',
-    addCondition: 'Add Condition',
-    deleteCondition: 'Delete Condition',
   },
   MsVerify: {
     verificationCode: 'Verification Code',

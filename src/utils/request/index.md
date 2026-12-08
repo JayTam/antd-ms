@@ -9,6 +9,8 @@ import: import { MsRequest } from '@jaytam/request-ms';
 
 # request
 
+> **已废弃：** `@jaytam/request-ms` / 本页 `MsRequest` 将随 `@jaytam/antd-ms@3.0.0` 移除再导出。请勿在新代码中依赖；现有用法请迁移到业务侧请求封装。
+
 `MsRequest`基于`axios`封装，集成以下功能
 
 - data 与 params 的兼容设置，将 post=>data 与 get=>params 封装在内部调用

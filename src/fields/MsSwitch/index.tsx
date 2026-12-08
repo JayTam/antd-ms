@@ -44,7 +44,10 @@ const MsSwitch = forwardRef((props: MsSwitchProps, ref: MsSwitchRef) => {
    * @param switchChecked 状态
    * @returns
    */
-  const handleClick = (switchChecked: boolean, event: React.MouseEvent<HTMLButtonElement>) => {
+  const handleClick = (
+    switchChecked: boolean,
+    event: React.MouseEvent<HTMLButtonElement> | React.KeyboardEvent<HTMLButtonElement>,
+  ) => {
     onClick?.(switchChecked, event);
     // 如果有二次确认则暂时不改变状态
     if (isObject(popconfirmProps)) {

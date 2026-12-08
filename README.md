@@ -81,8 +81,7 @@ export default () => {
 | --- | --- |
 | [`@jaytam/icons`](./packages/ms-icons) | 图标库 |
 | [`@jaytam/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
-| [`@jaytam/ms-flow`](./packages/ms-flow) | 流程图组件 |
-| [`@jaytam/ms-gantt`](./packages/ms-gantt) | 甘特图组件 |
+| [`@jaytam/request-ms`](./packages/ms-request) | 请求封装（**已废弃**，将在 3.0.0 移除） |
 
 ## 🔗 相关链接
 

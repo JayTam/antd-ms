@@ -6,29 +6,30 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="10"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -39,6 +40,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -60,7 +62,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -69,7 +71,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           折叠分组
                         </h3>
@@ -78,30 +80,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -113,7 +116,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -122,7 +125,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -135,10 +138,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -160,7 +163,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -170,17 +173,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -192,7 +195,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -225,22 +228,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
+                                        <input
+                                          autocomplete="off"
+                                          class="ant-input-number-input"
+                                          id="age"
+                                          placeholder="请输入年龄"
+                                          role="spinbutton"
+                                          step="1"
+                                          value=""
+                                        />
                                         <div
-                                          class="ant-input-number-handler-wrap"
+                                          class="ant-input-number-actions"
                                         >
                                           <span
                                             aria-disabled="false"
                                             aria-label="Increase Value"
-                                            class="ant-input-number-handler ant-input-number-handler-up"
+                                            class="ant-input-number-action ant-input-number-action-up"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="up"
-                                              class="anticon anticon-up ant-input-number-handler-up-inner"
+                                              class="anticon anticon-up"
                                               role="img"
                                             >
                                               <svg
@@ -261,13 +273,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                           <span
                                             aria-disabled="false"
                                             aria-label="Decrease Value"
-                                            class="ant-input-number-handler ant-input-number-handler-down"
+                                            class="ant-input-number-action ant-input-number-action-down"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="down"
-                                              class="anticon anticon-down ant-input-number-handler-down-inner"
+                                              class="anticon anticon-down"
                                               role="img"
                                             >
                                               <svg
@@ -285,19 +297,6 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                               </svg>
                                             </span>
                                           </span>
-                                        </div>
-                                        <div
-                                          class="ant-input-number-input-wrap"
-                                        >
-                                          <input
-                                            autocomplete="off"
-                                            class="ant-input-number-input"
-                                            id="age"
-                                            placeholder="请输入年龄"
-                                            role="spinbutton"
-                                            step="1"
-                                            value=""
-                                          />
                                         </div>
                                       </div>
                                       <span
@@ -353,29 +352,30 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse ms-collapse-background"
+            class="ant-row ms-collapse ms-collapse-background css-var-root"
             id="object2"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -386,6 +386,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -407,7 +408,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -416,7 +417,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
                         >
                           背景 - background
                         </h3>
@@ -425,30 +426,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -460,7 +462,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -469,7 +471,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -482,10 +484,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -507,7 +509,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -517,17 +519,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -539,7 +541,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -572,22 +574,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
+                                        <input
+                                          autocomplete="off"
+                                          class="ant-input-number-input"
+                                          id="object2_age"
+                                          placeholder="请输入年龄"
+                                          role="spinbutton"
+                                          step="1"
+                                          value=""
+                                        />
                                         <div
-                                          class="ant-input-number-handler-wrap"
+                                          class="ant-input-number-actions"
                                         >
                                           <span
                                             aria-disabled="false"
                                             aria-label="Increase Value"
-                                            class="ant-input-number-handler ant-input-number-handler-up"
+                                            class="ant-input-number-action ant-input-number-action-up"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="up"
-                                              class="anticon anticon-up ant-input-number-handler-up-inner"
+                                              class="anticon anticon-up"
                                               role="img"
                                             >
                                               <svg
@@ -608,13 +619,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                           <span
                                             aria-disabled="false"
                                             aria-label="Decrease Value"
-                                            class="ant-input-number-handler ant-input-number-handler-down"
+                                            class="ant-input-number-action ant-input-number-action-down"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="down"
-                                              class="anticon anticon-down ant-input-number-handler-down-inner"
+                                              class="anticon anticon-down"
                                               role="img"
                                             >
                                               <svg
@@ -632,19 +643,6 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                               </svg>
                                             </span>
                                           </span>
-                                        </div>
-                                        <div
-                                          class="ant-input-number-input-wrap"
-                                        >
-                                          <input
-                                            autocomplete="off"
-                                            class="ant-input-number-input"
-                                            id="object2_age"
-                                            placeholder="请输入年龄"
-                                            role="spinbutton"
-                                            step="1"
-                                            value=""
-                                          />
                                         </div>
                                       </div>
                                       <span
@@ -686,22 +684,23 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse ms-collapse-line"
+            class="ant-row ms-collapse ms-collapse-line css-var-root"
             id="object3"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -712,6 +711,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -733,7 +733,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -742,7 +742,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
                         >
                           线框 - line
                         </h3>
@@ -751,30 +751,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -786,7 +787,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -795,7 +796,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -808,10 +809,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -833,7 +834,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -843,17 +844,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -865,7 +866,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -898,22 +899,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
+                                        <input
+                                          autocomplete="off"
+                                          class="ant-input-number-input"
+                                          id="object3_age"
+                                          placeholder="请输入年龄"
+                                          role="spinbutton"
+                                          step="1"
+                                          value=""
+                                        />
                                         <div
-                                          class="ant-input-number-handler-wrap"
+                                          class="ant-input-number-actions"
                                         >
                                           <span
                                             aria-disabled="false"
                                             aria-label="Increase Value"
-                                            class="ant-input-number-handler ant-input-number-handler-up"
+                                            class="ant-input-number-action ant-input-number-action-up"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="up"
-                                              class="anticon anticon-up ant-input-number-handler-up-inner"
+                                              class="anticon anticon-up"
                                               role="img"
                                             >
                                               <svg
@@ -934,13 +944,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                           <span
                                             aria-disabled="false"
                                             aria-label="Decrease Value"
-                                            class="ant-input-number-handler ant-input-number-handler-down"
+                                            class="ant-input-number-action ant-input-number-action-down"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="down"
-                                              class="anticon anticon-down ant-input-number-handler-down-inner"
+                                              class="anticon anticon-down"
                                               role="img"
                                             >
                                               <svg
@@ -958,19 +968,6 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                               </svg>
                                             </span>
                                           </span>
-                                        </div>
-                                        <div
-                                          class="ant-input-number-input-wrap"
-                                        >
-                                          <input
-                                            autocomplete="off"
-                                            class="ant-input-number-input"
-                                            id="object3_age"
-                                            placeholder="请输入年龄"
-                                            role="spinbutton"
-                                            step="1"
-                                            value=""
-                                          />
                                         </div>
                                       </div>
                                       <span
@@ -1026,24 +1023,24 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -1055,7 +1052,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -1064,12 +1061,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-radio-group ant-radio-group-outline ms-radio"
+                      class="ant-radio-group ant-radio-group-outline ms-radio css-var-root ant-radio-css-var"
                       id="depended"
+                      role="radiogroup"
                       style="width: 100%;"
                     >
                       <label
-                        class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item"
+                        class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item css-var-root ant-radio-css-var"
                       >
                         <span
                           class="ant-radio-button ant-radio-button-checked"
@@ -1077,33 +1075,33 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                           <input
                             checked=""
                             class="ant-radio-button-input"
+                            name="depended"
                             type="radio"
                             value="show"
                           />
-                          <span
-                            class="ant-radio-button-inner"
-                          />
                         </span>
-                        <span>
+                        <span
+                          class="ant-radio-button-label"
+                        >
                           显示
                         </span>
                       </label>
                       <label
-                        class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item"
+                        class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-root ant-radio-css-var"
                       >
                         <span
                           class="ant-radio-button"
                         >
                           <input
                             class="ant-radio-button-input"
+                            name="depended"
                             type="radio"
                             value="hidden"
                           />
-                          <span
-                            class="ant-radio-button-inner"
-                          />
                         </span>
-                        <span>
+                        <span
+                          class="ant-radio-button-label"
+                        >
                           隐藏
                         </span>
                       </label>
@@ -1115,22 +1113,23 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="9"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -1141,6 +1140,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -1162,7 +1162,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -1171,7 +1171,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           分组
                         </h3>
@@ -1180,30 +1180,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -1215,7 +1216,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -1224,7 +1225,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -1237,10 +1238,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -1262,7 +1263,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -1272,17 +1273,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -1294,7 +1295,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -1303,7 +1304,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -1316,10 +1317,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -1341,7 +1342,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse dep
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -1373,29 +1374,30 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="7"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -1406,6 +1408,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -1427,7 +1430,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -1436,7 +1439,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           内容缩进 - indent
                         </h3>
@@ -1445,26 +1448,27 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                         >
                           <div
-                            class="ant-row ant-form-item-row"
+                            class="ant-row ant-form-item-row css-var-root"
                           >
                             <div
-                              class="ant-col ant-form-item-label ant-form-item-label-left"
+                              class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                               style="flex: 0 0 80px;"
                             >
                               <label
@@ -1475,7 +1479,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                               </label>
                             </div>
                             <div
-                              class="ant-col ant-form-item-control"
+                              class="ant-col ant-form-item-control css-var-root"
                             >
                               <div
                                 class="ant-form-item-control-input"
@@ -1484,16 +1488,16 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-col ant-col-24"
+                                    class="ant-col ant-col-24 css-var-root"
                                   >
                                     <div
-                                      class="ant-form-item"
+                                      class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                     >
                                       <div
-                                        class="ant-row ant-form-item-row"
+                                        class="ant-row ant-form-item-row css-var-root"
                                       >
                                         <div
-                                          class="ant-col ant-form-item-label ant-form-item-label-left"
+                                          class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                         >
                                           <label
                                             class="ant-form-item-no-colon"
@@ -1504,7 +1508,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                           </label>
                                         </div>
                                         <div
-                                          class="ant-col ant-form-item-control"
+                                          class="ant-col ant-form-item-control css-var-root"
                                         >
                                           <div
                                             class="ant-form-item-control-input"
@@ -1513,7 +1517,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                               class="ant-form-item-control-input-content"
                                             >
                                               <span
-                                                class="ant-input-affix-wrapper"
+                                                class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                                 style="width: 100%;"
                                               >
                                                 <input
@@ -1526,10 +1530,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                 <span
                                                   class="ant-input-suffix"
                                                 >
-                                                  <span
+                                                  <button
+                                                    aria-label="Clear"
                                                     class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                                    role="button"
-                                                    tabindex="-1"
+                                                    type="button"
                                                   >
                                                     <span
                                                       aria-label="close-circle"
@@ -1551,7 +1555,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                         />
                                                       </svg>
                                                     </span>
-                                                  </span>
+                                                  </button>
                                                 </span>
                                               </span>
                                             </div>
@@ -1561,16 +1565,16 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                     </div>
                                   </div>
                                   <div
-                                    class="ant-col ant-col-24"
+                                    class="ant-col ant-col-24 css-var-root"
                                   >
                                     <div
-                                      class="ant-form-item"
+                                      class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                     >
                                       <div
-                                        class="ant-row ant-form-item-row"
+                                        class="ant-row ant-form-item-row css-var-root"
                                       >
                                         <div
-                                          class="ant-col ant-form-item-label ant-form-item-label-left"
+                                          class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                         >
                                           <label
                                             class="ant-form-item-no-colon"
@@ -1581,7 +1585,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                           </label>
                                         </div>
                                         <div
-                                          class="ant-col ant-form-item-control"
+                                          class="ant-col ant-form-item-control css-var-root"
                                         >
                                           <div
                                             class="ant-form-item-control-input"
@@ -1590,7 +1594,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                               class="ant-form-item-control-input-content"
                                             >
                                               <span
-                                                class="ant-input-affix-wrapper"
+                                                class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                                 style="width: 100%;"
                                               >
                                                 <input
@@ -1603,10 +1607,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                 <span
                                                   class="ant-input-suffix"
                                                 >
-                                                  <span
+                                                  <button
+                                                    aria-label="Clear"
                                                     class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                                    role="button"
-                                                    tabindex="-1"
+                                                    type="button"
                                                   >
                                                     <span
                                                       aria-label="close-circle"
@@ -1628,7 +1632,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                         />
                                                       </svg>
                                                     </span>
-                                                  </span>
+                                                  </button>
                                                 </span>
                                               </span>
                                             </div>
@@ -1651,17 +1655,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -1672,7 +1676,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -1681,18 +1685,19 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                     class="ant-form-item-control-input-content"
                   >
                     <div
-                      class="ant-row ms-collapse"
+                      class="ant-row ms-collapse css-var-root"
                       id="8"
                       style="width: 100%;"
                     >
                       <div
-                        class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+                        class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
                         style="width: 100%;"
                       >
                         <div
                           class="ant-collapse-item ant-collapse-item-active"
                         >
                           <div
+                            aria-controls="test-id"
                             aria-disabled="false"
                             aria-expanded="true"
                             class="ant-collapse-header"
@@ -1703,6 +1708,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                               class="ant-collapse-expand-icon"
                             >
                               <span
+                                aria-hidden="true"
                                 aria-label="right"
                                 class="anticon anticon-right ant-collapse-arrow"
                                 role="img"
@@ -1724,7 +1730,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                               </span>
                             </div>
                             <span
-                              class="ant-collapse-header-text"
+                              class="ant-collapse-title"
                             >
                               <div
                                 class="ms-title-container ms-collapse-title"
@@ -1733,7 +1739,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                   class="ms-title"
                                 >
                                   <h3
-                                    class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                                    class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                                   >
                                     整体缩进 - indentAll
                                   </h3>
@@ -1742,30 +1748,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                             </span>
                           </div>
                           <div
-                            class="ant-collapse-content ant-collapse-content-active"
+                            class="ant-collapse-panel ant-collapse-panel-active"
+                            id="test-id"
                           >
                             <div
-                              class="ant-collapse-content-box"
+                              class="ant-collapse-body"
                             >
                               <div
                                 class="ms-collapse-content"
                               >
                                 <div
-                                  class="ant-row"
-                                  style="margin-left: -16px; margin-right: -16px;"
+                                  class="ant-row css-var-root"
+                                  style="margin-inline: -16px;"
                                 >
                                   <div
-                                    class="ant-col ant-col-24"
-                                    style="padding-left: 16px; padding-right: 16px;"
+                                    class="ant-col ant-col-24 css-var-root"
+                                    style="padding-inline: 16px;"
                                   >
                                     <div
-                                      class="ant-form-item"
+                                      class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                     >
                                       <div
-                                        class="ant-row ant-form-item-row"
+                                        class="ant-row ant-form-item-row css-var-root"
                                       >
                                         <div
-                                          class="ant-col ant-form-item-label ant-form-item-label-left"
+                                          class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                         >
                                           <label
                                             class="ant-form-item-no-colon"
@@ -1776,7 +1783,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                           </label>
                                         </div>
                                         <div
-                                          class="ant-col ant-form-item-control"
+                                          class="ant-col ant-form-item-control css-var-root"
                                         >
                                           <div
                                             class="ant-form-item-control-input"
@@ -1785,7 +1792,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                               class="ant-form-item-control-input-content"
                                             >
                                               <span
-                                                class="ant-input-affix-wrapper"
+                                                class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                                 style="width: 100%;"
                                               >
                                                 <input
@@ -1798,10 +1805,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                 <span
                                                   class="ant-input-suffix"
                                                 >
-                                                  <span
+                                                  <button
+                                                    aria-label="Clear"
                                                     class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                                    role="button"
-                                                    tabindex="-1"
+                                                    type="button"
                                                   >
                                                     <span
                                                       aria-label="close-circle"
@@ -1823,7 +1830,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                         />
                                                       </svg>
                                                     </span>
-                                                  </span>
+                                                  </button>
                                                 </span>
                                               </span>
                                             </div>
@@ -1833,17 +1840,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                     </div>
                                   </div>
                                   <div
-                                    class="ant-col ant-col-24"
-                                    style="padding-left: 16px; padding-right: 16px;"
+                                    class="ant-col ant-col-24 css-var-root"
+                                    style="padding-inline: 16px;"
                                   >
                                     <div
-                                      class="ant-form-item"
+                                      class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                                     >
                                       <div
-                                        class="ant-row ant-form-item-row"
+                                        class="ant-row ant-form-item-row css-var-root"
                                       >
                                         <div
-                                          class="ant-col ant-form-item-label ant-form-item-label-left"
+                                          class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                         >
                                           <label
                                             class="ant-form-item-no-colon"
@@ -1854,7 +1861,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                           </label>
                                         </div>
                                         <div
-                                          class="ant-col ant-form-item-control"
+                                          class="ant-col ant-form-item-control css-var-root"
                                         >
                                           <div
                                             class="ant-form-item-control-input"
@@ -1863,7 +1870,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                               class="ant-form-item-control-input-content"
                                             >
                                               <span
-                                                class="ant-input-affix-wrapper"
+                                                class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                                 style="width: 100%;"
                                               >
                                                 <input
@@ -1876,10 +1883,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                 <span
                                                   class="ant-input-suffix"
                                                 >
-                                                  <span
+                                                  <button
+                                                    aria-label="Clear"
                                                     class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                                    role="button"
-                                                    tabindex="-1"
+                                                    type="button"
                                                   >
                                                     <span
                                                       aria-label="close-circle"
@@ -1901,7 +1908,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse ind
                                                         />
                                                       </svg>
                                                     </span>
-                                                  </span>
+                                                  </button>
                                                 </span>
                                               </span>
                                             </div>
@@ -1938,29 +1945,30 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-12"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-12 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="6"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -1971,6 +1979,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -1992,7 +2001,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -2001,7 +2010,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           未声明 dataIndex
                         </h3>
@@ -2010,30 +2019,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -2045,7 +2055,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -2054,7 +2064,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -2067,10 +2077,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -2092,7 +2102,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -2102,17 +2112,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -2124,7 +2134,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -2157,22 +2167,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
+                                        <input
+                                          autocomplete="off"
+                                          class="ant-input-number-input"
+                                          id="age"
+                                          placeholder="请输入年龄"
+                                          role="spinbutton"
+                                          step="1"
+                                          value=""
+                                        />
                                         <div
-                                          class="ant-input-number-handler-wrap"
+                                          class="ant-input-number-actions"
                                         >
                                           <span
                                             aria-disabled="false"
                                             aria-label="Increase Value"
-                                            class="ant-input-number-handler ant-input-number-handler-up"
+                                            class="ant-input-number-action ant-input-number-action-up"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="up"
-                                              class="anticon anticon-up ant-input-number-handler-up-inner"
+                                              class="anticon anticon-up"
                                               role="img"
                                             >
                                               <svg
@@ -2193,13 +2212,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                           <span
                                             aria-disabled="false"
                                             aria-label="Decrease Value"
-                                            class="ant-input-number-handler ant-input-number-handler-down"
+                                            class="ant-input-number-action ant-input-number-action-down"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="down"
-                                              class="anticon anticon-down ant-input-number-handler-down-inner"
+                                              class="anticon anticon-down"
                                               role="img"
                                             >
                                               <svg
@@ -2217,19 +2236,6 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                               </svg>
                                             </span>
                                           </span>
-                                        </div>
-                                        <div
-                                          class="ant-input-number-input-wrap"
-                                        >
-                                          <input
-                                            autocomplete="off"
-                                            class="ant-input-number-input"
-                                            id="age"
-                                            placeholder="请输入年龄"
-                                            role="spinbutton"
-                                            step="1"
-                                            value=""
-                                          />
                                         </div>
                                       </div>
                                       <span
@@ -2271,22 +2277,23 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
           </div>
         </div>
         <div
-          class="ant-col ant-col-12"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-12 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="user"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -2297,6 +2304,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -2318,7 +2326,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -2327,7 +2335,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           声明 dataIndex=user
                         </h3>
@@ -2336,30 +2344,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -2371,7 +2380,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -2380,7 +2389,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -2393,10 +2402,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -2418,7 +2427,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -2428,17 +2437,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -2450,7 +2459,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -2483,22 +2492,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                         </svg>
                                       </span>
                                       <div
-                                        class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                        class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ms-digit-input ant-input-number-borderless ant-input-number-in-form-item"
                                         style="width: 100%;"
                                       >
+                                        <input
+                                          autocomplete="off"
+                                          class="ant-input-number-input"
+                                          id="user_age"
+                                          placeholder="请输入年龄"
+                                          role="spinbutton"
+                                          step="1"
+                                          value=""
+                                        />
                                         <div
-                                          class="ant-input-number-handler-wrap"
+                                          class="ant-input-number-actions"
                                         >
                                           <span
                                             aria-disabled="false"
                                             aria-label="Increase Value"
-                                            class="ant-input-number-handler ant-input-number-handler-up"
+                                            class="ant-input-number-action ant-input-number-action-up"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="up"
-                                              class="anticon anticon-up ant-input-number-handler-up-inner"
+                                              class="anticon anticon-up"
                                               role="img"
                                             >
                                               <svg
@@ -2519,13 +2537,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                           <span
                                             aria-disabled="false"
                                             aria-label="Decrease Value"
-                                            class="ant-input-number-handler ant-input-number-handler-down"
+                                            class="ant-input-number-action ant-input-number-action-down"
                                             role="button"
                                             unselectable="on"
                                           >
                                             <span
                                               aria-label="down"
-                                              class="anticon anticon-down ant-input-number-handler-down-inner"
+                                              class="anticon anticon-down"
                                               role="img"
                                             >
                                               <svg
@@ -2543,19 +2561,6 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                               </svg>
                                             </span>
                                           </span>
-                                        </div>
-                                        <div
-                                          class="ant-input-number-input-wrap"
-                                        >
-                                          <input
-                                            autocomplete="off"
-                                            class="ant-input-number-input"
-                                            id="user_age"
-                                            placeholder="请输入年龄"
-                                            role="spinbutton"
-                                            step="1"
-                                            value=""
-                                          />
                                         </div>
                                       </div>
                                       <span
@@ -2597,17 +2602,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
           >
             <div
-              class="ant-row ant-form-item-row"
+              class="ant-row ant-form-item-row css-var-root"
             >
               <div
-                class="ant-col ant-form-item-label ant-form-item-label-left"
+                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                 style="flex: 0 0 80px;"
               >
                 <label
@@ -2619,7 +2624,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                 </label>
               </div>
               <div
-                class="ant-col ant-form-item-control"
+                class="ant-col ant-form-item-control css-var-root"
               >
                 <div
                   class="ant-form-item-control-input"
@@ -2653,29 +2658,30 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="2"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -2686,6 +2692,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -2707,7 +2714,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -2716,7 +2723,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
                         >
                           标题 - common
                         </h3>
@@ -2725,30 +2732,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -2760,7 +2768,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -2769,7 +2777,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -2782,10 +2790,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -2807,7 +2815,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -2825,22 +2833,23 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="3"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -2851,6 +2860,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -2872,7 +2882,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -2881,7 +2891,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           标题 - gradient
                         </h3>
@@ -2890,30 +2900,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -2925,7 +2936,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -2934,7 +2945,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -2947,10 +2958,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -2972,7 +2983,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -2990,22 +3001,23 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="4"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -3016,6 +3028,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -3037,7 +3050,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -3046,7 +3059,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle css-var-root"
                         >
                           标题 - flag
                         </h3>
@@ -3055,30 +3068,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -3090,7 +3104,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -3099,7 +3113,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -3112,10 +3126,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -3137,7 +3151,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -3155,22 +3169,23 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
           </div>
         </div>
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="5"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active block-panel"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -3181,6 +3196,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -3202,7 +3218,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-title-block ms-collapse-title"
@@ -3211,7 +3227,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle css-var-root"
                         >
                           标题 - block
                         </h3>
@@ -3220,30 +3236,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -3255,7 +3272,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -3264,7 +3281,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -3277,10 +3294,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -3302,7 +3319,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse tit
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -3334,29 +3351,30 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
     class=""
   >
     <form
-      class="ant-form ant-form-horizontal"
+      class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
     >
       <div
-        class="ant-row"
-        style="margin-left: -16px; margin-right: -16px;"
+        class="ant-row css-var-root"
+        style="margin-inline: -16px;"
       >
         <div
-          class="ant-col ant-col-24"
-          style="padding-left: 16px; padding-right: 16px;"
+          class="ant-col ant-col-24 css-var-root"
+          style="padding-inline: 16px;"
         >
           <div
-            class="ant-row ms-collapse"
+            class="ant-row ms-collapse css-var-root"
             id="1"
             style="width: 100%;"
           >
             <div
-              class="ant-collapse ant-collapse-icon-position-start ant-collapse-ghost"
+              class="ant-collapse ant-collapse-icon-placement-start ant-collapse-ghost css-var-root"
               style="width: 100%;"
             >
               <div
                 class="ant-collapse-item ant-collapse-item-active"
               >
                 <div
+                  aria-controls="test-id"
                   aria-disabled="false"
                   aria-expanded="true"
                   class="ant-collapse-header"
@@ -3367,6 +3385,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                     class="ant-collapse-expand-icon"
                   >
                     <span
+                      aria-hidden="true"
                       aria-label="right"
                       class="anticon anticon-right ant-collapse-arrow"
                       role="img"
@@ -3388,7 +3407,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                     </span>
                   </div>
                   <span
-                    class="ant-collapse-header-text"
+                    class="ant-collapse-title"
                   >
                     <div
                       class="ms-title-container ms-collapse-title"
@@ -3397,7 +3416,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                         class="ms-title"
                       >
                         <h3
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle css-var-root"
                         >
                           标题功能
                         </h3>
@@ -3433,14 +3452,13 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                         class="ms-title-extra"
                       >
                         <div
-                          class="ant-space ant-space-horizontal ant-space-align-center ms-actions"
+                          class="ant-space ant-space-horizontal ant-space-align-center ms-actions css-var-root"
                         >
                           <div
                             class="ant-space-item"
-                            style="margin-right: 0px;"
                           >
                             <button
-                              class="ant-btn ant-btn-link ant-btn-sm ant-btn-block"
+                              class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block"
                               label="刷新"
                               style="padding: 0px; text-align: left;"
                               type="button"
@@ -3451,11 +3469,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                             </button>
                           </div>
                           <span
-                            class="ant-space-item-split"
-                            style="margin-right: 0px;"
+                            class="ant-space-item-separator"
                           >
                             <div
-                              class="ant-divider ant-divider-vertical"
+                              class="ant-divider css-var-root ant-divider-vertical ant-divider-rail"
                               role="separator"
                             />
                           </span>
@@ -3463,7 +3480,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                             class="ant-space-item"
                           >
                             <button
-                              class="ant-btn ant-btn-link ant-btn-sm ant-btn-block"
+                              class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block"
                               label="删除"
                               style="padding: 0px; text-align: left;"
                               type="button"
@@ -3479,30 +3496,31 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                   </span>
                 </div>
                 <div
-                  class="ant-collapse-content ant-collapse-content-active"
+                  class="ant-collapse-panel ant-collapse-panel-active"
+                  id="test-id"
                 >
                   <div
-                    class="ant-collapse-content-box"
+                    class="ant-collapse-body"
                   >
                     <div
                       class="ms-collapse-content"
                     >
                       <div
-                        class="ant-row"
-                        style="margin-left: -16px; margin-right: -16px;"
+                        class="ant-row css-var-root"
+                        style="margin-inline: -16px;"
                       >
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -3514,7 +3532,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -3523,7 +3541,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -3536,10 +3554,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -3561,7 +3579,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>
@@ -3571,17 +3589,17 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                           </div>
                         </div>
                         <div
-                          class="ant-col ant-col-24"
-                          style="padding-left: 16px; padding-right: 16px;"
+                          class="ant-col ant-col-24 css-var-root"
+                          style="padding-inline: 16px;"
                         >
                           <div
-                            class="ant-form-item"
+                            class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
                           >
                             <div
-                              class="ant-row ant-form-item-row"
+                              class="ant-row ant-form-item-row css-var-root"
                             >
                               <div
-                                class="ant-col ant-form-item-label ant-form-item-label-left"
+                                class="ant-col ant-form-item-label ant-form-item-label-start ant-form-item-label-left css-var-root"
                                 style="flex: 0 0 80px;"
                               >
                                 <label
@@ -3593,7 +3611,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                 </label>
                               </div>
                               <div
-                                class="ant-col ant-form-item-control"
+                                class="ant-col ant-form-item-control css-var-root"
                               >
                                 <div
                                   class="ant-form-item-control-input"
@@ -3602,7 +3620,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ant-input-affix-wrapper"
+                                      class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
                                       style="width: 100%;"
                                     >
                                       <input
@@ -3615,10 +3633,10 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                       <span
                                         class="ant-input-suffix"
                                       >
-                                        <span
+                                        <button
+                                          aria-label="Clear"
                                           class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                          role="button"
-                                          tabindex="-1"
+                                          type="button"
                                         >
                                           <span
                                             aria-label="close-circle"
@@ -3640,7 +3658,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse too
                                               />
                                             </svg>
                                           </span>
-                                        </span>
+                                        </button>
                                       </span>
                                     </span>
                                   </div>

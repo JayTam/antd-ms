@@ -5,7 +5,8 @@
  */
 
 import type { MsFormColumns } from '@jaytam/antd-ms';
-import { MsForm, MsRequest, MsResourceTags } from '@jaytam/antd-ms';
+import { MsForm, MsResourceTags } from '@jaytam/antd-ms';
+import { MsRequest } from '@jaytam/request-ms';
 
 const request = new MsRequest({});
 

@@ -1,5 +1,5 @@
 import type { MsFormColumns, MsTableColumns } from '@jaytam/antd-ms';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 import { flatMapDeep, get, isArray, isFunction, isNil, isString } from 'lodash-es';
 import { DATE_VALUE_TYPES, LIST_VALUE_TYPES, OBJECT_VALUE_TYPES } from '../constants';
 

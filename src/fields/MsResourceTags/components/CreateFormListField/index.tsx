@@ -284,7 +284,7 @@ function CreateFormListField(props: CreateFormListFieldProps) {
                                   return Promise.resolve();
                                 },
                               },
-                              tagContentRuleObject,
+                              tagContentRuleObject as any,
                             ]}
                           >
                             <Input placeholder={currentLocale.labelKeyPlaceholder} />
@@ -306,7 +306,7 @@ function CreateFormListField(props: CreateFormListFieldProps) {
                                   length: 128,
                                 }),
                               },
-                              tagContentRuleObject,
+                              tagContentRuleObject as any,
                             ]}
                           >
                             <Input placeholder={currentLocale.labelValuePlaceholder} />

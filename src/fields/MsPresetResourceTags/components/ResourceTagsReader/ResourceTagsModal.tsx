@@ -116,7 +116,7 @@ const ResourceTagsModal = MsModal.create((props: ResourceTagsModalProps) => {
                               return Promise.resolve();
                             },
                           }),
-                          tagContentRuleObject,
+                          tagContentRuleObject as any,
                         ],
                       },
                     },
@@ -134,7 +134,7 @@ const ResourceTagsModal = MsModal.create((props: ResourceTagsModalProps) => {
                             max: 128,
                             message: replaceMessage(currentLocale.labelValueMax, { length: 128 }),
                           },
-                          tagContentRuleObject,
+                          tagContentRuleObject as any,
                         ],
                       },
                     },

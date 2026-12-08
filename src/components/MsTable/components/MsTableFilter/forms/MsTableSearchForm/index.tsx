@@ -14,7 +14,7 @@ const MsTableSearchForm = <P, R, D>(props: MsTableSearchFormProps<P, R, D>) => {
 
   useMount(() => {
     if (mountInitialValues) {
-      form.setFieldsValue(mountInitialValues);
+      form.setFieldsValue(mountInitialValues as any);
     }
   });
 

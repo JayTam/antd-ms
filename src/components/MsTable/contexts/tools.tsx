@@ -6,8 +6,8 @@ type MsToolsContextType = {
     onReload: () => void;
   };
   size: {
-    size: 'small' | 'middle' | 'large';
-    setSize: React.Dispatch<React.SetStateAction<'small' | 'middle' | 'large'>>;
+    size: 'small' | 'middle' | 'medium' | 'large';
+    setSize: React.Dispatch<React.SetStateAction<'small' | 'middle' | 'medium' | 'large'>>;
   };
   fullScreen: {
     isFullscreen: boolean;

@@ -1,5 +1,5 @@
 import { Input } from 'antd';
-import { forwardRef } from 'react';
+import { forwardRef, type ReactNode } from 'react';
 import useModeRender from '../../hooks/useModeRender';
 import ClickEditWrap from '../components/ClickEditWrap';
 import enhanceField from '../enhanceField';
@@ -10,7 +10,7 @@ const MsText = forwardRef((props: MsTextProps, ref: MsTextRef) => {
 
   const editDom = <Input ref={ref} allowClear {...fieldProps} />;
 
-  const readDom = fieldProps?.value;
+  const readDom = fieldProps?.value as ReactNode;
 
   const clickEditDom = (
     <ClickEditWrap readDom={readDom} readOnly={fieldProps?.readOnly}>

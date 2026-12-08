@@ -7,6 +7,7 @@ type MsResizableTableProps = Omit<TableProps<any>, 'columns'> &
   Pick<MsTableProps, 'columns' | 'columnsResizable'>;
 
 const MsResizableTable = forwardRef(
+  // antd5 Table ref is rc-table Reference; keep outer API as HTMLDivElement for callers
   (props: MsResizableTableProps, ref: React.Ref<HTMLDivElement>) => {
     const { components = {}, columns = [], columnsResizable, ...restProps } = props;
 
@@ -17,7 +18,7 @@ const MsResizableTable = forwardRef(
 
     return (
       <Table
-        ref={ref}
+        ref={ref as any}
         {...restProps}
         columns={resizableColumns}
         components={{

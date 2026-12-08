@@ -74,26 +74,38 @@ describe('MsTable 表格选择', () => {
 
   test('选择生效', async () => {
     await setup({ request });
-    // 全选
+    // antd5: 用表头全选；tbody span.ant-checkbox 点击不再可靠
     act(() => {
-      const checkboxList = document.querySelectorAll('.ant-table-tbody span.ant-checkbox');
-      for (const checkbox of Array.from(checkboxList)) {
-        fireEvent.click(checkbox);
+      const selectAll = document.querySelector(
+        '.ant-table-thead .ant-checkbox-input',
+      ) as HTMLInputElement | null;
+      if (selectAll) {
+        fireEvent.click(selectAll);
+      } else {
+        document
+          .querySelectorAll('.ant-table-tbody .ant-checkbox-input')
+          .forEach((el) => fireEvent.click(el));
       }
     });
-    expect(screen.queryByText('选中 3 项')).toBeInTheDocument();
+    expect(screen.getByText(/选中\s*3\s*项/)).toBeInTheDocument();
   });
 
   test('选中之后，切换到下一页，选中状态应该保持', async () => {
     await setup({ request });
-    // 全选
+    // antd5: 用表头全选；tbody span.ant-checkbox 点击不再可靠
     act(() => {
-      const checkboxList = document.querySelectorAll('.ant-table-tbody span.ant-checkbox');
-      for (const checkbox of Array.from(checkboxList)) {
-        fireEvent.click(checkbox);
+      const selectAll = document.querySelector(
+        '.ant-table-thead .ant-checkbox-input',
+      ) as HTMLInputElement | null;
+      if (selectAll) {
+        fireEvent.click(selectAll);
+      } else {
+        document
+          .querySelectorAll('.ant-table-tbody .ant-checkbox-input')
+          .forEach((el) => fireEvent.click(el));
       }
     });
-    expect(screen.queryByText('选中 3 项')).toBeInTheDocument();
+    expect(screen.getByText(/选中\s*3\s*项/)).toBeInTheDocument();
 
     await act(async () => {
       fireEvent.click(screen.getByRole('img', { name: 'right' }));

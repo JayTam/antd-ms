@@ -2,7 +2,7 @@ import type { ButtonProps, FormListFieldData, FormListOperation } from 'antd';
 import type { ReactNode, Ref } from 'react';
 import type { MsFieldBaseProps } from '../../components/MsField/types';
 import type { TabsWrapperProps } from './components/TabsCompose';
-import type { FormInstance } from 'antd/es/form';
+import type { FormInstance } from 'antd';
 import type { FormListProps } from '../MsFormList/types';
 
 export type FormListOperationAction = {

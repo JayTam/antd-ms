@@ -1,5 +1,5 @@
 import type { PaginationProps } from 'antd';
-import type { NamePath } from 'antd/es/form/interface';
+import type { NamePath } from 'rc-field-form/lib/interface';
 
 export type MsTableCursorPaginationProps<D> = Omit<PaginationProps, 'onChange'> & {
   pageStart?: string;

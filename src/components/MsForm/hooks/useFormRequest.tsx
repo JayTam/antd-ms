@@ -76,7 +76,7 @@ function useFormRequest<P, R, D>(props: MsBaseFormProps<P, R, D>) {
     if (valuesNormal) {
       form?.setFieldsValue(dataSource as any);
     } else {
-      form?.setFieldsValue(parseFormValues(dataSource as any, columns));
+      form?.setFieldsValue(parseFormValues(dataSource as any, columns) as any);
     }
   }, [dataSource]);
 

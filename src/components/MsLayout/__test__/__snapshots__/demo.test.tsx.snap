@@ -24,7 +24,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
           class="ms-menu"
         >
           <ul
-            class="ant-menu ant-menu-root ant-menu-inline ant-menu-light"
+            class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
             data-menu-list="true"
             role="menu"
             style="border-right: 0;"
@@ -33,7 +33,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
             <li
               class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
               data-is-child-page="false"
-              data-menu-id="rc-menu-uuid-test-/components/ms-layout"
+              data-menu-id="rc-menu-uuid-test-id-/components/ms-layout"
               role="menuitem"
               style="padding-left: 12px;"
               tabindex="-1"
@@ -47,7 +47,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
             <li
               class="ant-menu-item ant-menu-item-only-child"
               data-is-child-page="false"
-              data-menu-id="rc-menu-uuid-test-/monitor"
+              data-menu-id="rc-menu-uuid-test-id-/monitor"
               role="menuitem"
               style="padding-left: 12px;"
               tabindex="-1"
@@ -97,10 +97,12 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
         class="ms-breadcrumb"
       >
         <nav
-          class="ant-breadcrumb"
+          class="ant-breadcrumb css-var-root"
         >
           <ol>
-            <li>
+            <li
+              class="ant-breadcrumb-item"
+            >
               <span
                 class="ant-breadcrumb-link"
               >
@@ -127,11 +129,6 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
                   </svg>
                 </a>
               </span>
-              <span
-                class="ant-breadcrumb-separator"
-              >
-                /
-              </span>
             </li>
           </ol>
         </nav>
@@ -143,7 +140,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
           class="ms-content"
         >
           <div
-            class="ant-card ant-card-bordered"
+            class="ant-card ant-card-bordered css-var-root"
           >
             <div
               class="ant-card-body"
@@ -153,7 +150,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
                 class="ms-page"
               >
                 <button
-                  class="ant-btn ant-btn-primary ant-btn-dangerous"
+                  class="ant-btn css-var-root ant-btn-primary ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-solid"
                   style="margin-bottom: 10px;"
                   type="button"
                 >
@@ -174,7 +171,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
                         class="ms-title"
                       >
                         <div
-                          class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                          class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                         >
                           <span
                             class="ant-skeleton-input"
@@ -183,7 +180,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
                         </div>
                       </div>
                       <div
-                        class="ant-skeleton ant-skeleton-element ant-skeleton-active"
+                        class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
                       >
                         <span
                           class="ant-skeleton-input"
@@ -192,10 +189,10 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout error.tsx 1`] = `
                       </div>
                     </div>
                     <div
-                      class="ant-skeleton ant-skeleton-active"
+                      class="ant-skeleton ant-skeleton-active css-var-root"
                     >
                       <div
-                        class="ant-skeleton-content"
+                        class="ant-skeleton-section"
                       >
                         <h3
                           class="ant-skeleton-title"
@@ -251,7 +248,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
             class="ms-menu"
           >
             <ul
-              class="ant-menu ant-menu-root ant-menu-inline ant-menu-light"
+              class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
               data-menu-list="true"
               role="menu"
               style="border-right: 0;"
@@ -260,7 +257,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
               <li
                 class="ant-menu-item ant-menu-item-only-child"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/~demos"
+                data-menu-id="rc-menu-uuid-test-id-/~demos"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -274,7 +271,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
               <li
                 class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/~demos/mslayout-demo-roles"
+                data-menu-id="rc-menu-uuid-test-id-/~demos/mslayout-demo-roles"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -288,7 +285,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
               <li
                 class="ant-menu-item ant-menu-item-only-child"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/~demos/mslayout-demo-roles22"
+                data-menu-id="rc-menu-uuid-test-id-/~demos/mslayout-demo-roles22"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -305,11 +302,11 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
                 role="none"
               >
                 <div
-                  aria-controls="rc-menu-uuid-test-/~demos/mslayout-demo-nat-popup"
+                  aria-controls="rc-menu-uuid-test-id-/~demos/mslayout-demo-nat-popup"
                   aria-expanded="false"
                   aria-haspopup="true"
                   class="ant-menu-submenu-title"
-                  data-menu-id="rc-menu-uuid-test-/~demos/mslayout-demo-nat"
+                  data-menu-id="rc-menu-uuid-test-id-/~demos/mslayout-demo-nat"
                   role="menuitem"
                   style="padding-left: 12px;"
                   tabindex="-1"
@@ -343,7 +340,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
                   <li
                     class="ant-menu-item ant-menu-item-only-child"
                     data-is-child-page="false"
-                    data-menu-id="rc-menu-uuid-test-/~demos2/mslayout-demo-roles"
+                    data-menu-id="rc-menu-uuid-test-id-/~demos2/mslayout-demo-roles"
                     role="menuitem"
                     style="padding-left: 12px;"
                     tabindex="-1"
@@ -375,7 +372,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
                   <li
                     class="ant-menu-item ant-menu-item-only-child"
                     data-is-child-page="false"
-                    data-menu-id="rc-menu-uuid-test-/~demos2/vpn"
+                    data-menu-id="rc-menu-uuid-test-id-/~demos2/vpn"
                     role="menuitem"
                     style="padding-left: 12px;"
                     tabindex="-1"
@@ -389,7 +386,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
                   <li
                     class="ant-menu-item ant-menu-item-only-child"
                     data-is-child-page="false"
-                    data-menu-id="rc-menu-uuid-test-/~demos2/dc"
+                    data-menu-id="rc-menu-uuid-test-id-/~demos2/dc"
                     role="menuitem"
                     style="padding-left: 12px;"
                     tabindex="-1"
@@ -441,10 +438,12 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
           class="ms-breadcrumb"
         >
           <nav
-            class="ant-breadcrumb"
+            class="ant-breadcrumb css-var-root"
           >
             <ol>
-              <li>
+              <li
+                class="ant-breadcrumb-item"
+              >
                 <span
                   class="ant-breadcrumb-link"
                 >
@@ -471,11 +470,6 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
                     </svg>
                   </a>
                 </span>
-                <span
-                  class="ant-breadcrumb-separator"
-                >
-                  /
-                </span>
               </li>
             </ol>
           </nav>
@@ -487,7 +481,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout group.tsx 1`] = `
             class="ms-content"
           >
             <div
-              class="ant-card ant-card-bordered"
+              class="ant-card ant-card-bordered css-var-root"
               style="height: 500px;"
             >
               <div
@@ -531,7 +525,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
             class="ms-menu"
           >
             <ul
-              class="ant-menu ant-menu-root ant-menu-inline ant-menu-light"
+              class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
               data-menu-list="true"
               role="menu"
               style="border-right: 0;"
@@ -540,7 +534,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
               <li
                 class="ant-menu-item ant-menu-item-selected"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/file/filesystem"
+                data-menu-id="rc-menu-uuid-test-id-/file/filesystem"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -573,7 +567,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
               <li
                 class="ant-menu-item"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/monitor"
+                data-menu-id="rc-menu-uuid-test-id-/monitor"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -609,11 +603,11 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
                 role="none"
               >
                 <div
-                  aria-controls="rc-menu-uuid-test-/test-popup"
+                  aria-controls="rc-menu-uuid-test-id-/test-popup"
                   aria-expanded="false"
                   aria-haspopup="true"
                   class="ant-menu-submenu-title"
-                  data-menu-id="rc-menu-uuid-test-/test"
+                  data-menu-id="rc-menu-uuid-test-id-/test"
                   role="menuitem"
                   style="padding-left: 12px;"
                   tabindex="-1"
@@ -650,7 +644,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
               <li
                 class="ant-menu-item"
                 data-is-child-page="true"
-                data-menu-id="rc-menu-uuid-test-/file/accessGroup"
+                data-menu-id="rc-menu-uuid-test-id-/file/accessGroup"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -719,10 +713,12 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
           class="ms-breadcrumb"
         >
           <nav
-            class="ant-breadcrumb"
+            class="ant-breadcrumb css-var-root"
           >
             <ol>
-              <li>
+              <li
+                class="ant-breadcrumb-item"
+              >
                 <span
                   class="ant-breadcrumb-link"
                 >
@@ -749,11 +745,6 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
                     </svg>
                   </a>
                 </span>
-                <span
-                  class="ant-breadcrumb-separator"
-                >
-                  /
-                </span>
               </li>
             </ol>
           </nav>
@@ -765,7 +756,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout icon.tsx 1`] = `
             class="ms-content"
           >
             <div
-              class="ant-card ant-card-bordered"
+              class="ant-card ant-card-bordered css-var-root"
               style="height: 500px;"
             >
               <div
@@ -806,7 +797,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
           class="ms-menu"
         >
           <ul
-            class="ant-menu ant-menu-root ant-menu-inline ant-menu-light"
+            class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
             data-menu-list="true"
             role="menu"
             style="border-right: 0;"
@@ -815,7 +806,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
             <li
               class="ant-menu-item ant-menu-item-only-child"
               data-is-child-page="false"
-              data-menu-id="rc-menu-uuid-test-/~demos/mslayout-demo-__demo__"
+              data-menu-id="rc-menu-uuid-test-id-/~demos/mslayout-demo-__demo__"
               role="menuitem"
               style="padding-left: 12px;"
               tabindex="-1"
@@ -829,7 +820,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
             <li
               class="ant-menu-item ant-menu-item-only-child"
               data-is-child-page="false"
-              data-menu-id="rc-menu-uuid-test-/monitor"
+              data-menu-id="rc-menu-uuid-test-id-/monitor"
               link="https://www.baidu.com"
               role="menuitem"
               style="padding-left: 12px;"
@@ -876,11 +867,11 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
               role="none"
             >
               <div
-                aria-controls="rc-menu-uuid-test-/file/accessGroup-popup"
+                aria-controls="rc-menu-uuid-test-id-/file/accessGroup-popup"
                 aria-expanded="false"
                 aria-haspopup="true"
                 class="ant-menu-submenu-title"
-                data-menu-id="rc-menu-uuid-test-/file/accessGroup"
+                data-menu-id="rc-menu-uuid-test-id-/file/accessGroup"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -934,10 +925,12 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
         class="ms-breadcrumb"
       >
         <nav
-          class="ant-breadcrumb"
+          class="ant-breadcrumb css-var-root"
         >
           <ol>
-            <li>
+            <li
+              class="ant-breadcrumb-item"
+            >
               <span
                 class="ant-breadcrumb-link"
               >
@@ -964,11 +957,6 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
                   </svg>
                 </a>
               </span>
-              <span
-                class="ant-breadcrumb-separator"
-              >
-                /
-              </span>
             </li>
           </ol>
         </nav>
@@ -976,48 +964,34 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
           <div>
             支持插槽：
             <div
-              class="ant-select ant-select-sm ant-select-single ant-select-show-arrow"
+              class="ant-select ant-select-sm ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
               style="width: 120px;"
             >
               <div
-                class="ant-select-selector"
+                class="ant-select-content ant-select-content-has-value"
+                title="Lucy"
               >
-                <span
-                  class="ant-select-selection-search"
-                >
-                  <input
-                    aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                    aria-autocomplete="list"
-                    aria-controls="rc_select_TEST_OR_SSR_list"
-                    aria-haspopup="listbox"
-                    aria-owns="rc_select_TEST_OR_SSR_list"
-                    autocomplete="off"
-                    class="ant-select-selection-search-input"
-                    id="rc_select_TEST_OR_SSR"
-                    readonly=""
-                    role="combobox"
-                    style="opacity: 0;"
-                    type="search"
-                    unselectable="on"
-                    value=""
-                  />
-                </span>
-                <span
-                  class="ant-select-selection-item"
-                  title="Lucy"
-                >
-                  Lucy
-                </span>
+                Lucy
+                <input
+                  aria-autocomplete="list"
+                  aria-expanded="false"
+                  aria-haspopup="listbox"
+                  autocomplete="new-password"
+                  class="ant-select-input"
+                  id="test-id"
+                  readonly=""
+                  role="combobox"
+                  type="text"
+                  value=""
+                />
               </div>
-              <span
-                aria-hidden="true"
-                class="ant-select-arrow"
-                style="user-select: none;"
-                unselectable="on"
+              <div
+                class="ant-select-suffix"
               >
                 <span
+                  aria-hidden="true"
                   aria-label="down"
-                  class="anticon anticon-down ant-select-suffix"
+                  class="anticon anticon-down"
                   role="img"
                 >
                   <svg
@@ -1034,7 +1008,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
                     />
                   </svg>
                 </span>
-              </span>
+              </div>
             </div>
           </div>
         </div>
@@ -1046,7 +1020,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout index.tsx 1`] = `
           class="ms-content"
         >
           <div
-            class="ant-card ant-card-bordered"
+            class="ant-card ant-card-bordered css-var-root"
             style="height: 500px;"
           >
             <div
@@ -1087,7 +1061,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
             class="ms-menu"
           >
             <ul
-              class="ant-menu ant-menu-root ant-menu-inline ant-menu-light"
+              class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-root ant-menu-css-var"
               data-menu-list="true"
               role="menu"
               style="border-right: 0;"
@@ -1099,11 +1073,11 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
                 role="none"
               >
                 <div
-                  aria-controls="rc-menu-uuid-test-/~demos-popup"
+                  aria-controls="rc-menu-uuid-test-id-/~demos-popup"
                   aria-expanded="false"
                   aria-haspopup="true"
                   class="ant-menu-submenu-title"
-                  data-menu-id="rc-menu-uuid-test-/~demos"
+                  data-menu-id="rc-menu-uuid-test-id-/~demos"
                   role="menuitem"
                   style="padding-left: 12px;"
                   tabindex="-1"
@@ -1124,11 +1098,11 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
                 role="none"
               >
                 <div
-                  aria-controls="rc-menu-uuid-test-/~demos2-popup"
+                  aria-controls="rc-menu-uuid-test-id-/~demos2-popup"
                   aria-expanded="false"
                   aria-haspopup="true"
                   class="ant-menu-submenu-title"
-                  data-menu-id="rc-menu-uuid-test-/~demos2"
+                  data-menu-id="rc-menu-uuid-test-id-/~demos2"
                   role="menuitem"
                   style="padding-left: 12px;"
                   tabindex="-1"
@@ -1146,7 +1120,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
               <li
                 class="ant-menu-item ant-menu-item-only-child"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/monitor"
+                data-menu-id="rc-menu-uuid-test-id-/monitor"
                 role="menuitem"
                 style="padding-left: 12px;"
                 tabindex="-1"
@@ -1160,7 +1134,7 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
               <li
                 class="ant-menu-item ant-menu-item-only-child"
                 data-is-child-page="false"
-                data-menu-id="rc-menu-uuid-test-/file/accessGroup"
+                data-menu-id="rc-menu-uuid-test-id-/file/accessGroup"
                 link="http://www.baidu.com"
                 role="menuitem"
                 style="padding-left: 12px;"
@@ -1240,10 +1214,12 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
           class="ms-breadcrumb"
         >
           <nav
-            class="ant-breadcrumb"
+            class="ant-breadcrumb css-var-root"
           >
             <ol>
-              <li>
+              <li
+                class="ant-breadcrumb-item"
+              >
                 <span
                   class="ant-breadcrumb-link"
                 >
@@ -1270,11 +1246,6 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
                     </svg>
                   </a>
                 </span>
-                <span
-                  class="ant-breadcrumb-separator"
-                >
-                  /
-                </span>
               </li>
             </ol>
           </nav>
@@ -1286,17 +1257,18 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
             class="ms-content"
           >
             <div
-              class="ant-card ant-card-bordered"
+              class="ant-card ant-card-bordered css-var-root"
               style="height: 500px;"
             >
               <div
                 class="ant-card-body"
               >
                 <div
-                  class="ant-radio-group ant-radio-group-solid"
+                  class="ant-radio-group ant-radio-group-solid css-var-root ant-radio-css-var"
+                  role="radiogroup"
                 >
                   <label
-                    class="ant-radio-button-wrapper ant-radio-button-wrapper-checked"
+                    class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-root ant-radio-css-var"
                   >
                     <span
                       class="ant-radio-button ant-radio-button-checked"
@@ -1304,71 +1276,71 @@ exports[`MsLayout 组件 demo 测试 正确渲染 MsLayout roles.tsx 1`] = `
                       <input
                         checked=""
                         class="ant-radio-button-input"
+                        name="test-id"
                         type="radio"
                         value="admin"
                       />
-                      <span
-                        class="ant-radio-button-inner"
-                      />
                     </span>
-                    <span>
+                    <span
+                      class="ant-radio-button-label"
+                    >
                       我是admin角色
                     </span>
                   </label>
                   <label
-                    class="ant-radio-button-wrapper"
+                    class="ant-radio-button-wrapper css-var-root ant-radio-css-var"
                   >
                     <span
                       class="ant-radio-button"
                     >
                       <input
                         class="ant-radio-button-input"
+                        name="test-id"
                         type="radio"
                         value="user"
                       />
-                      <span
-                        class="ant-radio-button-inner"
-                      />
                     </span>
-                    <span>
+                    <span
+                      class="ant-radio-button-label"
+                    >
                       我是user角色
                     </span>
                   </label>
                   <label
-                    class="ant-radio-button-wrapper"
+                    class="ant-radio-button-wrapper css-var-root ant-radio-css-var"
                   >
                     <span
                       class="ant-radio-button"
                     >
                       <input
                         class="ant-radio-button-input"
+                        name="test-id"
                         type="radio"
                         value="admin2"
                       />
-                      <span
-                        class="ant-radio-button-inner"
-                      />
                     </span>
-                    <span>
+                    <span
+                      class="ant-radio-button-label"
+                    >
                       我是admin2角色
                     </span>
                   </label>
                   <label
-                    class="ant-radio-button-wrapper"
+                    class="ant-radio-button-wrapper css-var-root ant-radio-css-var"
                   >
                     <span
                       class="ant-radio-button"
                     >
                       <input
                         class="ant-radio-button-input"
+                        name="test-id"
                         type="radio"
                         value="admin3"
                       />
-                      <span
-                        class="ant-radio-button-inner"
-                      />
                     </span>
-                    <span>
+                    <span
+                      class="ant-radio-button-label"
+                    >
                       我是admin3角色
                     </span>
                   </label>

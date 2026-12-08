@@ -3,7 +3,7 @@
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal basic.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -16,7 +16,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal basic.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal button.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -29,7 +29,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal button.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal dual.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -42,7 +42,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal dual.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal footer.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -55,14 +55,13 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal footer.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal handler.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -74,7 +73,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal handler.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -89,14 +88,13 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal handler.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal info.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -106,10 +104,9 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal info.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -119,10 +116,9 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal info.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -134,7 +130,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal info.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -149,7 +145,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal info.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal loading.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -162,14 +158,13 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal loading.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal promise.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -181,7 +176,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal promise.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -196,7 +191,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal promise.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal self.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -209,14 +204,13 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal self.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal size.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -226,10 +220,9 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal size.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -239,10 +232,9 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal size.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -254,7 +246,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal size.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -269,7 +261,7 @@ exports[`MsModal 组件 demo 测试 正确渲染 MsModal size.tsx 1`] = `
 exports[`MsModal 组件 demo 测试 正确渲染 MsModal switch.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>

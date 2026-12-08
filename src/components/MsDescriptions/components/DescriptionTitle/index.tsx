@@ -1,6 +1,5 @@
 import { MsTitle } from '@jaytam/antd-ms';
 import { Form } from 'antd';
-import FormItem from 'antd/es/form/FormItem';
 import { isFunction, isNil } from 'lodash-es';
 
 import MsField from '../../../MsField';
@@ -58,9 +57,9 @@ function DescriptionTitle<P, R, D>(props: DescriptionTitleProps<P, R, D>) {
         extra={extraDom}
         ignoreTitleReset
       >
-        <FormItem name={titleColumn?.dataIndex as any} noStyle {...titleColumn.formItemProps}>
+        <Form.Item name={titleColumn?.dataIndex as any} noStyle {...titleColumn.formItemProps}>
           {fieldReadRender ? fieldReadRender : <MsField valueType="text" ellipsis={false} />}
-        </FormItem>
+        </Form.Item>
       </MsTitle>
     );
   }
