@@ -80,7 +80,7 @@ export default () => {
   return (
     <MsPage
       request={request}
-      title={(data) => data?.name}
+      title={(data: any) => data?.name}
       titleStatusColumn={{ dataIndex: 'status', valueEnum: STATUS_ENUM }}
       // 或者自定义渲染方式
       // titleStatus={(data) => {

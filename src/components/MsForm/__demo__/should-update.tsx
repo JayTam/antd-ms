@@ -13,7 +13,7 @@ export default () => {
           title: '存储',
           dataIndex: 'storage',
           valueType: 'digit',
-          shouldUpdate: (prev, next) => prev.storage !== next.storage,
+          shouldUpdate: (prev: any, next: any) => prev.storage !== next.storage,
           fieldProps: (form) => ({
             suffixRender: (form.getFieldValue('storage') ?? 0) + 'GB',
           }),

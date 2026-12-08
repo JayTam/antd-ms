@@ -19,7 +19,7 @@ function PopoverForm<P, R, D>(props: PopoverFormProps<P, R, D>) {
     ...formProps
   } = props;
 
-  const popoverRef = useRef<HTMLDivElement | null>(null);
+  const popoverRef = useRef<HTMLButtonElement | null>(null);
   const { globalLocale } = useLocale();
 
   const [clickOpen, setClickOpen] = useState(false);

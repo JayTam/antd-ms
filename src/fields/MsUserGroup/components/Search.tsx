@@ -64,8 +64,9 @@ const Search: React.FC<UserGroupProps> = (props) => {
   };
 
   // 下拉改变
-  const selectChange = (e: any, option: DataType) => {
-    updateSearch({ ...option, searchValue: undefined });
+  const selectChange = (e: any, option?: DataType | DataType[]) => {
+    const selected = Array.isArray(option) ? option[0] : option;
+    updateSearch({ ...selected, searchValue: undefined });
     setSearchInput(undefined);
     setSelectedValue(undefined);
   };

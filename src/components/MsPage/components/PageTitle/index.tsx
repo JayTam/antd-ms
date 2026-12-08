@@ -89,7 +89,7 @@ const PageTitle = <P, R, D>(props: PageTitleProps<P, R, D>) => {
       const { dataIndex, valueEnum, valueEnumFiledNames } = titleStatusColumn;
       if (isNil(dataIndex)) return;
       const options = valueEnumToOptions(valueEnum, valueEnumFiledNames);
-      const value = get(dataSource, dataIndex)?.toString();
+      const value = get(dataSource as object, dataIndex as any)?.toString();
       const item = options.find((option) => option.value == value);
       if (isNil(item)) return;
 
