@@ -1,4 +1,5 @@
 import { Dropdown } from 'antd';
+import cls from 'classnames';
 import MsActionButton from '../MsActionButton';
 import { MsArrowDownSmOutlined, MsMoreHorizontalOutlined } from '@jaytam/icons';
 import type { MsActionsDropdownProps } from './types';
@@ -27,6 +28,8 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
       <Dropdown
         menu={{ rootClassName: 'ms-actions-dropdown-menu', items: menuItems }}
         placement="bottomRight"
+        // 保留原 MsDropdown 合并的 ms-dropdown-overlay，供滚动/内边距样式选择器命中
+        overlayClassName="ms-dropdown-overlay"
       >
         <MsActionButton
           actionsType={actionsType}
@@ -59,7 +62,11 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
       <Dropdown
         placement="bottom"
         {...moreDropDownProps}
-        overlayClassName="ms-actions-dropdown-overlay"
+        overlayClassName={cls(
+          'ms-dropdown-overlay',
+          'ms-actions-dropdown-overlay',
+          moreDropDownProps?.overlayClassName,
+        )}
         menu={{ rootClassName: 'ms-actions-menu-root', items: menuItems }}
       >
         <MsActionButton actionsType={actionsType}>{triggerRender()}</MsActionButton>
