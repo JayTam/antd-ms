@@ -10,6 +10,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
       style="margin-bottom: 20px;"
     >
       <div
+        aria-orientation="horizontal"
         class="ant-tabs-nav"
         role="tablist"
       >
@@ -45,7 +46,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-云渡"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 云渡
               </div>
@@ -60,7 +61,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-事件中心"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 事件中心
               </div>
@@ -77,11 +78,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
             aria-controls="rc-tabs-test-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            aria-hidden="true"
             class="ant-tabs-nav-more"
             id="rc-tabs-test-more"
             style="visibility: hidden; order: 1;"
-            tabindex="-1"
             type="button"
           >
             <span
@@ -127,6 +126,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
       class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-card ant-tabs-editable-card ms-tabs"
     >
       <div
+        aria-orientation="horizontal"
         class="ant-tabs-nav"
         role="tablist"
       >
@@ -154,6 +154,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
               <button
                 aria-label="remove"
                 class="ant-tabs-tab-remove"
+                role="tab"
                 tabindex="0"
                 type="button"
               >
@@ -189,14 +190,15 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-云渡"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 云渡
               </div>
               <button
                 aria-label="remove"
                 class="ant-tabs-tab-remove"
-                tabindex="0"
+                role="tab"
+                tabindex="-1"
                 type="button"
               >
                 <span
@@ -231,14 +233,15 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-事件中心"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 事件中心
               </div>
               <button
                 aria-label="remove"
                 class="ant-tabs-tab-remove"
-                tabindex="0"
+                role="tab"
+                tabindex="-1"
                 type="button"
               >
                 <span
@@ -303,11 +306,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs card.tsx 1`] = `
             aria-controls="rc-tabs-test-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            aria-hidden="true"
             class="ant-tabs-nav-more"
             id="rc-tabs-test-more"
             style="visibility: hidden; order: 1;"
-            tabindex="-1"
             type="button"
           >
             <span
@@ -387,12 +388,11 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
     style="height: 200px;"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center"
+      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
       style="margin-bottom: 30px;"
     >
       <div
         class="ant-space-item"
-        style="margin-right: 8px;"
       >
         布局：
       </div>
@@ -411,6 +411,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
               <input
                 checked=""
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="top"
               />
@@ -418,7 +419,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               top
             </span>
           </label>
@@ -430,6 +433,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
             >
               <input
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="left"
               />
@@ -437,7 +441,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               left
             </span>
           </label>
@@ -448,6 +454,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
       class="ant-tabs ant-tabs-top ms-tabs"
     >
       <div
+        aria-orientation="horizontal"
         class="ant-tabs-nav"
         role="tablist"
       >
@@ -483,7 +490,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-云渡"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 云渡
               </div>
@@ -498,7 +505,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-事件中心"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 事件中心
               </div>
@@ -515,11 +522,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs layout.tsx 1`] = `
             aria-controls="rc-tabs-test-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            aria-hidden="true"
             class="ant-tabs-nav-more"
             id="rc-tabs-test-more"
             style="visibility: hidden; order: 1;"
-            tabindex="-1"
             type="button"
           >
             <span
@@ -576,6 +581,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs normal.tsx 1`] = `
       class="ant-tabs ant-tabs-top ms-tabs"
     >
       <div
+        aria-orientation="horizontal"
         class="ant-tabs-nav"
         role="tablist"
       >
@@ -611,7 +617,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs normal.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-云渡"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 云渡
               </div>
@@ -626,7 +632,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs normal.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-事件中心"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 事件中心
               </div>
@@ -641,7 +647,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs normal.tsx 1`] = `
                 class="ant-tabs-tab-btn"
                 id="rc-tabs-test-tab-项目管理"
                 role="tab"
-                tabindex="0"
+                tabindex="-1"
               >
                 项目管理
               </div>
@@ -658,11 +664,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs normal.tsx 1`] = `
             aria-controls="rc-tabs-test-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            aria-hidden="true"
             class="ant-tabs-nav-more"
             id="rc-tabs-test-more"
             style="visibility: hidden; order: 1;"
-            tabindex="-1"
             type="button"
           >
             <span
@@ -734,6 +738,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
               <input
                 checked=""
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="开发部署"
               />
@@ -741,7 +746,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               开发部署
             </span>
           </label>
@@ -753,6 +760,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
             >
               <input
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="测试部署"
               />
@@ -760,7 +768,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               测试部署
             </span>
           </label>
@@ -772,6 +782,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
             >
               <input
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="预发布部署"
               />
@@ -779,7 +790,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               预发布部署
             </span>
           </label>
@@ -791,6 +804,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
             >
               <input
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="生产部署"
               />
@@ -798,7 +812,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               生产部署
             </span>
           </label>
@@ -810,6 +826,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
             >
               <input
                 class="ant-radio-button-input"
+                name="test-id"
                 type="radio"
                 value="其它部署"
               />
@@ -817,7 +834,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                 class="ant-radio-button-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-button-label"
+            >
               其它部署
             </span>
           </label>
@@ -878,6 +897,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                     <input
                       checked=""
                       class="ant-radio-button-input"
+                      name="test-id"
                       type="radio"
                       value="开发部署"
                     />
@@ -885,7 +905,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                       class="ant-radio-button-inner"
                     />
                   </span>
-                  <span>
+                  <span
+                    class="ant-radio-button-label"
+                  >
                     开发部署
                   </span>
                 </label>
@@ -897,6 +919,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                   >
                     <input
                       class="ant-radio-button-input"
+                      name="test-id"
                       type="radio"
                       value="测试部署"
                     />
@@ -904,7 +927,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                       class="ant-radio-button-inner"
                     />
                   </span>
-                  <span>
+                  <span
+                    class="ant-radio-button-label"
+                  >
                     测试部署
                   </span>
                 </label>
@@ -916,6 +941,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                   >
                     <input
                       class="ant-radio-button-input"
+                      name="test-id"
                       type="radio"
                       value="预发布部署"
                     />
@@ -923,7 +949,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                       class="ant-radio-button-inner"
                     />
                   </span>
-                  <span>
+                  <span
+                    class="ant-radio-button-label"
+                  >
                     预发布部署
                   </span>
                 </label>
@@ -935,6 +963,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                   >
                     <input
                       class="ant-radio-button-input"
+                      name="test-id"
                       type="radio"
                       value="生产部署"
                     />
@@ -942,7 +971,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                       class="ant-radio-button-inner"
                     />
                   </span>
-                  <span>
+                  <span
+                    class="ant-radio-button-label"
+                  >
                     生产部署
                   </span>
                 </label>
@@ -954,6 +985,7 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                   >
                     <input
                       class="ant-radio-button-input"
+                      name="test-id"
                       type="radio"
                       value="其它部署"
                     />
@@ -961,7 +993,9 @@ exports[`MsTabs 组件 demo 测试 正确渲染 MsTabs radio.tsx 1`] = `
                       class="ant-radio-button-inner"
                     />
                   </span>
-                  <span>
+                  <span
+                    class="ant-radio-button-label"
+                  >
                     其它部署
                   </span>
                 </label>

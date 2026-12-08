@@ -27,7 +27,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   分组
                 </h3>
@@ -45,7 +46,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -72,7 +73,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -85,10 +86,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -110,7 +111,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -124,7 +125,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -151,7 +152,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -164,10 +165,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -189,7 +190,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup basic.tsx
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -238,7 +239,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
                 >
                   背景 - background
                 </h3>
@@ -256,7 +258,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -283,7 +285,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -296,10 +298,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -321,7 +323,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -335,7 +337,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -386,7 +388,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                class="ant-input-number ant-input-number-in-form-item ant-input-number-borderless ms-digit-input"
                                 style="width: 100%;"
                               >
                                 <div
@@ -510,7 +512,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
                 >
                   线框 - line
                 </h3>
@@ -528,7 +531,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -555,7 +558,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -568,10 +571,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -593,7 +596,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -607,7 +610,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -658,7 +661,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup container
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                class="ant-input-number ant-input-number-in-form-item ant-input-number-borderless ms-digit-input"
                                 style="width: 100%;"
                               >
                                 <div
@@ -793,7 +796,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
           style="padding-left: 16px; padding-right: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item ant-form-item-horizontal"
           >
             <div
               class="ant-row ant-form-item-row"
@@ -833,6 +836,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                           <input
                             checked=""
                             class="ant-radio-button-input"
+                            name="depended"
                             type="radio"
                             value="show"
                           />
@@ -840,7 +844,9 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                             class="ant-radio-button-inner"
                           />
                         </span>
-                        <span>
+                        <span
+                          class="ant-radio-button-label"
+                        >
                           显示
                         </span>
                       </label>
@@ -852,6 +858,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                         >
                           <input
                             class="ant-radio-button-input"
+                            name="depended"
                             type="radio"
                             value="hidden"
                           />
@@ -859,7 +866,9 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                             class="ant-radio-button-inner"
                           />
                         </span>
-                        <span>
+                        <span
+                          class="ant-radio-button-label"
+                        >
                           隐藏
                         </span>
                       </label>
@@ -885,7 +894,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   分组
                 </h3>
@@ -903,7 +913,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -930,7 +940,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -943,10 +953,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -968,7 +978,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -982,7 +992,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -1009,7 +1019,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -1022,10 +1032,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -1047,7 +1057,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup depend-hi
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -1096,14 +1106,15 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   分组 - 缩进内容
                 </h3>
               </div>
             </div>
             <div
-              class="ant-form-item"
+              class="ant-form-item ant-form-item-horizontal"
             >
               <div
                 class="ant-row ant-form-item-row"
@@ -1140,7 +1151,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                             style="padding-left: 16px; padding-right: 16px;"
                           >
                             <div
-                              class="ant-form-item"
+                              class="ant-form-item ant-form-item-horizontal"
                             >
                               <div
                                 class="ant-row ant-form-item-row"
@@ -1166,7 +1177,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                       class="ant-form-item-control-input-content"
                                     >
                                       <span
-                                        class="ant-input-affix-wrapper"
+                                        class="ant-input-affix-wrapper ant-input-outlined"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -1179,10 +1190,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                         <span
                                           class="ant-input-suffix"
                                         >
-                                          <span
+                                          <button
                                             class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                            role="button"
                                             tabindex="-1"
+                                            type="button"
                                           >
                                             <span
                                               aria-label="close-circle"
@@ -1204,7 +1215,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                                 />
                                               </svg>
                                             </span>
-                                          </span>
+                                          </button>
                                         </span>
                                       </span>
                                     </div>
@@ -1218,7 +1229,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                             style="padding-left: 16px; padding-right: 16px;"
                           >
                             <div
-                              class="ant-form-item"
+                              class="ant-form-item ant-form-item-horizontal"
                             >
                               <div
                                 class="ant-row ant-form-item-row"
@@ -1244,7 +1255,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                       class="ant-form-item-control-input-content"
                                     >
                                       <span
-                                        class="ant-input-affix-wrapper ant-input-affix-wrapper-textarea-with-clear-btn"
+                                        class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined"
                                         style="width: 100%;"
                                       >
                                         <textarea
@@ -1253,25 +1264,34 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                           placeholder="请输入文本框"
                                         />
                                         <span
-                                          aria-label="close-circle"
-                                          class="anticon anticon-close-circle ant-input-clear-icon-hidden ant-input-clear-icon"
-                                          role="button"
-                                          tabindex="-1"
+                                          class="ant-input-suffix"
                                         >
-                                          <svg
-                                            aria-hidden="true"
-                                            data-icon="close-circle"
-                                            fill="currentColor"
-                                            fill-rule="evenodd"
-                                            focusable="false"
-                                            height="1em"
-                                            viewBox="64 64 896 896"
-                                            width="1em"
+                                          <button
+                                            class="ant-input-clear-icon ant-input-clear-icon-hidden"
+                                            tabindex="-1"
+                                            type="button"
                                           >
-                                            <path
-                                              d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-                                            />
-                                          </svg>
+                                            <span
+                                              aria-label="close-circle"
+                                              class="anticon anticon-close-circle"
+                                              role="img"
+                                            >
+                                              <svg
+                                                aria-hidden="true"
+                                                data-icon="close-circle"
+                                                fill="currentColor"
+                                                fill-rule="evenodd"
+                                                focusable="false"
+                                                height="1em"
+                                                viewBox="64 64 896 896"
+                                                width="1em"
+                                              >
+                                                <path
+                                                  d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
+                                                />
+                                              </svg>
+                                            </span>
+                                          </button>
                                         </span>
                                       </span>
                                     </div>
@@ -1298,7 +1318,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
             style="width: 100%;"
           >
             <div
-              class="ant-form-item"
+              class="ant-form-item ant-form-item-horizontal"
             >
               <div
                 class="ant-row ant-form-item-row"
@@ -1330,7 +1350,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                           class="ms-title"
                         >
                           <h3
-                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                            aria-describedby="test-id"
+                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                           >
                             分组 - 整体缩进
                           </h3>
@@ -1348,7 +1369,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                             style="padding-left: 16px; padding-right: 16px;"
                           >
                             <div
-                              class="ant-form-item"
+                              class="ant-form-item ant-form-item-horizontal"
                             >
                               <div
                                 class="ant-row ant-form-item-row"
@@ -1374,7 +1395,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                       class="ant-form-item-control-input-content"
                                     >
                                       <span
-                                        class="ant-input-affix-wrapper"
+                                        class="ant-input-affix-wrapper ant-input-outlined"
                                         style="width: 100%;"
                                       >
                                         <input
@@ -1387,10 +1408,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                         <span
                                           class="ant-input-suffix"
                                         >
-                                          <span
+                                          <button
                                             class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                            role="button"
                                             tabindex="-1"
+                                            type="button"
                                           >
                                             <span
                                               aria-label="close-circle"
@@ -1412,7 +1433,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                                 />
                                               </svg>
                                             </span>
-                                          </span>
+                                          </button>
                                         </span>
                                       </span>
                                     </div>
@@ -1426,7 +1447,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                             style="padding-left: 16px; padding-right: 16px;"
                           >
                             <div
-                              class="ant-form-item"
+                              class="ant-form-item ant-form-item-horizontal"
                             >
                               <div
                                 class="ant-row ant-form-item-row"
@@ -1452,7 +1473,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                       class="ant-form-item-control-input-content"
                                     >
                                       <span
-                                        class="ant-input-affix-wrapper ant-input-affix-wrapper-textarea-with-clear-btn"
+                                        class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined"
                                         style="width: 100%;"
                                       >
                                         <textarea
@@ -1461,25 +1482,34 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup indent.ts
                                           placeholder="请输入文本框"
                                         />
                                         <span
-                                          aria-label="close-circle"
-                                          class="anticon anticon-close-circle ant-input-clear-icon-hidden ant-input-clear-icon"
-                                          role="button"
-                                          tabindex="-1"
+                                          class="ant-input-suffix"
                                         >
-                                          <svg
-                                            aria-hidden="true"
-                                            data-icon="close-circle"
-                                            fill="currentColor"
-                                            fill-rule="evenodd"
-                                            focusable="false"
-                                            height="1em"
-                                            viewBox="64 64 896 896"
-                                            width="1em"
+                                          <button
+                                            class="ant-input-clear-icon ant-input-clear-icon-hidden"
+                                            tabindex="-1"
+                                            type="button"
                                           >
-                                            <path
-                                              d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-                                            />
-                                          </svg>
+                                            <span
+                                              aria-label="close-circle"
+                                              class="anticon anticon-close-circle"
+                                              role="img"
+                                            >
+                                              <svg
+                                                aria-hidden="true"
+                                                data-icon="close-circle"
+                                                fill="currentColor"
+                                                fill-rule="evenodd"
+                                                focusable="false"
+                                                height="1em"
+                                                viewBox="64 64 896 896"
+                                                width="1em"
+                                              >
+                                                <path
+                                                  d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
+                                                />
+                                              </svg>
+                                            </span>
+                                          </button>
                                         </span>
                                       </span>
                                     </div>
@@ -1533,7 +1563,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   未声明 dataIndex
                 </h3>
@@ -1551,7 +1582,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -1578,7 +1609,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -1591,10 +1622,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -1616,7 +1647,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -1630,7 +1661,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -1681,7 +1712,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                class="ant-input-number ant-input-number-in-form-item ant-input-number-borderless ms-digit-input"
                                 style="width: 100%;"
                               >
                                 <div
@@ -1805,7 +1836,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   声明 dataIndex=user
                 </h3>
@@ -1823,7 +1855,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -1850,7 +1882,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -1863,10 +1895,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -1888,7 +1920,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -1902,7 +1934,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -1953,7 +1985,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
                                 </svg>
                               </span>
                               <div
-                                class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                                class="ant-input-number ant-input-number-in-form-item ant-input-number-borderless ms-digit-input"
                                 style="width: 100%;"
                               >
                                 <div
@@ -2067,7 +2099,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup name.tsx 
           style="padding-left: 16px; padding-right: 16px;"
         >
           <div
-            class="ant-form-item"
+            class="ant-form-item ant-form-item-horizontal"
           >
             <div
               class="ant-row ant-form-item-row"
@@ -2140,7 +2172,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
                 >
                   标题 - common
                 </h3>
@@ -2158,7 +2191,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2185,7 +2218,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -2198,10 +2231,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -2223,7 +2256,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -2251,7 +2284,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   标题 - gradient
                 </h3>
@@ -2269,7 +2303,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2296,7 +2330,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -2309,10 +2343,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -2334,7 +2368,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -2362,7 +2396,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle"
                 >
                   标题 - flag
                 </h3>
@@ -2380,7 +2415,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2407,7 +2442,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -2420,10 +2455,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -2445,7 +2480,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -2473,7 +2508,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
                 >
                   标题 - block
                 </h3>
@@ -2491,7 +2527,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2518,7 +2554,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -2531,10 +2567,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -2556,7 +2592,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup title.tsx
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -2605,7 +2641,8 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                 class="ms-title"
               >
                 <h3
-                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                  aria-describedby="test-id"
+                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                 >
                   标题功能
                 </h3>
@@ -2613,6 +2650,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                   class="ms-title-suffix"
                 >
                   <span
+                    aria-describedby="test-id"
                     aria-label="question-circle"
                     class="anticon anticon-question-circle"
                     role="img"
@@ -2645,10 +2683,9 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                 >
                   <div
                     class="ant-space-item"
-                    style="margin-right: 0px;"
                   >
                     <button
-                      class="ant-btn ant-btn-link ant-btn-sm ant-btn-block"
+                      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block"
                       label="刷新"
                       style="padding: 0px; text-align: left;"
                       type="button"
@@ -2660,7 +2697,6 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                   </div>
                   <span
                     class="ant-space-item-split"
-                    style="margin-right: 0px;"
                   >
                     <div
                       class="ant-divider ant-divider-vertical"
@@ -2671,7 +2707,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                     class="ant-space-item"
                   >
                     <button
-                      class="ant-btn ant-btn-link ant-btn-sm ant-btn-block"
+                      class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block"
                       label="删除"
                       style="padding: 0px; text-align: left;"
                       type="button"
@@ -2696,7 +2732,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2723,7 +2759,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -2736,10 +2772,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -2761,7 +2797,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>
@@ -2775,7 +2811,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2802,7 +2838,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                             class="ant-form-item-control-input-content"
                           >
                             <span
-                              class="ant-input-affix-wrapper"
+                              class="ant-input-affix-wrapper ant-input-outlined"
                               style="width: 100%;"
                             >
                               <input
@@ -2815,10 +2851,10 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                               <span
                                 class="ant-input-suffix"
                               >
-                                <span
+                                <button
                                   class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                  role="button"
                                   tabindex="-1"
+                                  type="button"
                                 >
                                   <span
                                     aria-label="close-circle"
@@ -2840,7 +2876,7 @@ exports[`MsFieldMsGroup 组件 demo 测试 正确渲染 MsFieldMsGroup tool.tsx 
                                       />
                                     </svg>
                                   </span>
-                                </span>
+                                </button>
                               </span>
                             </span>
                           </div>

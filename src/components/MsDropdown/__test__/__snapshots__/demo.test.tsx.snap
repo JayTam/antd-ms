@@ -15,21 +15,21 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown children.tsx 1`] 
 exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown confirm.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <div
+        aria-describedby="test-id"
         class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-card"
       >
         <div
           class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
+          style="column-gap: 8px; row-gap: 8px;"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             card
           </div>
@@ -69,10 +69,12 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown confirm.tsx 1`] =
         class="ant-space-compact ant-space-compact-block ant-dropdown-button ms-dropdown"
       >
         <button
-          class="ant-btn ant-btn-default ant-btn-compact-item ant-btn-compact-first-item"
+          class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-compact-item ant-btn-compact-first-item"
           type="button"
         >
-          <span>
+          <span
+            aria-describedby="test-id"
+          >
             button
           </span>
         </button>
@@ -108,12 +110,11 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown confirm.tsx 1`] =
 exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-vertical"
+    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small"
     style="font-size: 14px;"
   >
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <h1>
         文字样式
@@ -121,7 +122,6 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <div>
         放置操作的空间较小时使用
@@ -129,17 +129,16 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <div
         class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-text"
       >
         <div
           class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
+          style="column-gap: 8px; row-gap: 8px;"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             text样式
           </div>
@@ -174,7 +173,6 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <h1
         style="margin-top: 20px;"
@@ -184,7 +182,6 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <div>
         按钮合并，功能统一在下拉项中
@@ -192,24 +189,22 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center"
+        class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
       >
         <div
           class="ant-space-item"
-          style="margin-right: 8px;"
         >
           <div
             class="ant-dropdown-trigger ms-dropdown ms-dropdown-trigger ms-dropdown-trigger-button"
           >
             <div
               class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
+              style="column-gap: 8px; row-gap: 8px;"
             >
               <div
                 class="ant-space-item"
-                style="margin-right: 8px;"
               >
                 按钮
               </div>
@@ -250,10 +245,10 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
           >
             <div
               class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
+              style="column-gap: 8px; row-gap: 8px;"
             >
               <div
                 class="ant-space-item"
-                style="margin-right: 8px;"
               >
                 主色按钮
               </div>
@@ -290,7 +285,6 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <h1
         style="margin-top: 20px;"
@@ -300,7 +294,6 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-bottom: 8px;"
     >
       <div>
         大部分情况都可使用
@@ -314,10 +307,10 @@ exports[`MsDropdown 组件 demo 测试 正确渲染 MsDropdown type.tsx 1`] = `
       >
         <div
           class="ant-space ant-space-horizontal ant-space-align-center ms-dropdown-trigger-content"
+          style="column-gap: 8px; row-gap: 8px;"
         >
           <div
             class="ant-space-item"
-            style="margin-right: 8px;"
           >
             card样式
           </div>

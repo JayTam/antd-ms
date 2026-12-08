@@ -14,6 +14,7 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
         class="ms-doc-tips"
       >
         <span
+          aria-describedby="test-id"
           aria-label="question-circle"
           class="anticon anticon-question-circle"
           role="img"
@@ -55,6 +56,7 @@ exports[`MsDocTips 组件 demo 测试 正确渲染 MsDocTips basic.tsx 1`] = `
         class="ms-doc-tips"
       >
         <span
+          aria-describedby="test-id"
           aria-label="question-circle"
           class="anticon anticon-question-circle"
           role="img"

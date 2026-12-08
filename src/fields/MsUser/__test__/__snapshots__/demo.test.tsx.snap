@@ -9,59 +9,73 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser basic.tsx 1
       class="ms-user-select-warp"
     >
       <div
-        class="ant-select ant-select-single ant-select-allow-clear ant-select-show-search"
+        class="ant-select ant-select-outlined ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
         style="width: 100%;"
       >
         <div
           class="ant-select-selector"
         >
           <span
-            class="ant-select-selection-search"
+            class="ant-select-selection-wrap"
           >
-            <input
-              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-              aria-autocomplete="list"
-              aria-controls="rc_select_TEST_OR_SSR_list"
-              aria-haspopup="listbox"
-              aria-owns="rc_select_TEST_OR_SSR_list"
-              autocomplete="off"
-              class="ant-select-selection-search-input"
-              id="rc_select_TEST_OR_SSR"
-              role="combobox"
-              type="search"
-              value=""
-            />
-          </span>
-          <span
-            class="ant-select-selection-placeholder"
-          >
-            请选择人员
+            <span
+              class="ant-select-selection-search"
+            >
+              <input
+                aria-autocomplete="list"
+                aria-controls="rc_select_TEST_OR_SSR_list"
+                aria-expanded="false"
+                aria-haspopup="listbox"
+                aria-owns="rc_select_TEST_OR_SSR_list"
+                autocomplete="off"
+                class="ant-select-selection-search-input"
+                id="rc_select_TEST_OR_SSR"
+                role="combobox"
+                type="search"
+                value=""
+              />
+            </span>
+            <span
+              class="ant-select-selection-placeholder"
+            >
+              请选择人员
+            </span>
           </span>
         </div>
+        <span
+          aria-hidden="true"
+          class="ant-select-arrow"
+          style="user-select: none;"
+          unselectable="on"
+        />
       </div>
     </div>
     <button
-      class="ant-btn ant-btn-text ant-btn-icon-only"
+      class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only"
       type="button"
     >
       <span
-        aria-label="user"
-        class="anticon anticon-user"
-        role="img"
+        class="ant-btn-icon"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="user"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
+        <span
+          aria-label="user"
+          class="anticon anticon-user"
+          role="img"
         >
-          <path
-            d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="user"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
+            />
+          </svg>
+        </span>
       </span>
     </button>
   </div>
@@ -89,7 +103,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
             style="padding-left: 16px; padding-right: 16px;"
           >
             <div
-              class="ant-form-item"
+              class="ant-form-item ant-form-item-horizontal"
             >
               <div
                 class="ant-row ant-form-item-row"
@@ -116,7 +130,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                       class="ant-form-item-control-input-content"
                     >
                       <span
-                        class="ant-input-affix-wrapper"
+                        class="ant-input-affix-wrapper ant-input-outlined"
                         style="width: 100%;"
                       >
                         <input
@@ -129,10 +143,10 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                         <span
                           class="ant-input-suffix"
                         >
-                          <span
+                          <button
                             class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                            role="button"
                             tabindex="-1"
+                            type="button"
                           >
                             <span
                               aria-label="close-circle"
@@ -154,7 +168,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                                 />
                               </svg>
                             </span>
-                          </span>
+                          </button>
                         </span>
                       </span>
                     </div>
@@ -168,7 +182,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
             style="padding-left: 16px; padding-right: 16px;"
           >
             <div
-              class="ant-form-item"
+              class="ant-form-item ant-form-item-horizontal"
             >
               <div
                 class="ant-row ant-form-item-row"
@@ -222,7 +236,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                             </svg>
                           </span>
                           <div
-                            class="ant-input-number ant-input-number-borderless ant-input-number-in-form-item ms-digit-input"
+                            class="ant-input-number ant-input-number-in-form-item ant-input-number-borderless ms-digit-input"
                             style="width: 100%;"
                           >
                             <div
@@ -338,7 +352,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
             style="padding-left: 16px; padding-right: 16px;"
           >
             <div
-              class="ant-form-item"
+              class="ant-form-item ant-form-item-horizontal"
             >
               <div
                 class="ant-row ant-form-item-row"
@@ -365,33 +379,37 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                       class="ant-form-item-control-input-content"
                     >
                       <div
-                        class="ant-select ant-select-in-form-item initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
+                        class="ant-select ant-select-outlined ant-select-in-form-item initial-loading ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-loading ant-select-show-search"
                         style="width: 100%;"
                       >
                         <div
                           class="ant-select-selector"
                         >
                           <span
-                            class="ant-select-selection-search"
+                            class="ant-select-selection-wrap"
                           >
-                            <input
-                              aria-activedescendant="network_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="network_list"
-                              aria-haspopup="listbox"
-                              aria-owns="network_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="network"
-                              role="combobox"
-                              type="search"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-placeholder"
-                          >
-                            请选择网络类型
+                            <span
+                              class="ant-select-selection-search"
+                            >
+                              <input
+                                aria-autocomplete="list"
+                                aria-controls="network_list"
+                                aria-expanded="false"
+                                aria-haspopup="listbox"
+                                aria-owns="network_list"
+                                autocomplete="off"
+                                class="ant-select-selection-search-input"
+                                id="network"
+                                role="combobox"
+                                type="search"
+                                value=""
+                              />
+                            </span>
+                            <span
+                              class="ant-select-selection-placeholder"
+                            >
+                              请选择网络类型
+                            </span>
                           </span>
                         </div>
                         <span
@@ -432,7 +450,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
             style="padding-left: 16px; padding-right: 16px;"
           >
             <div
-              class="ant-form-item"
+              class="ant-form-item ant-form-item-horizontal"
             >
               <div
                 class="ant-row ant-form-item-row"
@@ -465,91 +483,101 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                           class="ms-user-select-warp"
                         >
                           <div
-                            class="ant-select ant-select-in-form-item ant-select-multiple ant-select-allow-clear ant-select-show-search"
+                            class="ant-select ant-select-outlined ant-select-in-form-item ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                             style="width: 100%;"
                           >
                             <div
                               class="ant-select-selector"
                             >
-                              <div
-                                class="ant-select-selection-overflow"
+                              <span
+                                class="ant-select-selection-wrap"
                               >
                                 <div
-                                  class="ant-select-selection-overflow-item"
-                                  style="opacity: 1;"
-                                >
-                                  <span
-                                    class="ant-select-selection-item"
-                                    title="张三"
-                                  >
-                                    <span
-                                      class="ant-select-selection-item-content"
-                                    >
-                                      张三
-                                    </span>
-                                    <span
-                                      aria-hidden="true"
-                                      class="ant-select-selection-item-remove"
-                                      style="user-select: none;"
-                                      unselectable="on"
-                                    >
-                                      <span
-                                        aria-label="close"
-                                        class="anticon anticon-close"
-                                        role="img"
-                                      >
-                                        <svg
-                                          aria-hidden="true"
-                                          data-icon="close"
-                                          fill="currentColor"
-                                          fill-rule="evenodd"
-                                          focusable="false"
-                                          height="1em"
-                                          viewBox="64 64 896 896"
-                                          width="1em"
-                                        >
-                                          <path
-                                            d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                                          />
-                                        </svg>
-                                      </span>
-                                    </span>
-                                  </span>
-                                </div>
-                                <div
-                                  class="ant-select-selection-overflow-item ant-select-selection-overflow-item-suffix"
-                                  style="opacity: 1;"
+                                  class="ant-select-selection-overflow"
                                 >
                                   <div
-                                    class="ant-select-selection-search"
-                                    style="width: 0px;"
+                                    class="ant-select-selection-overflow-item"
+                                    style="opacity: 1;"
                                   >
-                                    <input
-                                      aria-activedescendant="user_list_0"
-                                      aria-autocomplete="list"
-                                      aria-controls="user_list"
-                                      aria-haspopup="listbox"
-                                      aria-owns="user_list"
-                                      autocomplete="off"
-                                      class="ant-select-selection-search-input"
-                                      id="user"
-                                      readonly=""
-                                      role="combobox"
-                                      style="opacity: 0;"
-                                      type="search"
-                                      unselectable="on"
-                                      value=""
-                                    />
                                     <span
-                                      aria-hidden="true"
-                                      class="ant-select-selection-search-mirror"
+                                      class="ant-select-selection-item"
+                                      title="张三"
                                     >
-                                       
+                                      <span
+                                        class="ant-select-selection-item-content"
+                                      >
+                                        张三
+                                      </span>
+                                      <span
+                                        aria-hidden="true"
+                                        class="ant-select-selection-item-remove"
+                                        style="user-select: none;"
+                                        unselectable="on"
+                                      >
+                                        <span
+                                          aria-label="close"
+                                          class="anticon anticon-close"
+                                          role="img"
+                                        >
+                                          <svg
+                                            aria-hidden="true"
+                                            data-icon="close"
+                                            fill="currentColor"
+                                            fill-rule="evenodd"
+                                            focusable="false"
+                                            height="1em"
+                                            viewBox="64 64 896 896"
+                                            width="1em"
+                                          >
+                                            <path
+                                              d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
+                                            />
+                                          </svg>
+                                        </span>
+                                      </span>
                                     </span>
                                   </div>
+                                  <div
+                                    class="ant-select-selection-overflow-item ant-select-selection-overflow-item-suffix"
+                                    style="opacity: 1;"
+                                  >
+                                    <div
+                                      class="ant-select-selection-search"
+                                      style="width: 0px;"
+                                    >
+                                      <input
+                                        aria-autocomplete="list"
+                                        aria-controls="user_list"
+                                        aria-expanded="false"
+                                        aria-haspopup="listbox"
+                                        aria-owns="user_list"
+                                        autocomplete="off"
+                                        class="ant-select-selection-search-input"
+                                        id="user"
+                                        readonly=""
+                                        role="combobox"
+                                        style="opacity: 0;"
+                                        type="search"
+                                        unselectable="on"
+                                        value=""
+                                      />
+                                      <span
+                                        aria-hidden="true"
+                                        class="ant-select-selection-search-mirror"
+                                      >
+                                         
+                                      </span>
+                                    </div>
+                                  </div>
                                 </div>
-                              </div>
+                              </span>
                             </div>
+                            <span
+                              aria-hidden="true"
+                              class="ant-select-arrow"
+                              style="user-select: none;"
+                              unselectable="on"
+                            />
                             <span
                               aria-hidden="true"
                               class="ant-select-clear"
@@ -580,27 +608,31 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
                           </div>
                         </div>
                         <button
-                          class="ant-btn ant-btn-text ant-btn-icon-only"
+                          class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only"
                           type="button"
                         >
                           <span
-                            aria-label="user"
-                            class="anticon anticon-user"
-                            role="img"
+                            class="ant-btn-icon"
                           >
-                            <svg
-                              aria-hidden="true"
-                              data-icon="user"
-                              fill="currentColor"
-                              focusable="false"
-                              height="1em"
-                              viewBox="64 64 896 896"
-                              width="1em"
+                            <span
+                              aria-label="user"
+                              class="anticon anticon-user"
+                              role="img"
                             >
-                              <path
-                                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                              />
-                            </svg>
+                              <svg
+                                aria-hidden="true"
+                                data-icon="user"
+                                fill="currentColor"
+                                focusable="false"
+                                height="1em"
+                                viewBox="64 64 896 896"
+                                width="1em"
+                              >
+                                <path
+                                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
+                                />
+                              </svg>
+                            </span>
                           </span>
                         </button>
                       </div>
@@ -616,14 +648,13 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
         >
           <div />
           <div
-            class="ant-space ant-space-horizontal ant-space-align-center"
+            class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
           >
             <div
               class="ant-space-item"
-              style="margin-right: 8px;"
             >
               <button
-                class="ant-btn ant-btn-default"
+                class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
                 type="button"
               >
                 <span>
@@ -635,7 +666,7 @@ exports[`MsFieldMsUser 组件 demo 测试 正确渲染 MsFieldMsUser user-form.t
               class="ant-space-item"
             >
               <button
-                class="ant-btn ant-btn-primary"
+                class="ant-btn ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
                 type="button"
               >
                 <span>

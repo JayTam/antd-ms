@@ -48,7 +48,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -58,7 +58,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="name"
                       title=""
                     >
@@ -99,7 +99,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -109,7 +109,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
                       title=""
                     >
@@ -150,7 +150,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -160,7 +160,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title=""
                     >
@@ -201,7 +201,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -211,7 +211,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions actions.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title=""
                     >
@@ -280,7 +280,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               class="ms-title"
             >
               <h3
-                class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+                aria-describedby="test-id"
+                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
               >
                 ECS实例详情
               </h3>
@@ -302,7 +303,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -312,7 +313,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="name"
                       title="实例名称"
                     >
@@ -337,7 +338,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                             style="padding-left: 10px; padding-right: 10px; max-width: 70%;"
                           >
                             <span
-                              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                              aria-describedby="test-id"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                             >
                               ECS-instance-1667722950291	
                             </span>
@@ -350,27 +352,32 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                               class="ant-row ant-row-no-wrap ant-row-middle"
                             >
                               <button
-                                class="ant-btn ant-btn-link ant-btn-sm ant-btn-icon-only"
+                                aria-describedby="test-id"
+                                class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only"
                                 type="button"
                               >
                                 <span
-                                  aria-label="copy"
-                                  class="anticon anticon-copy"
-                                  role="img"
+                                  class="ant-btn-icon"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="copy"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
+                                  <span
+                                    aria-label="copy"
+                                    class="anticon anticon-copy"
+                                    role="img"
                                   >
-                                    <path
-                                      d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
-                                    />
-                                  </svg>
+                                    <svg
+                                      aria-hidden="true"
+                                      data-icon="copy"
+                                      fill="currentColor"
+                                      focusable="false"
+                                      height="1em"
+                                      viewBox="64 64 896 896"
+                                      width="1em"
+                                    >
+                                      <path
+                                        d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
+                                      />
+                                    </svg>
+                                  </span>
                                 </span>
                               </button>
                               <div
@@ -392,7 +399,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -402,7 +409,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
                       title="网络类型"
                     >
@@ -427,7 +434,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                             style="padding-left: 10px; padding-right: 10px; max-width: 70%;"
                           >
                             <span
-                              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                              aria-describedby="test-id"
+                              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                             >
                               <div
                                 class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -446,27 +454,32 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                               class="ant-row ant-row-no-wrap ant-row-middle"
                             >
                               <button
-                                class="ant-btn ant-btn-link ant-btn-sm ant-btn-icon-only"
+                                aria-describedby="test-id"
+                                class="ant-btn ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only"
                                 type="button"
                               >
                                 <span
-                                  aria-label="copy"
-                                  class="anticon anticon-copy"
-                                  role="img"
+                                  class="ant-btn-icon"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="copy"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
+                                  <span
+                                    aria-label="copy"
+                                    class="anticon anticon-copy"
+                                    role="img"
                                   >
-                                    <path
-                                      d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
-                                    />
-                                  </svg>
+                                    <svg
+                                      aria-hidden="true"
+                                      data-icon="copy"
+                                      fill="currentColor"
+                                      focusable="false"
+                                      height="1em"
+                                      viewBox="64 64 896 896"
+                                      width="1em"
+                                    >
+                                      <path
+                                        d="M832 64H296c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h496v688c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8V96c0-17.7-14.3-32-32-32zM704 192H192c-17.7 0-32 14.3-32 32v530.7c0 8.5 3.4 16.6 9.4 22.6l173.3 173.3c2.2 2.2 4.7 4 7.4 5.5v1.9h4.2c3.5 1.3 7.2 2 11 2H704c17.7 0 32-14.3 32-32V224c0-17.7-14.3-32-32-32zM350 856.2L263.9 770H350v86.2zM664 888H414V746c0-22.1-17.9-40-40-40H232V264h432v624z"
+                                      />
+                                    </svg>
+                                  </span>
                                 </span>
                               </button>
                               <div
@@ -494,7 +507,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -504,7 +517,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title="存储空间"
                     >
@@ -521,7 +534,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          aria-describedby="test-id"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                         >
                           100
                           <span
@@ -541,7 +555,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -551,7 +565,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title="IP地址"
                     >
@@ -568,7 +582,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          aria-describedby="test-id"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                         >
                           192.186.1.1
                         </span>
@@ -583,7 +598,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -593,7 +608,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="updateAt"
                       title="更新时间"
                     >
@@ -610,7 +625,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          aria-describedby="test-id"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                         >
                           2024-02-28 14:51:58
                         </span>
@@ -625,7 +641,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -635,7 +651,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
                       title="创建时间"
                     >
@@ -652,7 +668,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          aria-describedby="test-id"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                         >
                           2024-02-28 14:51:58
                         </span>
@@ -667,7 +684,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -677,7 +694,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="num"
                       title="节点数"
                     >
@@ -694,7 +711,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions basic.tsx
                         class="ant-form-item-control-input-content"
                       >
                         <span
-                          class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                          aria-describedby="test-id"
+                          class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                         >
                           3
                           <span
@@ -744,7 +762,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.ts
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -754,7 +772,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions custom.ts
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title=""
                     >
@@ -849,7 +867,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -859,7 +877,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title=""
                     >
@@ -900,7 +918,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -910,7 +928,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
                       title=""
                     >
@@ -951,7 +969,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -961,7 +979,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title=""
                     >
@@ -1002,7 +1020,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -1012,7 +1030,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions edit-all.
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
                       title=""
                     >
@@ -1107,7 +1125,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -1117,7 +1135,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title=""
                     >
@@ -1158,7 +1176,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -1168,7 +1186,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
                       title=""
                     >
@@ -1209,7 +1227,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -1219,7 +1237,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title=""
                     >
@@ -1260,7 +1278,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -1270,7 +1288,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions editconfi
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
                       title=""
                     >
@@ -1351,7 +1369,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                      aria-describedby="test-id"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                     >
                       分组 - gradient（默认）
                     </h3>
@@ -1369,7 +1388,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="padding-left: 16px; padding-right: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item ant-form-item-horizontal"
                       >
                         <div
                           class="ant-row ant-form-item-row"
@@ -1379,7 +1398,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object3_text"
                               title="输入框"
                             >
@@ -1396,7 +1415,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  aria-describedby="test-id"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                 >
                                   -
                                 </span>
@@ -1411,7 +1431,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="padding-left: 16px; padding-right: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item ant-form-item-horizontal"
                       >
                         <div
                           class="ant-row ant-form-item-row"
@@ -1421,7 +1441,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object3_textArea"
                               title="文本框"
                             >
@@ -1438,7 +1458,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  aria-describedby="test-id"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                 >
                                   -
                                 </span>
@@ -1467,7 +1488,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
+                      aria-describedby="test-id"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-middle"
                     >
                       分组 - common
                     </h3>
@@ -1485,7 +1507,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="padding-left: 16px; padding-right: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item ant-form-item-horizontal"
                       >
                         <div
                           class="ant-row ant-form-item-row"
@@ -1495,7 +1517,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object1_text"
                               title="输入框"
                             >
@@ -1512,7 +1534,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  aria-describedby="test-id"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                 >
                                   -
                                 </span>
@@ -1527,7 +1550,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="padding-left: 16px; padding-right: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item ant-form-item-horizontal"
                       >
                         <div
                           class="ant-row ant-form-item-row"
@@ -1537,7 +1560,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object1_textArea"
                               title="文本框"
                             >
@@ -1554,7 +1577,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  aria-describedby="test-id"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                 >
                                   -
                                 </span>
@@ -1583,7 +1607,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle"
+                      aria-describedby="test-id"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-flag ms-title-middle"
                     >
                       分组 - flag
                     </h3>
@@ -1601,7 +1626,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="padding-left: 16px; padding-right: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item ant-form-item-horizontal"
                       >
                         <div
                           class="ant-row ant-form-item-row"
@@ -1611,7 +1636,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object2_text"
                               title="输入框"
                             >
@@ -1628,7 +1653,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  aria-describedby="test-id"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                 >
                                   -
                                 </span>
@@ -1643,7 +1669,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="padding-left: 16px; padding-right: 16px;"
                     >
                       <div
-                        class="ant-form-item"
+                        class="ant-form-item ant-form-item-horizontal"
                       >
                         <div
                           class="ant-row ant-form-item-row"
@@ -1653,7 +1679,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                             style="flex: 0 0 90px;"
                           >
                             <label
-                              class="ant-form-item-no-colon"
+                              class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                               for="object2_textArea"
                               title="文本框"
                             >
@@ -1670,7 +1696,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 class="ant-form-item-control-input-content"
                               >
                                 <span
-                                  class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                  aria-describedby="test-id"
+                                  class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                 >
                                   -
                                 </span>
@@ -1699,14 +1726,15 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                     class="ms-title"
                   >
                     <h3
-                      class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                      aria-describedby="test-id"
+                      class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                     >
                       分组 - 缩进内容
                     </h3>
                   </div>
                 </div>
                 <div
-                  class="ant-form-item"
+                  class="ant-form-item ant-form-item-horizontal"
                 >
                   <div
                     class="ant-row ant-form-item-row"
@@ -1716,7 +1744,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="flex: 0 0 90px;"
                     >
                       <label
-                        class="ant-form-item-no-colon"
+                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                         title=" "
                       >
                          
@@ -1743,7 +1771,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 style="padding-left: 16px; padding-right: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item ant-form-item-horizontal"
                                 >
                                   <div
                                     class="ant-row ant-form-item-row"
@@ -1752,7 +1780,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       class="ant-col ant-form-item-label ant-form-item-label-left"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object5_text"
                                         title="输入框"
                                       >
@@ -1769,7 +1797,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            aria-describedby="test-id"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                           >
                                             -
                                           </span>
@@ -1784,7 +1813,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 style="padding-left: 16px; padding-right: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item ant-form-item-horizontal"
                                 >
                                   <div
                                     class="ant-row ant-form-item-row"
@@ -1793,7 +1822,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       class="ant-col ant-form-item-label ant-form-item-label-left"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object5_textArea"
                                         title="文本框"
                                       >
@@ -1810,7 +1839,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            aria-describedby="test-id"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                           >
                                             -
                                           </span>
@@ -1838,7 +1868,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                 style="width: 100%;"
               >
                 <div
-                  class="ant-form-item"
+                  class="ant-form-item ant-form-item-horizontal"
                 >
                   <div
                     class="ant-row ant-form-item-row"
@@ -1848,7 +1878,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                       style="flex: 0 0 90px;"
                     >
                       <label
-                        class="ant-form-item-no-colon"
+                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                         title=" "
                       >
                          
@@ -1870,7 +1900,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                               class="ms-title"
                             >
                               <h3
-                                class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
+                                aria-describedby="test-id"
+                                class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-gradient ms-title-middle"
                               >
                                 分组 - 整体缩进
                               </h3>
@@ -1888,7 +1919,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 style="padding-left: 16px; padding-right: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item ant-form-item-horizontal"
                                 >
                                   <div
                                     class="ant-row ant-form-item-row"
@@ -1897,7 +1928,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       class="ant-col ant-form-item-label ant-form-item-label-left"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object6_text"
                                         title="输入框"
                                       >
@@ -1914,7 +1945,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            aria-describedby="test-id"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                           >
                                             -
                                           </span>
@@ -1929,7 +1961,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                 style="padding-left: 16px; padding-right: 16px;"
                               >
                                 <div
-                                  class="ant-form-item"
+                                  class="ant-form-item ant-form-item-horizontal"
                                 >
                                   <div
                                     class="ant-row ant-form-item-row"
@@ -1938,7 +1970,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                       class="ant-col ant-form-item-label ant-form-item-label-left"
                                     >
                                       <label
-                                        class="ant-form-item-no-colon"
+                                        class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                                         for="object6_textArea"
                                         title="文本框"
                                       >
@@ -1955,7 +1987,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions group.tsx
                                           class="ant-form-item-control-input-content"
                                         >
                                           <span
-                                            class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"
+                                            aria-describedby="test-id"
+                                            class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line"
                                           >
                                             -
                                           </span>
@@ -2007,6 +2040,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
               class="ms-title-prefix"
             >
               <a
+                aria-describedby="test-id"
                 class="ms-page-back-btn"
               >
                 <span
@@ -2032,7 +2066,8 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
               </a>
             </div>
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-x-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-x-large"
             >
               组件自身请求
             </h3>
@@ -2087,7 +2122,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2097,7 +2132,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
                           title=""
                         >
@@ -2138,7 +2173,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2148,7 +2183,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
                           title=""
                         >
@@ -2189,7 +2224,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2199,7 +2234,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
                           title=""
                         >
@@ -2240,7 +2275,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2250,7 +2285,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
                           title=""
                         >
@@ -2291,7 +2326,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2301,7 +2336,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
                           title=""
                         >
@@ -2386,7 +2421,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2396,7 +2431,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
                           title=""
                         >
@@ -2437,7 +2472,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2447,7 +2482,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
                           title=""
                         >
@@ -2488,7 +2523,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2498,7 +2533,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
                           title=""
                         >
@@ -2539,7 +2574,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2549,7 +2584,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
                           title=""
                         >
@@ -2590,7 +2625,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2600,7 +2635,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
                           title=""
                         >
@@ -2685,7 +2720,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2695,7 +2730,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
                           title=""
                         >
@@ -2736,7 +2771,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2746,7 +2781,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
                           title=""
                         >
@@ -2787,7 +2822,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2797,7 +2832,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
                           title=""
                         >
@@ -2838,7 +2873,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2848,7 +2883,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
                           title=""
                         >
@@ -2889,7 +2924,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2899,7 +2934,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
                           title=""
                         >
@@ -2984,7 +3019,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -2994,7 +3029,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="storage"
                           title=""
                         >
@@ -3035,7 +3070,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -3045,7 +3080,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="ip"
                           title=""
                         >
@@ -3086,7 +3121,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -3096,7 +3131,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="updateAt"
                           title=""
                         >
@@ -3137,7 +3172,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -3147,7 +3182,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="createAt"
                           title=""
                         >
@@ -3188,7 +3223,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                   style="padding-left: 16px; padding-right: 16px;"
                 >
                   <div
-                    class="ant-form-item"
+                    class="ant-form-item ant-form-item-horizontal"
                   >
                     <div
                       class="ant-row ant-form-item-row"
@@ -3198,7 +3233,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions page.tsx 
                         style="flex: 0 0 90px;"
                       >
                         <label
-                          class="ant-form-item-no-colon"
+                          class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                           for="num"
                           title=""
                         >
@@ -3358,7 +3393,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3368,7 +3403,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="network"
                       title=""
                     >
@@ -3409,7 +3444,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3419,7 +3454,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title=""
                     >
@@ -3460,7 +3495,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3470,7 +3505,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title=""
                     >
@@ -3511,7 +3546,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3521,7 +3556,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="updateAt"
                       title=""
                     >
@@ -3562,7 +3597,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3572,7 +3607,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="createAt"
                       title=""
                     >
@@ -3613,7 +3648,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3623,7 +3658,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions request.t
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="num"
                       title=""
                     >
@@ -3718,7 +3753,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3728,7 +3763,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="storage"
                       title=""
                     >
@@ -3769,7 +3804,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
               style="padding-left: 16px; padding-right: 16px;"
             >
               <div
-                class="ant-form-item"
+                class="ant-form-item ant-form-item-horizontal"
               >
                 <div
                   class="ant-row ant-form-item-row"
@@ -3779,7 +3814,7 @@ exports[`MsDescriptions 组件 demo 测试 正确渲染 MsDescriptions title.tsx
                     style="flex: 0 0 90px;"
                   >
                     <label
-                      class="ant-form-item-no-colon"
+                      class="ant-form-item-required-mark-hidden ant-form-item-no-colon"
                       for="ip"
                       title=""
                     >

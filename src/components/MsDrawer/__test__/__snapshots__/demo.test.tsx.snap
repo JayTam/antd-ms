@@ -3,7 +3,7 @@
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer basic.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -16,7 +16,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer basic.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer dual.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -29,14 +29,13 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer dual.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer handler.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -48,7 +47,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer handler.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -63,7 +62,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer handler.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer loading.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -76,14 +75,13 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer loading.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer promise.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -95,7 +93,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer promise.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -110,7 +108,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer promise.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer self.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -123,14 +121,13 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer self.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center"
+    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
   >
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -140,10 +137,9 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -153,10 +149,9 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
     </div>
     <div
       class="ant-space-item"
-      style="margin-right: 8px;"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -168,7 +163,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
       class="ant-space-item"
     >
       <button
-        class="ant-btn ant-btn-default"
+        class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -183,7 +178,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer size.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer switch.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -196,7 +191,7 @@ exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer switch.tsx 1`] = `
 exports[`MsDrawer 组件 demo 测试 正确渲染 MsDrawer three.tsx 1`] = `
 <div>
   <button
-    class="ant-btn ant-btn-default"
+    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
     type="button"
   >
     <span>

@@ -3,7 +3,7 @@
 exports[`MsConfigProvider 组件 demo 测试 正确渲染 MsConfigProvider iconfont.tsx 1`] = `
 <div>
   <div
-    class="css-dev-only-do-not-override-qbbumq ant-app"
+    class="ant-app"
   />
 </div>
 `;
@@ -11,7 +11,7 @@ exports[`MsConfigProvider 组件 demo 测试 正确渲染 MsConfigProvider iconf
 exports[`MsConfigProvider 组件 demo 测试 正确渲染 MsConfigProvider sentry.tsx 1`] = `
 <div>
   <div
-    class="css-dev-only-do-not-override-qbbumq ant-app"
+    class="ant-app"
   />
 </div>
 `;

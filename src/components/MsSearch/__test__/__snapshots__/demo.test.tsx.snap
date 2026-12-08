@@ -10,14 +10,13 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
       class="ant-card-body"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center"
+        class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
       >
         <div
           class="ant-space-item"
-          style="margin-right: 8px;"
         >
           <button
-            class="ant-btn ant-btn-default"
+            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -27,10 +26,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
         </div>
         <div
           class="ant-space-item"
-          style="margin-right: 8px;"
         >
           <button
-            class="ant-btn ant-btn-default"
+            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -40,10 +38,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
         </div>
         <div
           class="ant-space-item"
-          style="margin-right: 8px;"
         >
           <button
-            class="ant-btn ant-btn-default"
+            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -55,7 +52,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
           class="ant-space-item"
         >
           <button
-            class="ant-btn ant-btn-default"
+            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -83,7 +80,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
             >
               基础使用
             </h3>
@@ -94,19 +92,19 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
                 class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
               >
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <form
                     class="ant-form ant-form-horizontal ms-query-form"
@@ -114,14 +112,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                   >
                     <div
                       class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
                     >
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -139,28 +137,28 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                     class="ant-input-group ant-input-group-compact ms-select-query"
                                   >
                                     <span
-                                      class="ant-input-group-wrapper ant-input-search ms-select-query-search"
+                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
                                     >
                                       <span
                                         class="ant-input-wrapper ant-input-group"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined"
                                         >
                                           <input
                                             class="ant-input"
                                             id="MsTableForm_name"
                                             placeholder="请输入实例名称"
-                                            type="text"
+                                            type="search"
                                             value=""
                                           />
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
                                               class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              role="button"
                                               tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -182,34 +180,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                         <span
                                           class="ant-input-group-addon"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-icon-only ant-input-search-button"
+                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
                                             type="button"
                                           >
                                             <span
-                                              aria-label="search"
-                                              class="anticon anticon-search"
-                                              role="img"
+                                              class="ant-btn-icon"
                                             >
-                                              <svg
-                                                aria-hidden="true"
-                                                data-icon="search"
-                                                fill="currentColor"
-                                                focusable="false"
-                                                height="1em"
-                                                viewBox="64 64 896 896"
-                                                width="1em"
+                                              <span
+                                                aria-label="search"
+                                                class="anticon anticon-search"
+                                                role="img"
                                               >
-                                                <path
-                                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                />
-                                              </svg>
+                                                <svg
+                                                  aria-hidden="true"
+                                                  data-icon="search"
+                                                  fill="currentColor"
+                                                  focusable="false"
+                                                  height="1em"
+                                                  viewBox="64 64 896 896"
+                                                  width="1em"
+                                                >
+                                                  <path
+                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                                  />
+                                                </svg>
+                                              </span>
                                             </span>
                                           </button>
                                         </span>
@@ -224,10 +226,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -242,33 +244,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_network_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_network_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_network_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_network"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        网络类型
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_network_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_network_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_network"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          网络类型
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -306,10 +312,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -324,33 +330,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        状态
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_status_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_status_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_status"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          状态
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -396,20 +406,21 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
             </div>
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -445,7 +456,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
           >
             <div
               class="ant-row"
-              style="margin: -6px -6px -6px -6px;"
+              style="margin-left: -6px; margin-right: -6px; row-gap: 12px;"
             />
             <div
               class="ms-table-content-footer"
@@ -548,38 +559,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
                     >
                       <div
                         aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
                           class="ant-select-selector"
                         >
                           <span
-                            class="ant-select-selection-search"
+                            class="ant-select-selection-wrap"
                           >
-                            <input
-                              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="rc_select_TEST_OR_SSR_list"
-                              aria-expanded="false"
-                              aria-haspopup="listbox"
-                              aria-label="Page Size"
-                              aria-owns="rc_select_TEST_OR_SSR_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="rc_select_TEST_OR_SSR"
-                              readonly=""
-                              role="combobox"
-                              style="opacity: 0;"
-                              type="search"
-                              unselectable="on"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-item"
-                            title="10 / page"
-                          >
-                            10 / page
+                            <span
+                              class="ant-select-selection-search"
+                            >
+                              <input
+                                aria-autocomplete="list"
+                                aria-controls="rc_select_TEST_OR_SSR_list"
+                                aria-expanded="false"
+                                aria-haspopup="listbox"
+                                aria-label="Page Size"
+                                aria-owns="rc_select_TEST_OR_SSR_list"
+                                autocomplete="off"
+                                class="ant-select-selection-search-input"
+                                id="rc_select_TEST_OR_SSR"
+                                role="combobox"
+                                type="search"
+                                value=""
+                              />
+                            </span>
+                            <span
+                              class="ant-select-selection-item"
+                              title="10 / page"
+                            >
+                              10 / page
+                            </span>
                           </span>
                         </div>
                         <span
@@ -641,7 +652,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
             >
               基础使用
             </h3>
@@ -652,19 +664,19 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
                 class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
               >
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <form
                     class="ant-form ant-form-horizontal ms-query-form"
@@ -672,14 +684,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                   >
                     <div
                       class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
                     >
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -697,28 +709,28 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                     class="ant-input-group ant-input-group-compact ms-select-query"
                                   >
                                     <span
-                                      class="ant-input-group-wrapper ant-input-search ms-select-query-search"
+                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
                                     >
                                       <span
                                         class="ant-input-wrapper ant-input-group"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined"
                                         >
                                           <input
                                             class="ant-input"
                                             id="MsTableForm_name"
                                             placeholder="请输入实例名称"
-                                            type="text"
+                                            type="search"
                                             value=""
                                           />
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
                                               class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              role="button"
                                               tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -740,34 +752,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                         <span
                                           class="ant-input-group-addon"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-icon-only ant-input-search-button"
+                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
                                             type="button"
                                           >
                                             <span
-                                              aria-label="search"
-                                              class="anticon anticon-search"
-                                              role="img"
+                                              class="ant-btn-icon"
                                             >
-                                              <svg
-                                                aria-hidden="true"
-                                                data-icon="search"
-                                                fill="currentColor"
-                                                focusable="false"
-                                                height="1em"
-                                                viewBox="64 64 896 896"
-                                                width="1em"
+                                              <span
+                                                aria-label="search"
+                                                class="anticon anticon-search"
+                                                role="img"
                                               >
-                                                <path
-                                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                />
-                                              </svg>
+                                                <svg
+                                                  aria-hidden="true"
+                                                  data-icon="search"
+                                                  fill="currentColor"
+                                                  focusable="false"
+                                                  height="1em"
+                                                  viewBox="64 64 896 896"
+                                                  width="1em"
+                                                >
+                                                  <path
+                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                                  />
+                                                </svg>
+                                              </span>
                                             </span>
                                           </button>
                                         </span>
@@ -782,10 +798,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -800,33 +816,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_network_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_network_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_network_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_network"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        网络类型
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_network_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_network_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_network"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          网络类型
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -864,10 +884,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -882,33 +902,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        状态
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_status_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_status_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_status"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          状态
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -954,20 +978,21 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
             </div>
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -1003,7 +1028,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
           >
             <div
               class="ant-row"
-              style="margin: -6px -6px -6px -6px;"
+              style="margin-left: -6px; margin-right: -6px; row-gap: 12px;"
             />
             <div
               class="ms-table-content-footer"
@@ -1106,38 +1131,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `
                     >
                       <div
                         aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
                           class="ant-select-selector"
                         >
                           <span
-                            class="ant-select-selection-search"
+                            class="ant-select-selection-wrap"
                           >
-                            <input
-                              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="rc_select_TEST_OR_SSR_list"
-                              aria-expanded="false"
-                              aria-haspopup="listbox"
-                              aria-label="Page Size"
-                              aria-owns="rc_select_TEST_OR_SSR_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="rc_select_TEST_OR_SSR"
-                              readonly=""
-                              role="combobox"
-                              style="opacity: 0;"
-                              type="search"
-                              unselectable="on"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-item"
-                            title="10 / page"
-                          >
-                            10 / page
+                            <span
+                              class="ant-select-selection-search"
+                            >
+                              <input
+                                aria-autocomplete="list"
+                                aria-controls="rc_select_TEST_OR_SSR_list"
+                                aria-expanded="false"
+                                aria-haspopup="listbox"
+                                aria-label="Page Size"
+                                aria-owns="rc_select_TEST_OR_SSR_list"
+                                autocomplete="off"
+                                class="ant-select-selection-search-input"
+                                id="rc_select_TEST_OR_SSR"
+                                role="combobox"
+                                type="search"
+                                value=""
+                              />
+                            </span>
+                            <span
+                              class="ant-select-selection-item"
+                              title="10 / page"
+                            >
+                              10 / page
+                            </span>
                           </span>
                         </div>
                         <span
@@ -1193,7 +1218,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
         class="ant-form ant-form-inline"
       >
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1228,7 +1253,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1236,7 +1268,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1271,7 +1303,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1279,7 +1318,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1314,7 +1353,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1322,7 +1368,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1357,7 +1403,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1365,7 +1418,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1400,7 +1453,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1408,7 +1468,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1443,7 +1503,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1451,7 +1518,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1486,7 +1553,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1494,7 +1568,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           </div>
         </div>
         <div
-          class="ant-form-item"
+          class="ant-form-item ant-form-item-inline"
         >
           <div
             class="ant-row ant-form-item-row"
@@ -1529,7 +1603,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     />
                     <span
                       class="ant-switch-inner"
-                    />
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
                   </button>
                 </div>
               </div>
@@ -1556,7 +1637,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
             >
               搜索布局
             </h3>
@@ -1576,6 +1658,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
               >
                 <input
                   class="ant-radio-button-input"
+                  name="test-id"
                   type="radio"
                   value="1"
                 />
@@ -1583,7 +1666,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                   class="ant-radio-button-inner"
                 />
               </span>
-              <span>
+              <span
+                class="ant-radio-button-label"
+              >
                 菜单一
               </span>
             </label>
@@ -1595,6 +1680,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
               >
                 <input
                   class="ant-radio-button-input"
+                  name="test-id"
                   type="radio"
                   value="2"
                 />
@@ -1602,7 +1688,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                   class="ant-radio-button-inner"
                 />
               </span>
-              <span>
+              <span
+                class="ant-radio-button-label"
+              >
                 菜单二
               </span>
             </label>
@@ -1614,6 +1702,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
               >
                 <input
                   class="ant-radio-button-input"
+                  name="test-id"
                   type="radio"
                   value="3"
                 />
@@ -1621,7 +1710,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                   class="ant-radio-button-inner"
                 />
               </span>
-              <span>
+              <span
+                class="ant-radio-button-label"
+              >
                 菜单三
               </span>
             </label>
@@ -1632,22 +1723,22 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
                 class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
               >
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <button
-                    class="ant-btn ant-btn-primary"
+                    class="ant-btn ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
                     type="button"
                   >
                     <span>
@@ -1657,7 +1748,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                 </div>
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <form
                     class="ant-form ant-form-horizontal ms-query-form"
@@ -1665,14 +1756,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                   >
                     <div
                       class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
                     >
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -1690,28 +1781,28 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                     class="ant-input-group ant-input-group-compact ms-select-query"
                                   >
                                     <span
-                                      class="ant-input-group-wrapper ant-input-search ms-select-query-search"
+                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
                                     >
                                       <span
                                         class="ant-input-wrapper ant-input-group"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined"
                                         >
                                           <input
                                             class="ant-input"
                                             id="MsTableForm_name"
                                             placeholder="请输入实例名称"
-                                            type="text"
+                                            type="search"
                                             value=""
                                           />
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
                                               class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              role="button"
                                               tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -1733,34 +1824,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                         <span
                                           class="ant-input-group-addon"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-icon-only ant-input-search-button"
+                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
                                             type="button"
                                           >
                                             <span
-                                              aria-label="search"
-                                              class="anticon anticon-search"
-                                              role="img"
+                                              class="ant-btn-icon"
                                             >
-                                              <svg
-                                                aria-hidden="true"
-                                                data-icon="search"
-                                                fill="currentColor"
-                                                focusable="false"
-                                                height="1em"
-                                                viewBox="64 64 896 896"
-                                                width="1em"
+                                              <span
+                                                aria-label="search"
+                                                class="anticon anticon-search"
+                                                role="img"
                                               >
-                                                <path
-                                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                />
-                                              </svg>
+                                                <svg
+                                                  aria-hidden="true"
+                                                  data-icon="search"
+                                                  fill="currentColor"
+                                                  focusable="false"
+                                                  height="1em"
+                                                  viewBox="64 64 896 896"
+                                                  width="1em"
+                                                >
+                                                  <path
+                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                                  />
+                                                </svg>
+                                              </span>
                                             </span>
                                           </button>
                                         </span>
@@ -1775,10 +1870,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -1793,33 +1888,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_network_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_network_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_network_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_network"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        网络类型
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_network_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_network_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_network"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          网络类型
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -1857,10 +1956,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -1875,33 +1974,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        状态
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_status_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_status_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_status"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          状态
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -1947,17 +2050,16 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
             </div>
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
               >
                 <div
                   class="ant-space-item"
-                  style="margin-right: 8px;"
                 >
                   <button
-                    class="ant-btn ant-btn-default"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
                     type="button"
                   >
                     <span>
@@ -1967,10 +2069,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                 </div>
                 <div
                   class="ant-space-item"
-                  style="margin-right: 8px;"
                 >
                   <button
-                    class="ant-btn ant-btn-default"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
                     type="button"
                   >
                     <span>
@@ -1980,14 +2081,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                 </div>
                 <div
                   class="ant-space-item"
-                  style="margin-right: 8px;"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -2015,27 +2116,32 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
                     type="button"
                   >
                     <span
-                      aria-label="fullscreen"
-                      class="anticon anticon-fullscreen"
-                      role="img"
+                      class="ant-btn-icon"
                     >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="fullscreen"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
+                      <span
+                        aria-label="fullscreen"
+                        class="anticon anticon-fullscreen"
+                        role="img"
                       >
-                        <path
-                          d="M290 236.4l43.9-43.9a8.01 8.01 0 00-4.7-13.6L169 160c-5.1-.6-9.5 3.7-8.9 8.9L179 329.1c.8 6.6 8.9 9.4 13.6 4.7l43.7-43.7L370 423.7c3.1 3.1 8.2 3.1 11.3 0l42.4-42.3c3.1-3.1 3.1-8.2 0-11.3L290 236.4zm352.7 187.3c3.1 3.1 8.2 3.1 11.3 0l133.7-133.6 43.7 43.7a8.01 8.01 0 0013.6-4.7L863.9 169c.6-5.1-3.7-9.5-8.9-8.9L694.8 179c-6.6.8-9.4 8.9-4.7 13.6l43.9 43.9L600.3 370a8.03 8.03 0 000 11.3l42.4 42.4zM845 694.9c-.8-6.6-8.9-9.4-13.6-4.7l-43.7 43.7L654 600.3a8.03 8.03 0 00-11.3 0l-42.4 42.3a8.03 8.03 0 000 11.3L734 787.6l-43.9 43.9a8.01 8.01 0 004.7 13.6L855 864c5.1.6 9.5-3.7 8.9-8.9L845 694.9zm-463.7-94.6a8.03 8.03 0 00-11.3 0L236.3 733.9l-43.7-43.7a8.01 8.01 0 00-13.6 4.7L160.1 855c-.6 5.1 3.7 9.5 8.9 8.9L329.2 845c6.6-.8 9.4-8.9 4.7-13.6L290 787.6 423.7 654c3.1-3.1 3.1-8.2 0-11.3l-42.4-42.4z"
-                        />
-                      </svg>
+                        <svg
+                          aria-hidden="true"
+                          data-icon="fullscreen"
+                          fill="currentColor"
+                          focusable="false"
+                          height="1em"
+                          viewBox="64 64 896 896"
+                          width="1em"
+                        >
+                          <path
+                            d="M290 236.4l43.9-43.9a8.01 8.01 0 00-4.7-13.6L169 160c-5.1-.6-9.5 3.7-8.9 8.9L179 329.1c.8 6.6 8.9 9.4 13.6 4.7l43.7-43.7L370 423.7c3.1 3.1 8.2 3.1 11.3 0l42.4-42.3c3.1-3.1 3.1-8.2 0-11.3L290 236.4zm352.7 187.3c3.1 3.1 8.2 3.1 11.3 0l133.7-133.6 43.7 43.7a8.01 8.01 0 0013.6-4.7L863.9 169c.6-5.1-3.7-9.5-8.9-8.9L694.8 179c-6.6.8-9.4 8.9-4.7 13.6l43.9 43.9L600.3 370a8.03 8.03 0 000 11.3l42.4 42.4zM845 694.9c-.8-6.6-8.9-9.4-13.6-4.7l-43.7 43.7L654 600.3a8.03 8.03 0 00-11.3 0l-42.4 42.3a8.03 8.03 0 000 11.3L734 787.6l-43.9 43.9a8.01 8.01 0 004.7 13.6L855 864c5.1.6 9.5-3.7 8.9-8.9L845 694.9zm-463.7-94.6a8.03 8.03 0 00-11.3 0L236.3 733.9l-43.7-43.7a8.01 8.01 0 00-13.6 4.7L160.1 855c-.6 5.1 3.7 9.5 8.9 8.9L329.2 845c6.6-.8 9.4-8.9 4.7-13.6L290 787.6 423.7 654c3.1-3.1 3.1-8.2 0-11.3l-42.4-42.4z"
+                          />
+                        </svg>
+                      </span>
                     </span>
                   </button>
                 </div>
@@ -2051,7 +2157,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
           >
             <div
               class="ant-row"
-              style="margin: -6px -6px -6px -6px;"
+              style="margin-left: -6px; margin-right: -6px; row-gap: 12px;"
             />
             <div
               class="ms-table-content-footer"
@@ -2154,38 +2260,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
                     >
                       <div
                         aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
                           class="ant-select-selector"
                         >
                           <span
-                            class="ant-select-selection-search"
+                            class="ant-select-selection-wrap"
                           >
-                            <input
-                              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="rc_select_TEST_OR_SSR_list"
-                              aria-expanded="false"
-                              aria-haspopup="listbox"
-                              aria-label="Page Size"
-                              aria-owns="rc_select_TEST_OR_SSR_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="rc_select_TEST_OR_SSR"
-                              readonly=""
-                              role="combobox"
-                              style="opacity: 0;"
-                              type="search"
-                              unselectable="on"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-item"
-                            title="10 / page"
-                          >
-                            10 / page
+                            <span
+                              class="ant-select-selection-search"
+                            >
+                              <input
+                                aria-autocomplete="list"
+                                aria-controls="rc_select_TEST_OR_SSR_list"
+                                aria-expanded="false"
+                                aria-haspopup="listbox"
+                                aria-label="Page Size"
+                                aria-owns="rc_select_TEST_OR_SSR_list"
+                                autocomplete="off"
+                                class="ant-select-selection-search-input"
+                                id="rc_select_TEST_OR_SSR"
+                                role="combobox"
+                                type="search"
+                                value=""
+                              />
+                            </span>
+                            <span
+                              class="ant-select-selection-item"
+                              title="10 / page"
+                            >
+                              10 / page
+                            </span>
                           </span>
                         </div>
                         <span
@@ -2247,7 +2353,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
             >
               骨架加载
             </h3>
@@ -2258,19 +2365,19 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
                 class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
               >
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <form
                     class="ant-form ant-form-horizontal ms-query-form"
@@ -2278,14 +2385,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                   >
                     <div
                       class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
                     >
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -2303,28 +2410,28 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                     class="ant-input-group ant-input-group-compact ms-select-query"
                                   >
                                     <span
-                                      class="ant-input-group-wrapper ant-input-search ms-select-query-search"
+                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
                                     >
                                       <span
                                         class="ant-input-wrapper ant-input-group"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined"
                                         >
                                           <input
                                             class="ant-input"
                                             id="MsTableForm_name"
                                             placeholder="请输入实例名称"
-                                            type="text"
+                                            type="search"
                                             value=""
                                           />
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
                                               class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              role="button"
                                               tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -2346,34 +2453,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                         <span
                                           class="ant-input-group-addon"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-icon-only ant-input-search-button"
+                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
                                             type="button"
                                           >
                                             <span
-                                              aria-label="search"
-                                              class="anticon anticon-search"
-                                              role="img"
+                                              class="ant-btn-icon"
                                             >
-                                              <svg
-                                                aria-hidden="true"
-                                                data-icon="search"
-                                                fill="currentColor"
-                                                focusable="false"
-                                                height="1em"
-                                                viewBox="64 64 896 896"
-                                                width="1em"
+                                              <span
+                                                aria-label="search"
+                                                class="anticon anticon-search"
+                                                role="img"
                                               >
-                                                <path
-                                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                />
-                                              </svg>
+                                                <svg
+                                                  aria-hidden="true"
+                                                  data-icon="search"
+                                                  fill="currentColor"
+                                                  focusable="false"
+                                                  height="1em"
+                                                  viewBox="64 64 896 896"
+                                                  width="1em"
+                                                >
+                                                  <path
+                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                                  />
+                                                </svg>
+                                              </span>
                                             </span>
                                           </button>
                                         </span>
@@ -2388,10 +2499,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -2406,33 +2517,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_network_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_network_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_network_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_network"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        网络类型
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_network_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_network_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_network"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          网络类型
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -2470,10 +2585,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -2488,33 +2603,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        状态
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_status_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_status_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_status"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          状态
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -2560,20 +2679,21 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
             </div>
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -2603,11 +2723,11 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
         </div>
         <div
           class="ant-row"
-          style="margin: -6px -6px -6px -6px;"
+          style="margin-left: -6px; margin-right: -6px; row-gap: 12px;"
         >
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2620,7 +2740,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2633,7 +2753,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2646,7 +2766,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2659,7 +2779,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2672,7 +2792,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2685,7 +2805,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2698,7 +2818,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2711,7 +2831,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2724,7 +2844,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2737,7 +2857,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2750,7 +2870,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
           </div>
           <div
             class="ant-col ant-col-xl-12 ant-col-xxl-6"
-            style="padding: 6px 6px 6px 6px;"
+            style="padding-left: 6px; padding-right: 6px;"
           >
             <div
               class="ant-skeleton ant-skeleton-element ant-skeleton-active ant-skeleton-block"
@@ -2863,38 +2983,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `
                 >
                   <div
                     aria-label="Page Size"
-                    class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                    class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
                   >
                     <div
                       class="ant-select-selector"
                     >
                       <span
-                        class="ant-select-selection-search"
+                        class="ant-select-selection-wrap"
                       >
-                        <input
-                          aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                          aria-autocomplete="list"
-                          aria-controls="rc_select_TEST_OR_SSR_list"
-                          aria-expanded="false"
-                          aria-haspopup="listbox"
-                          aria-label="Page Size"
-                          aria-owns="rc_select_TEST_OR_SSR_list"
-                          autocomplete="off"
-                          class="ant-select-selection-search-input"
-                          id="rc_select_TEST_OR_SSR"
-                          readonly=""
-                          role="combobox"
-                          style="opacity: 0;"
-                          type="search"
-                          unselectable="on"
-                          value=""
-                        />
-                      </span>
-                      <span
-                        class="ant-select-selection-item"
-                        title="10 / page"
-                      >
-                        10 / page
+                        <span
+                          class="ant-select-selection-search"
+                        >
+                          <input
+                            aria-autocomplete="list"
+                            aria-controls="rc_select_TEST_OR_SSR_list"
+                            aria-expanded="false"
+                            aria-haspopup="listbox"
+                            aria-label="Page Size"
+                            aria-owns="rc_select_TEST_OR_SSR_list"
+                            autocomplete="off"
+                            class="ant-select-selection-search-input"
+                            id="rc_select_TEST_OR_SSR"
+                            role="combobox"
+                            type="search"
+                            value=""
+                          />
+                        </span>
+                        <span
+                          class="ant-select-selection-item"
+                          title="10 / page"
+                        >
+                          10 / page
+                        </span>
                       </span>
                     </div>
                     <span
@@ -2954,7 +3074,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
             >
               轮询请求
             </h3>
@@ -2965,19 +3086,19 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
                 class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
               >
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <form
                     class="ant-form ant-form-horizontal ms-query-form"
@@ -2985,14 +3106,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                   >
                     <div
                       class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
                     >
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -3010,28 +3131,28 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                     class="ant-input-group ant-input-group-compact ms-select-query"
                                   >
                                     <span
-                                      class="ant-input-group-wrapper ant-input-search ms-select-query-search"
+                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
                                     >
                                       <span
                                         class="ant-input-wrapper ant-input-group"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined"
                                         >
                                           <input
                                             class="ant-input"
                                             id="MsTableForm_name"
                                             placeholder="请输入实例名称"
-                                            type="text"
+                                            type="search"
                                             value=""
                                           />
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
                                               class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              role="button"
                                               tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -3053,34 +3174,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                         <span
                                           class="ant-input-group-addon"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-icon-only ant-input-search-button"
+                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
                                             type="button"
                                           >
                                             <span
-                                              aria-label="search"
-                                              class="anticon anticon-search"
-                                              role="img"
+                                              class="ant-btn-icon"
                                             >
-                                              <svg
-                                                aria-hidden="true"
-                                                data-icon="search"
-                                                fill="currentColor"
-                                                focusable="false"
-                                                height="1em"
-                                                viewBox="64 64 896 896"
-                                                width="1em"
+                                              <span
+                                                aria-label="search"
+                                                class="anticon anticon-search"
+                                                role="img"
                                               >
-                                                <path
-                                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                />
-                                              </svg>
+                                                <svg
+                                                  aria-hidden="true"
+                                                  data-icon="search"
+                                                  fill="currentColor"
+                                                  focusable="false"
+                                                  height="1em"
+                                                  viewBox="64 64 896 896"
+                                                  width="1em"
+                                                >
+                                                  <path
+                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                                  />
+                                                </svg>
+                                              </span>
                                             </span>
                                           </button>
                                         </span>
@@ -3095,10 +3220,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -3113,33 +3238,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_network_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_network_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_network_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_network"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        网络类型
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_network_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_network_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_network"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          网络类型
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -3177,10 +3306,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -3195,33 +3324,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        状态
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_status_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_status_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_status"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          状态
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -3267,20 +3400,21 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
             </div>
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -3316,7 +3450,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
           >
             <div
               class="ant-row"
-              style="margin: -6px -6px -6px -6px;"
+              style="margin-left: -6px; margin-right: -6px; row-gap: 12px;"
             />
             <div
               class="ms-table-content-footer"
@@ -3419,38 +3553,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `
                     >
                       <div
                         aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
                           class="ant-select-selector"
                         >
                           <span
-                            class="ant-select-selection-search"
+                            class="ant-select-selection-wrap"
                           >
-                            <input
-                              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="rc_select_TEST_OR_SSR_list"
-                              aria-expanded="false"
-                              aria-haspopup="listbox"
-                              aria-label="Page Size"
-                              aria-owns="rc_select_TEST_OR_SSR_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="rc_select_TEST_OR_SSR"
-                              readonly=""
-                              role="combobox"
-                              style="opacity: 0;"
-                              type="search"
-                              unselectable="on"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-item"
-                            title="10 / page"
-                          >
-                            10 / page
+                            <span
+                              class="ant-select-selection-search"
+                            >
+                              <input
+                                aria-autocomplete="list"
+                                aria-controls="rc_select_TEST_OR_SSR_list"
+                                aria-expanded="false"
+                                aria-haspopup="listbox"
+                                aria-label="Page Size"
+                                aria-owns="rc_select_TEST_OR_SSR_list"
+                                autocomplete="off"
+                                class="ant-select-selection-search-input"
+                                id="rc_select_TEST_OR_SSR"
+                                role="combobox"
+                                type="search"
+                                value=""
+                              />
+                            </span>
+                            <span
+                              class="ant-select-selection-item"
+                              title="10 / page"
+                            >
+                              10 / page
+                            </span>
                           </span>
                         </div>
                         <span
@@ -3512,11 +3646,12 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             class="ant-radio-wrapper ant-radio-wrapper-checked"
           >
             <span
-              class="ant-radio ant-radio-checked"
+              class="ant-radio ant-wave-target ant-radio-checked"
             >
               <input
                 checked=""
                 class="ant-radio-input"
+                name="test-id"
                 type="radio"
                 value="query"
               />
@@ -3524,7 +3659,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                 class="ant-radio-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-label"
+            >
               query（前管常规场景）
             </span>
           </label>
@@ -3532,10 +3669,11 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             class="ant-radio-wrapper"
           >
             <span
-              class="ant-radio"
+              class="ant-radio ant-wave-target"
             >
               <input
                 class="ant-radio-input"
+                name="test-id"
                 type="radio"
                 value="filter"
               />
@@ -3543,7 +3681,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                 class="ant-radio-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-label"
+            >
               filter（前管复杂场景）
             </span>
           </label>
@@ -3551,10 +3691,11 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             class="ant-radio-wrapper"
           >
             <span
-              class="ant-radio"
+              class="ant-radio ant-wave-target"
             >
               <input
                 class="ant-radio-input"
+                name="test-id"
                 type="radio"
                 value="light-query"
               />
@@ -3562,7 +3703,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                 class="ant-radio-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-label"
+            >
               light-query（前管简单场景，无工具栏）
             </span>
           </label>
@@ -3570,10 +3713,11 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             class="ant-radio-wrapper"
           >
             <span
-              class="ant-radio"
+              class="ant-radio ant-wave-target"
             >
               <input
                 class="ant-radio-input"
+                name="test-id"
                 type="radio"
                 value="light-query-right"
               />
@@ -3581,7 +3725,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                 class="ant-radio-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-label"
+            >
               light-query-right（前管简单场景，搜索靠右）
             </span>
           </label>
@@ -3589,10 +3735,11 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             class="ant-radio-wrapper"
           >
             <span
-              class="ant-radio"
+              class="ant-radio ant-wave-target"
             >
               <input
                 class="ant-radio-input"
+                name="test-id"
                 type="radio"
                 value="search"
               />
@@ -3600,7 +3747,9 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                 class="ant-radio-inner"
               />
             </span>
-            <span>
+            <span
+              class="ant-radio-label"
+            >
               search（后管场景）
             </span>
           </label>
@@ -3625,7 +3774,8 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             class="ms-title"
           >
             <h3
-              class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line ms-title-text ms-title-large"
+              aria-describedby="test-id"
+              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line ms-title-text ms-title-large"
             >
               搜索类型
             </h3>
@@ -3636,19 +3786,19 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
         >
           <div
             class="ant-row ant-row-no-wrap ant-row-space-between ant-row-top"
-            style="margin: -4px -4px -4px -4px; padding-bottom: 16px;"
+            style="margin-left: -4px; margin-right: -4px; row-gap: 8px; padding-bottom: 16px;"
           >
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
                 class="ant-row ant-row-no-wrap ant-row-top"
-                style="margin: -4px -4px -4px -4px;"
+                style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
               >
                 <div
                   class="ant-col"
-                  style="padding: 4px 4px 4px 4px;"
+                  style="padding-left: 4px; padding-right: 4px;"
                 >
                   <form
                     class="ant-form ant-form-horizontal ms-query-form"
@@ -3656,14 +3806,14 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                   >
                     <div
                       class="ant-row"
-                      style="margin: -4px -4px -4px -4px;"
+                      style="margin-left: -4px; margin-right: -4px; row-gap: 8px;"
                     >
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -3681,37 +3831,41 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                     class="ant-input-group ant-input-group-compact ms-select-query"
                                   >
                                     <div
-                                      class="ant-select ms-select-query-select ant-select-single ant-select-show-arrow"
+                                      class="ant-select ant-select-outlined ms-select-query-select ant-select-single ant-select-show-arrow"
                                       data-testid="ms-query-merged-select"
                                     >
                                       <div
                                         class="ant-select-selector"
                                       >
                                         <span
-                                          class="ant-select-selection-search"
+                                          class="ant-select-selection-wrap"
                                         >
-                                          <input
-                                            aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                                            aria-autocomplete="list"
-                                            aria-controls="rc_select_TEST_OR_SSR_list"
-                                            aria-haspopup="listbox"
-                                            aria-owns="rc_select_TEST_OR_SSR_list"
-                                            autocomplete="off"
-                                            class="ant-select-selection-search-input"
-                                            id="rc_select_TEST_OR_SSR"
-                                            readonly=""
-                                            role="combobox"
-                                            style="opacity: 0;"
-                                            type="search"
-                                            unselectable="on"
-                                            value=""
-                                          />
-                                        </span>
-                                        <span
-                                          class="ant-select-selection-item"
-                                          title="实例名称"
-                                        >
-                                          实例名称
+                                          <span
+                                            class="ant-select-selection-search"
+                                          >
+                                            <input
+                                              aria-autocomplete="list"
+                                              aria-controls="rc_select_TEST_OR_SSR_list"
+                                              aria-expanded="false"
+                                              aria-haspopup="listbox"
+                                              aria-owns="rc_select_TEST_OR_SSR_list"
+                                              autocomplete="off"
+                                              class="ant-select-selection-search-input"
+                                              id="rc_select_TEST_OR_SSR"
+                                              readonly=""
+                                              role="combobox"
+                                              style="opacity: 0;"
+                                              type="search"
+                                              unselectable="on"
+                                              value=""
+                                            />
+                                          </span>
+                                          <span
+                                            class="ant-select-selection-item"
+                                            title="实例名称"
+                                          >
+                                            实例名称
+                                          </span>
                                         </span>
                                       </div>
                                       <span
@@ -3742,28 +3896,28 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                       </span>
                                     </div>
                                     <span
-                                      class="ant-input-group-wrapper ant-input-search ms-select-query-search"
+                                      class="ant-input-group-wrapper ant-input-group-wrapper-outlined ant-input-search ms-select-query-search"
                                     >
                                       <span
                                         class="ant-input-wrapper ant-input-group"
                                       >
                                         <span
-                                          class="ant-input-affix-wrapper"
+                                          class="ant-input-affix-wrapper ant-input-outlined"
                                         >
                                           <input
                                             class="ant-input"
                                             id="MsTableForm_name"
                                             placeholder="请输入实例名称"
-                                            type="text"
+                                            type="search"
                                             value=""
                                           />
                                           <span
                                             class="ant-input-suffix"
                                           >
-                                            <span
+                                            <button
                                               class="ant-input-clear-icon ant-input-clear-icon-hidden"
-                                              role="button"
                                               tabindex="-1"
+                                              type="button"
                                             >
                                               <span
                                                 aria-label="close-circle"
@@ -3785,34 +3939,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                                   />
                                                 </svg>
                                               </span>
-                                            </span>
+                                            </button>
                                           </span>
                                         </span>
                                         <span
                                           class="ant-input-group-addon"
                                         >
                                           <button
-                                            class="ant-btn ant-btn-default ant-btn-icon-only ant-input-search-button"
+                                            class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
                                             type="button"
                                           >
                                             <span
-                                              aria-label="search"
-                                              class="anticon anticon-search"
-                                              role="img"
+                                              class="ant-btn-icon"
                                             >
-                                              <svg
-                                                aria-hidden="true"
-                                                data-icon="search"
-                                                fill="currentColor"
-                                                focusable="false"
-                                                height="1em"
-                                                viewBox="64 64 896 896"
-                                                width="1em"
+                                              <span
+                                                aria-label="search"
+                                                class="anticon anticon-search"
+                                                role="img"
                                               >
-                                                <path
-                                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                                />
-                                              </svg>
+                                                <svg
+                                                  aria-hidden="true"
+                                                  data-icon="search"
+                                                  fill="currentColor"
+                                                  focusable="false"
+                                                  height="1em"
+                                                  viewBox="64 64 896 896"
+                                                  width="1em"
+                                                >
+                                                  <path
+                                                    d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                                                  />
+                                                </svg>
+                                              </span>
                                             </span>
                                           </button>
                                         </span>
@@ -3827,10 +3985,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -3845,33 +4003,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_network_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_network_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_network_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_network"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        网络类型
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_network_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_network_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_network"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          网络类型
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -3909,10 +4071,10 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                       </div>
                       <div
                         class="ant-col"
-                        style="padding: 4px 4px 4px 4px;"
+                        style="padding-left: 4px; padding-right: 4px;"
                       >
                         <div
-                          class="ant-form-item"
+                          class="ant-form-item ant-form-item-horizontal"
                         >
                           <div
                             class="ant-row ant-form-item-row"
@@ -3927,33 +4089,37 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                                   class="ant-form-item-control-input-content"
                                 >
                                   <div
-                                    class="ant-select ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+                                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
                                     style="min-width: 140px; width: 100%;"
                                   >
                                     <div
                                       class="ant-select-selector"
                                     >
                                       <span
-                                        class="ant-select-selection-search"
+                                        class="ant-select-selection-wrap"
                                       >
-                                        <input
-                                          aria-activedescendant="MsTableForm_status_list_0"
-                                          aria-autocomplete="list"
-                                          aria-controls="MsTableForm_status_list"
-                                          aria-haspopup="listbox"
-                                          aria-owns="MsTableForm_status_list"
-                                          autocomplete="off"
-                                          class="ant-select-selection-search-input"
-                                          id="MsTableForm_status"
-                                          role="combobox"
-                                          type="search"
-                                          value=""
-                                        />
-                                      </span>
-                                      <span
-                                        class="ant-select-selection-placeholder"
-                                      >
-                                        状态
+                                        <span
+                                          class="ant-select-selection-search"
+                                        >
+                                          <input
+                                            aria-autocomplete="list"
+                                            aria-controls="MsTableForm_status_list"
+                                            aria-expanded="false"
+                                            aria-haspopup="listbox"
+                                            aria-owns="MsTableForm_status_list"
+                                            autocomplete="off"
+                                            class="ant-select-selection-search-input"
+                                            id="MsTableForm_status"
+                                            role="combobox"
+                                            type="search"
+                                            value=""
+                                          />
+                                        </span>
+                                        <span
+                                          class="ant-select-selection-placeholder"
+                                        >
+                                          状态
+                                        </span>
                                       </span>
                                     </div>
                                     <span
@@ -3999,20 +4165,21 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
             </div>
             <div
               class="ant-col"
-              style="padding: 4px 4px 4px 4px;"
+              style="padding-left: 4px; padding-right: 4px;"
             >
               <div
-                class="ant-space ant-space-horizontal ant-space-align-center"
+                class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small"
               >
                 <div
                   class="ant-space-item"
                 >
                   <button
-                    class="ant-btn ant-btn-default ant-btn-icon-only ant-btn-loading"
+                    aria-describedby="test-id"
+                    class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-loading"
                     type="button"
                   >
                     <span
-                      class="ant-btn-loading-icon"
+                      class="ant-btn-icon ant-btn-loading-icon"
                     >
                       <span
                         aria-label="loading"
@@ -4048,7 +4215,7 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
           >
             <div
               class="ant-row"
-              style="margin: -6px -6px -6px -6px;"
+              style="margin-left: -6px; margin-right: -6px; row-gap: 12px;"
             />
             <div
               class="ms-table-content-footer"
@@ -4151,38 +4318,38 @@ exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
                     >
                       <div
                         aria-label="Page Size"
-                        class="ant-select ant-select-sm ant-pagination-options-size-changer ant-select-single ant-select-show-arrow"
+                        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer ant-select-single ant-select-show-arrow ant-select-show-search"
                       >
                         <div
                           class="ant-select-selector"
                         >
                           <span
-                            class="ant-select-selection-search"
+                            class="ant-select-selection-wrap"
                           >
-                            <input
-                              aria-activedescendant="rc_select_TEST_OR_SSR_list_0"
-                              aria-autocomplete="list"
-                              aria-controls="rc_select_TEST_OR_SSR_list"
-                              aria-expanded="false"
-                              aria-haspopup="listbox"
-                              aria-label="Page Size"
-                              aria-owns="rc_select_TEST_OR_SSR_list"
-                              autocomplete="off"
-                              class="ant-select-selection-search-input"
-                              id="rc_select_TEST_OR_SSR"
-                              readonly=""
-                              role="combobox"
-                              style="opacity: 0;"
-                              type="search"
-                              unselectable="on"
-                              value=""
-                            />
-                          </span>
-                          <span
-                            class="ant-select-selection-item"
-                            title="10 / page"
-                          >
-                            10 / page
+                            <span
+                              class="ant-select-selection-search"
+                            >
+                              <input
+                                aria-autocomplete="list"
+                                aria-controls="rc_select_TEST_OR_SSR_list"
+                                aria-expanded="false"
+                                aria-haspopup="listbox"
+                                aria-label="Page Size"
+                                aria-owns="rc_select_TEST_OR_SSR_list"
+                                autocomplete="off"
+                                class="ant-select-selection-search-input"
+                                id="rc_select_TEST_OR_SSR"
+                                role="combobox"
+                                type="search"
+                                value=""
+                              />
+                            </span>
+                            <span
+                              class="ant-select-selection-item"
+                              title="10 / page"
+                            >
+                              10 / page
+                            </span>
                           </span>
                         </div>
                         <span
