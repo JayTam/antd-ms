@@ -1,4 +1,4 @@
-import { MsRequest } from '@jaytam/antd-ms/utils';
+import { MsRequest } from '@jaytam/request-ms';
 
 export const request = new MsRequest({});
 

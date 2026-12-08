@@ -1,7 +1,7 @@
 import type { MsFormProps, MsTableProps } from '@jaytam/antd-ms';
 import { get, isArray, isFunction, isNil, isObject, isString, isUndefined, omit } from 'lodash-es';
 
-import { MsRequest } from '@jaytam/antd-ms/utils';
+import { MsRequest } from '@jaytam/request-ms';
 import type { FormRule } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 

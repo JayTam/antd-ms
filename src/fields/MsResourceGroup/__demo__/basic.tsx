@@ -1,4 +1,4 @@
-import { MsField, request } from '@jaytam/antd-ms';
+import { MsField } from '@jaytam/antd-ms';
 import { departmentData, departmentResourceData, resourceGroupData } from './request';
 
 // 资源分组列表

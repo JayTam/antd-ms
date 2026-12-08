@@ -38,7 +38,7 @@ export function AppRoot({ children }) {
 ## 4. 已删除 / 废弃面
 
 - Phase A0 删除的低使用组件与 `ms-flow` / `ms-gantt` 子包：见升级方案 §7 A0。
-- **`@jaytam/request-ms` / `MsRequest` 再导出已移除**。请改为宿主自管请求层，或直接依赖已废弃的 request-ms（不随 3.0 维护）。
+- **`MsRequest` 不再从 `@jaytam/antd-ms` / `@jaytam/antd-ms/utils` 再导出**。请改为宿主自管请求层；仓库内废弃的 `@jaytam/request-ms` 仅供库内个别服务与文档 demo 过渡，不纳入 3.0 洋葱发布。
 
 ## 5. Form.List / onFinish（antd 6）
 
