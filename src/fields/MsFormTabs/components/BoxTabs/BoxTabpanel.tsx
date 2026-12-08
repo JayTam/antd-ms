@@ -1,4 +1,4 @@
-import type { MsTabsProps } from '@jaytam/antd-ms';
+import type { TabsProps } from 'antd';
 import { useMutationObserver } from 'ahooks';
 import { ConfigProvider } from 'antd';
 
@@ -7,7 +7,7 @@ import { useContext, useRef } from 'react';
 
 type ArrayElementType<ArrayType> = ArrayType extends (infer ElementType)[] ? ElementType : never;
 
-type BoxTabpanelProps = ArrayElementType<MsTabsProps['items']> & {
+type BoxTabpanelProps = ArrayElementType<TabsProps['items']> & {
   tabsId?: number;
 };
 

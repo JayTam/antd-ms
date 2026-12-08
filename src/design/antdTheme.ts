@@ -30,7 +30,7 @@ export type AntdMsTheme = {
   components?: Record<string, any>;
 };
 
-/** 产品色：Tabs 等 L2 与 MsTabs Less 对齐的轻量映射 */
+/** 产品色：Tabs 等 L2 与历史 Tabs Less 对齐的轻量映射 */
 const PRODUCT_TAB_ITEM = '#78858F';
 const PRODUCT_TAB_HOVER = '#20242E';
 

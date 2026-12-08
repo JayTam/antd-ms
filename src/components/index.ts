@@ -13,12 +13,8 @@ export type {
   MsDescriptionsColumns,
   MsDescriptionsProps,
 } from './MsDescriptions';
-export { default as MsDocTips } from './MsDocTips';
-export type { MsDocTipsProps } from './MsDocTips';
 export { default as MsDrawer } from './MsDrawer';
 export type { MsDrawerProps, MsDrawerHandlerType } from './MsDrawer';
-export { default as MsDropdown } from './MsDropdown';
-export type { MsDropDownProps } from './MsDropdown';
 export { default as MsEmpty } from './MsEmpty';
 export type { MsEmptyProps } from './MsEmpty';
 
@@ -34,8 +30,6 @@ export type {
   MsFormStepItemType,
 } from './MsForm';
 export { default as MsIconFont } from './MsIconFont';
-export { default as MsInstance } from './MsInstance';
-export type { MsInstanceColumnType, MsInstanceColumns, MsInstanceProps } from './MsInstance';
 export { default as MsLayout } from './MsLayout';
 export type { MsLayoutRouteType, MsLayoutRoutes, RoutesItem } from './MsLayout';
 export { default as MsModal } from './MsModal';
@@ -63,8 +57,4 @@ export type {
   MsTableSearchType,
   MsTableToolbarType,
 } from './MsTable';
-export { default as MsTabs } from './MsTabs';
-export type { MsTabsProps } from './MsTabs';
 export { default as MsTitle } from './MsTitle';
-export { default as MsVerify } from './MsVerify';
-export type { MsVerifyProps } from './MsVerify';

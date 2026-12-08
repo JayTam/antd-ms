@@ -1,7 +1,6 @@
-import type { ButtonProps, PopconfirmProps } from 'antd';
+import type { ButtonProps, DropDownProps, PopconfirmProps } from 'antd';
 import type { MsActionButtonProps } from './Components/MsActionButton/types';
 import type { ReactNode } from 'react';
-import type { MsDropDownProps } from '@jaytam/antd-ms';
 
 /** items 配置操作按钮 */
 export type MsActionsItemType = {
@@ -73,7 +72,7 @@ export interface MsActionsProps {
   /** 重写更多按钮，文案+图标 */
   moreRender?: ReactNode;
   /** 更多下拉菜单 */
-  moreDropDownProps?: Omit<MsDropDownProps, 'menu'>;
+  moreDropDownProps?: Omit<DropDownProps, 'menu'>;
   /** 当更多下拉菜单只有一项时，展开这一项不收起在更多按钮中 */
   expendMoreWhenSingle?: boolean;
 }

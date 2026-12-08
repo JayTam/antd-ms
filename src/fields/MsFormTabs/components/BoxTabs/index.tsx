@@ -1,4 +1,3 @@
-import type { MsTabsProps } from '@jaytam/antd-ms';
 import { useControllableValue, useMount } from 'ahooks';
 import BoxTab from './BoxTab';
 import { useRef } from 'react';
@@ -9,7 +8,7 @@ import './index.less';
 import FormTabsAddButton from '../FormTabsAddButton/index';
 import type { FormTabsProps } from '../../types';
 
-export type BoxTabsProps = Omit<MsTabsProps, 'type'> & {
+export type BoxTabsProps = Omit<TabsProps, 'type'> & {
   type?: TabsProps['type'] | 'editable-box';
   editType?: 'box' | 'card';
   fields?: any;

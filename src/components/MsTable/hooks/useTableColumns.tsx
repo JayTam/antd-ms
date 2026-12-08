@@ -1,7 +1,6 @@
 import { QuestionCircleOutlined } from '@ant-design/icons';
-import { MsInstance } from '@jaytam/antd-ms/components';
 import { cloneDeepWithReactNode, emptyTextRender, valueEnumToOptions } from '@jaytam/antd-ms/utils';
-import { Skeleton, Tooltip } from 'antd';
+import { Skeleton, Tooltip, Typography } from 'antd';
 import { isArray, isFunction, isNil, isObject } from 'lodash-es';
 import MsStatus from '../../MsStatus';
 import { MULTIPLE_SELECT_MULTIPLE_FILTER, SINGLE_SELECT_TABLE_FILTER } from '../constants';
@@ -205,9 +204,13 @@ function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraPr
           }
         }
 
-        // 复制按钮
+        // 复制按钮（原 MsInstance copyable 列行为等价：文本 + 一键复制）
         if (column.copyable) {
-          resultNode = <MsInstance columns={[{ title: resultText, copyable: true }]} />;
+          resultNode = (
+            <Typography.Text copyable={{ text: String(resultText ?? '') }}>
+              {resultNode ?? resultText}
+            </Typography.Text>
+          );
         }
 
         // Tooltip 显示省略

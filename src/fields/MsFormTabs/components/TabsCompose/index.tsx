@@ -1,4 +1,4 @@
-import { MsTabs } from '@jaytam/antd-ms';
+import { Tabs } from 'antd';
 import type { BoxTabsProps } from '../BoxTabs';
 import BoxTabs from '../BoxTabs';
 
@@ -11,7 +11,7 @@ function TabsCompose(props: TabsWrapperProps) {
     return <BoxTabs {...props} type="editable-box" />;
   }
 
-  return <MsTabs {...rest} type="editable-card" />;
+  return <Tabs {...rest} type="editable-card" />;
 }
 
 export default TabsCompose;

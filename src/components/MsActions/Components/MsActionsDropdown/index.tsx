@@ -1,4 +1,4 @@
-import { MsDropdown } from '@jaytam/antd-ms';
+import { Dropdown } from 'antd';
 import MsActionButton from '../MsActionButton';
 import { MsArrowDownSmOutlined, MsMoreHorizontalOutlined } from '@jaytam/icons';
 import type { MsActionsDropdownProps } from './types';
@@ -24,7 +24,7 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
   // actionsType=button，moreType=ellipsis，按钮样式省略类型，更多和最后一个按钮需要靠近
   if (moreType == 'ellipsis' && actionsType === 'button') {
     return (
-      <MsDropdown
+      <Dropdown
         menu={{ rootClassName: 'ms-actions-dropdown-menu', items: menuItems }}
         placement="bottomRight"
       >
@@ -35,7 +35,7 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
         >
           <MsMoreHorizontalOutlined style={{ marginLeft: 0 }} />
         </MsActionButton>
-      </MsDropdown>
+      </Dropdown>
     );
   }
 
@@ -56,14 +56,14 @@ function MsActionsDropdown(props: MsActionsDropdownProps) {
 
   return (
     <MsActionsContext.Provider value={{ inMenu: true }}>
-      <MsDropdown
+      <Dropdown
         placement="bottom"
         {...moreDropDownProps}
         overlayClassName="ms-actions-dropdown-overlay"
         menu={{ rootClassName: 'ms-actions-menu-root', items: menuItems }}
       >
         <MsActionButton actionsType={actionsType}>{triggerRender()}</MsActionButton>
-      </MsDropdown>
+      </Dropdown>
     </MsActionsContext.Provider>
   );
 }
