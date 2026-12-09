@@ -204,7 +204,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse bas
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit ant-input-affix-wrapper"
+                                      class="ms-digit"
                                       style="width: 100%;"
                                     >
                                       <span
@@ -550,7 +550,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit ant-input-affix-wrapper"
+                                      class="ms-digit"
                                       style="width: 100%;"
                                     >
                                       <span
@@ -875,7 +875,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse con
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit ant-input-affix-wrapper"
+                                      class="ms-digit"
                                       style="width: 100%;"
                                     >
                                       <span
@@ -2143,7 +2143,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit ant-input-affix-wrapper"
+                                      class="ms-digit"
                                       style="width: 100%;"
                                     >
                                       <span
@@ -2468,7 +2468,7 @@ exports[`MsFieldMsCollapse 组件 demo 测试 正确渲染 MsFieldMsCollapse nam
                                     class="ant-form-item-control-input-content"
                                   >
                                     <span
-                                      class="ms-digit ant-input-affix-wrapper"
+                                      class="ms-digit"
                                       style="width: 100%;"
                                     >
                                       <span
