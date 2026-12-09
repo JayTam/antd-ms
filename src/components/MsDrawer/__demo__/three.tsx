@@ -62,28 +62,20 @@ const MyModal = MsDrawer.create((props: { title: string; width: string | number 
               {
                 title: '受理人',
                 dataIndex: 'assignee',
-                valueType: 'userPopover',
+                valueType: 'text',
                 formItemProps: { rules: [{ required: true }] },
               },
               {
                 title: '提交人',
                 dataIndex: 'proposer',
-                valueType: 'userPopover',
+                valueType: 'text',
                 formItemProps: { rules: [{ required: true }] },
-                initialValue: [
-                  {
-                    value: 'san.zhang@gmail.com',
-                    email: 'san.zhang@gmail.com',
-                    fullName: '公司-技术中心-研发部-前端组-平台化团队-业务团队',
-                    fullCode: '/D10001/D10002/D10017/D10004/D10005/D10006',
-                    label: '张三',
-                  },
-                ],
+                initialValue: '张三',
               },
               {
                 title: '开发负责人',
                 dataIndex: 'devLeaders',
-                valueType: 'userPopover',
+                valueType: 'text',
               },
               {
                 title: '标签',

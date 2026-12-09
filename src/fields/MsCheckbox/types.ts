@@ -1,6 +1,6 @@
 import type { MsFiledRequestFieldPropsType } from '@jaytam/antd-ms/hooks/useFieldRequest/types';
 import type { GetProps } from 'antd';
-import { Checkbox } from 'antd';
+import type { Checkbox } from 'antd';
 import type { DefaultOptionType } from 'antd/es/select';
 import type { MsFieldBasePropsWithRequest } from '../../components/MsField/types';
 

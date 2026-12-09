@@ -12,9 +12,6 @@ export const LEGAL_VALUE_TYPES = [
   'timeRange',
   'date',
   'dateRange',
-  'resourceTags',
-  'presetResourceTags',
-  'resourceType',
 ];
 
 /**
@@ -32,9 +29,6 @@ export function mapValueType(valueType: string = 'text') {
     checkbox: 'select',
     switch: 'select',
     digit: 'number',
-    resourceTags: 'text',
-    presetResourceTags: 'text',
-    resourceType: 'resourceType',
   };
 
   return mapping[valueType] ?? valueType;

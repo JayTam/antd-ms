@@ -1,12 +1,11 @@
 import type { MsFormColumnType } from '@jaytam/antd-ms';
 import type { FormInstance, FormItemProps, GetProp } from 'antd';
-import { Typography } from 'antd';
+import type { Typography } from 'antd';
 import type { ComponentType, CSSProperties, ReactElement, ReactNode } from 'react';
 import type { MsFiledRequestColumnType } from '../../hooks/useFieldRequest/types';
 
 import type { CopyConfig, EditConfig, MsFormProps } from '../MsForm/types';
 import type {
-  BusinessComponentMap,
   ComponentsMap,
   InnerComponentMap,
   LazyComponentMap,
@@ -132,8 +131,7 @@ export type MsFieldProps<VT extends keyof MsFieldComponentsMap> = {
    * 关闭只读模式下，可能会用到 MsStatus 组件渲染，直接渲染纯文本
    */
   _disableStatus?: boolean;
-} & (VT extends keyof (Omit<SelectComponentMap, 'upload' | 'switch'> &
-  Pick<BusinessComponentMap, 'user'>)
+} & (VT extends keyof Omit<SelectComponentMap, 'upload' | 'switch'>
   ? MsFiledRequestColumnType
   : {});
 

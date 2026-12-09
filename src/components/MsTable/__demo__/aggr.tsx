@@ -114,7 +114,7 @@ function App() {
     {
       title: '标签',
       dataIndex: 'tags',
-      valueType: 'resourceTags',
+      valueType: 'text',
       search: true,
     },
     {

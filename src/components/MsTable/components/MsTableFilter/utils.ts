@@ -34,18 +34,6 @@ export function resolveFilterColumns<D>(
       }
       return 0;
     })
-    // 优化业务组件的默认配置，便于使用
-    .map((column) => {
-      if (['presetResourceTags', 'resourceTags'].includes(column.valueType ?? 'text')) {
-        return {
-          ...column,
-          showInQuery: column.showInQuery ?? true,
-          mergeInputIncludeQuery: column.mergeInputIncludeQuery ?? false,
-        };
-      }
-      return column;
-    });
-
   // 开启 column.search 项
   const searchColumns = allColumns.filter((column) => column.search);
 

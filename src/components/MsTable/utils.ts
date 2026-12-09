@@ -1,8 +1,7 @@
 import type { MsFormColumns, MsTableColumns } from '@jaytam/antd-ms';
 import type { FormItemProps } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
-import { cloneDeep, get, isArray, isNil, set, unset } from 'lodash-es';
-import { parseTags } from '../../fields/MsPresetResourceTags/components/ResourceTagsEditor';
+import { cloneDeep, get, isArray, isNil, set } from 'lodash-es';
 
 import { SELECT_VALUE_TYPES } from '../MsForm/constants';
 import { resolveFormColumns } from './utils/fomColumns';
@@ -120,11 +119,10 @@ export const transformPrimitiveType = (values: Record<string, any>, columns: MsT
   };
 
   formColumns
-    .filter((column) => column.valuePrimitiveType || column.valueType === 'presetResourceTags')
+    .filter((column) => column.valuePrimitiveType)
     .map((column) => ({
       dataIndex: column.formItemProps?.name ?? column.dataIndex,
       valuePrimitiveType: column.valuePrimitiveType,
-      valueType: column.valueType,
     }))
     .forEach((column) => {
       const path = column.dataIndex;
@@ -156,26 +154,6 @@ export const transformPrimitiveType = (values: Record<string, any>, columns: MsT
         } else {
           set(newValues, path, isTrue(value));
         }
-      }
-
-      // 预置标签类型
-      if (column.valueType === 'presetResourceTags') {
-        const { tagsNamePath = 'tags', presetTagsNamePath = 'presetTags' } =
-          (column as any)?.fieldProps ?? {};
-        const list = parseTags(value);
-        const tags = list
-          .filter((tag) => tag.type === 'tag')
-          .map((item) => ({ key: item.key, value: item.value }))
-          .reduce((prev, next) => prev + `${next.key}:${next.value},`, '')
-          .replace(/,\s*$/, '');
-        const presetTags = list
-          .filter((tag) => tag.type === 'presetTag')
-          .map((item) => ({ key: item.presetKey, value: item.presetValue }))
-          .reduce((prev, next) => prev + `${next.key}:${next.value},`, '')
-          .replace(/,\s*$/, '');
-        unset(newValues, path);
-        set(newValues, tagsNamePath, tags === '' ? undefined : tags);
-        set(newValues, presetTagsNamePath, presetTags === '' ? undefined : presetTags);
       }
     });
 

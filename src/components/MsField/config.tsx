@@ -21,10 +21,7 @@ import {
   MsIp,
   MsPaginationSelect,
   MsPassword,
-  MsPresetResourceTags,
   MsRadio,
-  MsResourceGroup,
-  MsResourceType,
   MsRulesConfig,
   MsSelect,
   MsSwitch,
@@ -34,22 +31,11 @@ import {
   MsTimeRange,
   MsTreeSelect,
   MsUpload,
-  MsUser,
-  MsUserGroup,
-  MsUserPopover,
 } from '../../fields';
-/**
- * MsResourceTags 同时导出组件和方法（如：mergeResourceRequest）会被摇树优化剔掉 config 中的 MsResourceTags 组件，所以这里只引入实际的组件
- * 具体原因不清楚，跟下面情况有关：
- * 1. MsResourceTags 依赖 MsForm
- * 2. 在项目中使用 MsResourceTags.mergeResourceRequest
- */
-import MsResourceTags from '../../fields/MsResourceTags/ResourceTags';
 
 /** 组件懒加载组件，由于组件体积过大 */
 import type MsCodeEditorLazy from '../../fields/MsCodeEditor';
 import type MsDiffEditorLazy from '../../fields/MsDiffEditor';
-import type MsPartUploadLazy from '../../fields/MsPartUpload';
 import type MsRichTextLazy from '../../fields/MsRichText';
 
 /** 组件库内置类型，不要暴露给用户 */
@@ -66,7 +52,6 @@ export type InnerComponentMap = {
 export type LazyComponentMap = {
   codeEditor: typeof MsCodeEditorLazy;
   diffEditor: typeof MsDiffEditorLazy;
-  partUpload: typeof MsPartUploadLazy;
   richText: typeof MsRichTextLazy;
 };
 
@@ -123,17 +108,6 @@ type ShowComponentMap = {
   empty: typeof MsEmptyField;
 };
 
-/** 业务类型 */
-export type BusinessComponentMap = {
-  resourceTags: typeof MsResourceTags;
-  presetResourceTags: typeof MsPresetResourceTags;
-  user: typeof MsUser;
-  userGroup: typeof MsUserGroup;
-  userPopover: typeof MsUserPopover;
-  resourceGroup: typeof MsResourceGroup;
-  resourceType: typeof MsResourceType;
-};
-
 /** 所有字段组件的类型对象 */
 export type ComponentsMap = InnerComponentMap &
   InputComponentMap &
@@ -141,8 +115,7 @@ export type ComponentsMap = InnerComponentMap &
   TimeComponentMap &
   ListComponentMap &
   GroupComponentMap &
-  ShowComponentMap &
-  BusinessComponentMap;
+  ShowComponentMap;
 
 const components: ComponentsMap = {
   empty: MsEmptyField,
@@ -174,14 +147,7 @@ const components: ComponentsMap = {
   dateRange: MsDateRange,
   time: MsTime,
   timeRange: MsTimeRange,
-  resourceTags: MsResourceTags,
-  presetResourceTags: MsPresetResourceTags,
   upload: MsUpload,
-  user: MsUser,
-  userGroup: MsUserGroup,
-  userPopover: MsUserPopover,
-  resourceGroup: MsResourceGroup,
-  resourceType: MsResourceType,
   autoComplete: MsAutoComplete,
   number: MsInputNumber,
   ip: MsIp,

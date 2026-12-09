@@ -1,8 +1,4 @@
-import {
-  LIST_VALUE_TYPES,
-  OBJECT_VALUE_TYPES,
-  RESOURCE_TAG_VALUE_TYPES,
-} from '@jaytam/antd-ms/components/MsForm/constants';
+import { LIST_VALUE_TYPES, OBJECT_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants';
 import { Col, Form, Row, Typography } from 'antd';
 import { isFunction, isUndefined, omit, pick } from 'lodash-es';
 import React, { cloneElement, forwardRef, isValidElement } from 'react';
@@ -20,22 +16,10 @@ const COMMON_FIELD_PROPS = ['preRender', 'suffixRender', 'preGap', 'suffixGap'];
 const CONTROLLED_PROPS = ['id', 'value', 'onChange', 'onBlur'];
 
 /** 完全由 field 组件实现的类型 */
-const FIELD_RENDER_TYPES = [
-  ...LIST_VALUE_TYPES,
-  ...OBJECT_VALUE_TYPES,
-  ...RESOURCE_TAG_VALUE_TYPES,
-  'empty',
-];
+const FIELD_RENDER_TYPES = [...LIST_VALUE_TYPES, ...OBJECT_VALUE_TYPES, 'empty'];
 
 /** 只读模式下，默认不开启省略的类型 */
-const NO_ELLIPSIS_TYPES = [
-  'upload',
-  'userPopover',
-  'userGroup',
-  'codeEditor',
-  'diffEditor',
-  'richText',
-];
+const NO_ELLIPSIS_TYPES = ['upload', 'codeEditor', 'diffEditor', 'richText'];
 
 /**
  * Field 组件增强，MsField components 所有组件都要使用该组件包裹

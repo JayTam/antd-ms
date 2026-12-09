@@ -139,7 +139,6 @@ const MsTableComponent = forwardRef(
       contentLoadingRef,
     } = useTableRequest(props, {
       query,
-      form,
       handleRefresh,
     });
     /** 表格选择器 */
@@ -179,7 +178,6 @@ const MsTableComponent = forwardRef(
     const tableColumns = useTableColumns(props, {
       query,
       requestValeEnumMap,
-      onSearch: handleRefresh,
     });
 
     /** 是否表单重置中，为了跳过重置触发的 onSubmit 事件 */

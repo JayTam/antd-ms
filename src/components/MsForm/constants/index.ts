@@ -14,9 +14,6 @@ export const DATE_VALUE_TYPES = [
 /** 对象类型  */
 export const OBJECT_VALUE_TYPES = ['group', 'collapse', 'tab'];
 
-/** 资源标签  */
-export const RESOURCE_TAG_VALUE_TYPES = ['resourceTags', 'presetResourceTags'];
-
 /** 列表类型 */
 export const LIST_VALUE_TYPES = ['formList', 'formTable', 'formTabs'];
 
@@ -51,13 +48,7 @@ export const SELECT_VALUE_TYPES = [
   'dateRange',
   'time',
   'timeRange',
-  'resourceTags',
-  'presetResourceTags',
-  'resourceType',
   'autoComplete',
-  'user',
-  'resourceType',
-  'userGroup',
 ];
 
 /** 输入类组件分类，用来区分 placeholder 默认格式 */
@@ -83,12 +74,7 @@ export const SELECT_PLACEHOLDER_VALUE_TYPES = [
   'dateQuarter',
   'dateYear',
   'time',
-  'resourceType',
-  'userGroup',
 ];
 
 /** 使用组件原始宽度组件类型 */
 export const ORIGIN_WIDTH_VALUE_TYPES = ['switch'];
-
-/** 资源标签 */
-export const RESOURCE_TAGS_VALUE_TYPES = ['resourceTags', 'presetResourceTags'];

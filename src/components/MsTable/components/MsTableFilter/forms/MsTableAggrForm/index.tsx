@@ -1,5 +1,4 @@
 import type { MsFormColumns } from '@jaytam/antd-ms';
-import { RESOURCE_TAGS_VALUE_TYPES } from '@jaytam/antd-ms/components/MsForm/constants';
 import MsAdvanceForm from '@jaytam/antd-ms/components/MsForm/forms/MsAdvanceForm';
 import MsAggrForm from '@jaytam/antd-ms/components/MsForm/forms/MsAggrForm';
 import MsTagsForm from '@jaytam/antd-ms/components/MsForm/forms/MsTagsForm';
@@ -40,28 +39,13 @@ function MsTableAggrForm<P, R, D>(props: MsTableAggrFormProps<P, R, D>) {
     }) as MsFormColumns;
 
   /** 高级筛选器 */
-  const advanceColumns = searchColumns.filter(
-    ({ valueType = 'text' }) => !RESOURCE_TAGS_VALUE_TYPES.includes(valueType),
-  ) as MsFormColumns;
+  const advanceColumns = searchColumns as MsFormColumns;
 
   /** 展示在query区域的筛选器 */
   const queryColumns = searchColumns
     // 设置 showInQuery 才可显示
     .filter(({ showInQuery }) => showInQuery)
-    .filter(
-      ({ valueType = 'text', mergeInputIncludeQuery }) =>
-        RESOURCE_TAGS_VALUE_TYPES.includes(valueType) || mergeInputIncludeQuery === false,
-    )
-    // 资源标签类型始终排在最后
-    .sort(({ valueType: x1 = 'text' }, { valueType: x2 = 'text' }) => {
-      if (RESOURCE_TAGS_VALUE_TYPES.includes(x1)) {
-        return 1;
-      }
-      if (RESOURCE_TAGS_VALUE_TYPES.includes(x2)) {
-        return -1;
-      }
-      return 0;
-    }) as MsFormColumns;
+    .filter(({ mergeInputIncludeQuery }) => mergeInputIncludeQuery === false) as MsFormColumns;
 
   const handleValuesChange = (changedValues: any, values: any) => {
     if (needSubmitForm(queryColumns, changedValues, values)) {

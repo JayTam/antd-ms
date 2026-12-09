@@ -133,13 +133,8 @@ function MsAggrField(props: MsAggrFieldProps) {
       if (valueType === 'treeSelect' && fieldProps?.multiple) return;
 
       triggerSearch(event);
-      if (valueType === 'resourceType') {
-        // resourceType 是在组件中完成确定操作，比较特殊
-        if (!isShowValueInField) setValue(undefined);
-      } else {
-        // antd field 受控组件特性，如果设置 undefined 会被认为状态维护在 field 组件内部，从而不受外部控制，所以这里只能设置 null
-        if (!isShowValueInField) setValue(null);
-      }
+      // antd field 受控组件特性，如果设置 undefined 会被认为状态维护在 field 组件内部，从而不受外部控制，所以这里只能设置 null
+      if (!isShowValueInField) setValue(null);
     }
   }
 
