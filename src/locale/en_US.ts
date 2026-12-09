@@ -47,13 +47,6 @@ export const localeValues: LocaleType = {
     empty: 'No Content',
     back: 'Home',
   },
-  MsDocTips: {
-    empty: 'No Content',
-  },
-  MsDropdown: {
-    confirmItem: 'Confirm selecting ${label}?',
-    confirmThis: 'Confirm selecting this item?',
-  },
   MsEmpty: {
     empty: 'No Data',
   },
@@ -110,11 +103,6 @@ export const localeValues: LocaleType = {
   MsLayout: {
     errorTip: 'Sorry, something went wrong here. You can choose to',
     backHome: 'Back to Home',
-  },
-  MsVerify: {
-    verificationCode: 'Verification Code',
-    inputVerificationCode: 'Please enter verification code',
-    inputRightVerificationCode: 'Please enter the correct verification code',
   },
   MsFormList: {
     addOneRow: 'Add One Row',

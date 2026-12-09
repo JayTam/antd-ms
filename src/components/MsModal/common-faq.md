@@ -23,4 +23,4 @@ const handler = async () => {
 
 <img src="./assets/faq2.jpg" />
 
-**注意**：组件库中 MsTable、MsInstance、MsTabs 等组件中用到了路由 api，也会引起该问题。
+**注意**：组件库中 MsTable 等组件中用到了路由 api，也会引起该问题。

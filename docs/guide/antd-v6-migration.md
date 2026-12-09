@@ -38,7 +38,10 @@ export function AppRoot({ children }) {
 ## 4. 已删除 / 废弃面
 
 - Phase A0 删除的低使用组件与 `ms-flow` / `ms-gantt` 子包：见升级方案 §7 A0。
-- **`MsRequest` 不再从 `@jaytam/antd-ms` / `@jaytam/antd-ms/utils` 再导出**。请改为宿主自管请求层；仓库内废弃的 `@jaytam/request-ms` 仅供库内个别服务与文档 demo 过渡，不纳入 3.0 洋葱发布。
+- **计划外追加删除（3.0 同线）**：`MsTabs`、`MsDropdown`、`MsVerify`、`MsDocTips`、`MsInstance`；fields「展示」分组 `MsAvatar` / `MsImage` / `MsProgress` / `MsRate`。
+  - `MsFormTabs` 的 card 模式改为 antd `Tabs`；`MsActions` 更多菜单改为 antd `Dropdown`；表格 `copyable` 列改为 `Typography.Text copyable`。
+  - 宿主请改用 antd `Tabs` / `Dropdown` / `Typography` 等，或自管业务弹窗与文档提示。
+- **`MsRequest` 不再从 `@jaytam/antd-ms` / `@jaytam/antd-ms/utils` 再导出**，文档页 `src/utils/request` 已移除。请改为宿主自管请求层；仓库内废弃的 `@jaytam/request-ms` 仅供库内个别 fields 服务与 demo 过渡，不纳入 3.0 洋葱发布。
 
 ## 5. Form.List / onFinish（antd 6）
 

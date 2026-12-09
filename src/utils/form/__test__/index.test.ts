@@ -808,38 +808,6 @@ describe('flatColumns拍平columns', () => {
         },
       ],
     },
-    {
-      title: '展示类组件',
-      valueType: 'group',
-      columns: [
-        {
-          title: '评分',
-          dataIndex: 'rate',
-          valueType: 'rate',
-        },
-        {
-          title: '进度条',
-          dataIndex: 'progress',
-          valueType: 'progress',
-        },
-        {
-          title: '头像',
-          dataIndex: 'avatar',
-          valueType: 'avatar',
-          fieldProps: {
-            src: 'https://example.com/static/logo.svg',
-          },
-        },
-        {
-          title: '图片',
-          dataIndex: 'image',
-          valueType: 'image',
-          fieldProps: {
-            src: 'https://example.com/static/logo.svg',
-          },
-        },
-      ],
-    },
   ];
 
   test('空数组', () => {
@@ -941,21 +909,6 @@ describe('flatColumns拍平columns', () => {
       { title: '日期', dataIndex: 'date', valueType: 'date' },
       { title: '日期范围', dataIndex: 'dateRange', valueType: 'dateRange' },
       { title: '时间类组件', valueType: 'group' },
-      { title: '评分', dataIndex: 'rate', valueType: 'rate' },
-      { title: '进度条', dataIndex: 'progress', valueType: 'progress' },
-      {
-        title: '头像',
-        dataIndex: 'avatar',
-        valueType: 'avatar',
-        fieldProps: { src: 'https://example.com/static/logo.svg' },
-      },
-      {
-        title: '图片',
-        dataIndex: 'image',
-        valueType: 'image',
-        fieldProps: { src: 'https://example.com/static/logo.svg' },
-      },
-      { title: '展示类组件', valueType: 'group' },
     ]);
   });
 

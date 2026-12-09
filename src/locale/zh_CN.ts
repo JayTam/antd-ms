@@ -44,13 +44,6 @@ const localeValues = {
     empty: '暂无内容',
     back: 'home',
   },
-  MsDocTips: {
-    empty: '暂无内容',
-  },
-  MsDropdown: {
-    confirmItem: '确定选择${label}吗？',
-    confirmThis: '确定选择此项吗',
-  },
   MsEmpty: {
     empty: '暂无数据',
   },
@@ -107,11 +100,6 @@ const localeValues = {
   MsLayout: {
     errorTip: '抱歉，这块内容可能出现了点意外，你可以选择',
     backHome: '回到首页',
-  },
-  MsVerify: {
-    verificationCode: '验证码',
-    inputVerificationCode: '请输入验证码',
-    inputRightVerificationCode: '请输入正确的验证码',
   },
   MsFormList: {
     addOneRow: '新增一行',

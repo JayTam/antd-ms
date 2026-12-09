@@ -86,15 +86,16 @@
 
 ### 4.1 官方路径（必须遵守）
 
-1. **v4 → v5**：[从 v4 到 v5](https://5x.ant.design/docs/react/migration-v5-cn/)（EN: [migration-v5](https://5x.ant.design/docs/react/migration-v5/)）  
-   - 先升到 **最新 4.x**，清控制台 warning（本库已在 `4.24.16`）。  
-   - 安装 `antd@5.x`；可选 `@ant-design/compatible@v5-compatible-v4`、`@ant-design/pro-components`。  
-   - 跑 [`@ant-design/codemod-v5`](https://github.com/ant-design/codemod-v5)：`npx -p @ant-design/codemod-v5 antd5-codemod src`。  
+1. **v4 → v5**：[从 v4 到 v5](https://5x.ant.design/docs/react/migration-v5-cn/)（EN: [migration-v5](https://5x.ant.design/docs/react/migration-v5/)）
+
+   - 先升到 **最新 4.x**，清控制台 warning（本库已在 `4.24.16`）。
+   - 安装 `antd@5.x`；可选 `@ant-design/compatible@v5-compatible-v4`、`@ant-design/pro-components`。
+   - 跑 [`@ant-design/codemod-v5`](https://github.com/ant-design/codemod-v5)：`npx -p @ant-design/codemod-v5 antd5-codemod src`。
    - Less → Token：[migrate-less-variables](https://5x.ant.design/docs/react/migrate-less-variables/)；主题 API：[customize-theme](https://5x.ant.design/docs/react/customize-theme/)。
 
-2. **v5 → v6**：[从 v5 到 v6](https://ant.design/docs/react/migration-v6-cn/)（EN: [migration-v6](https://ant.design/docs/react/migration-v6/)）  
-   - **先升到最新 v5**，再装 `antd@6` + `@ant-design/icons@6`（两者必须同升；icons@6 **不兼容** antd5）。  
-   - React **≥ 18**（本库已满足运行时；peer 需上调）。  
+2. **v5 → v6**：[从 v5 到 v6](https://ant.design/docs/react/migration-v6-cn/)（EN: [migration-v6](https://ant.design/docs/react/migration-v6/)）
+   - **先升到最新 v5**，再装 `antd@6` + `@ant-design/icons@6`（两者必须同升；icons@6 **不兼容** antd5）。
+   - React **≥ 18**（本库已满足运行时；peer 需上调）。
    - 推荐 Ant Design CLI 扫废弃 API。
 
 ### 4.2 为什么不能「一步跳过 v5」
@@ -118,26 +119,26 @@
 
 ### 5.1 P0 — 样式刺穿（最大）
 
-- **58** 个 Less 文件、**~389** 次 `@{ant-prefix}-*` 选择器假定全局未哈希的 `.ant-*` 与 antd4 DOM。  
-- v5 CSS-in-JS + v6 DOM 重构会连续打碎这些选择器（官方 v6 明确警告自定义内部 DOM 样式）。  
+- **58** 个 Less 文件、**~389** 次 `@{ant-prefix}-*` 选择器假定全局未哈希的 `.ant-*` 与 antd4 DOM。
+- v5 CSS-in-JS + v6 DOM 重构会连续打碎这些选择器（官方 v6 明确警告自定义内部 DOM 样式）。
 - 优先重写清单（来自样式审计）：
 
-| 路径 | 风险原因 |
-| --- | --- |
-| `src/components/MsTable/index.less` | ~95 次前缀；深 `>` 链 / 固定列 |
-| `src/components/MsDevopsLayout/components/Menu/index.less` | 高 `!important` + `.anticon` |
-| `src/components/MsLayout/components/menu.less` + `Menu.tsx` | Less + `querySelector` 双耦合 |
-| `src/components/MsTabs/index.less` | ink-bar / card DOM |
-| `src/components/MsDropdown/components/Wrapper/index.less` | overlay / menu item |
-| `src/components/MsModal/index.less` | close / content / body 面板结构 |
-| `src/fields/MsUpload/index.less` | Upload List DOM（v5 文档点名） |
-| `src/fields/components/ClickEditWrap/index.less` | Input/Select 大量 `!important` |
-| `src/fields/MsUserPopover/.../UserDetailPopover/index.less` | placement 类名矩阵 |
+| 路径                                                        | 风险原因                        |
+| ----------------------------------------------------------- | ------------------------------- |
+| `src/components/MsTable/index.less`                         | ~95 次前缀；深 `>` 链 / 固定列  |
+| `src/components/MsDevopsLayout/components/Menu/index.less`  | 高 `!important` + `.anticon`    |
+| `src/components/MsLayout/components/menu.less` + `Menu.tsx` | Less + `querySelector` 双耦合   |
+| `src/components/MsTabs/index.less`                          | ink-bar / card DOM              |
+| `src/components/MsDropdown/components/Wrapper/index.less`   | overlay / menu item             |
+| `src/components/MsModal/index.less`                         | close / content / body 面板结构 |
+| `src/fields/MsUpload/index.less`                            | Upload List DOM（v5 文档点名）  |
+| `src/fields/components/ClickEditWrap/index.less`            | Input/Select 大量 `!important`  |
+| `src/fields/MsUserPopover/.../UserDetailPopover/index.less` | placement 类名矩阵              |
 
 ### 5.2 P0 — 主题契约断裂
 
-- 对外文档仍教消费者：`modifyVars` + less-loader（`src/docs/guide/design.md`）。  
-- 实际导出：`src/design/modifyVars/index.ts`（仅颜色 Less 键）+ 并行 `designToken` / `global/index.less`（**未**接入 antd ConfigProvider）。  
+- 对外文档仍教消费者：`modifyVars` + less-loader（`src/docs/guide/design.md`）。
+- 实际导出：`src/design/modifyVars/index.ts`（仅颜色 Less 键）+ 并行 `designToken` / `global/index.less`（**未**接入 antd ConfigProvider）。
 - `MsConfigProvider` **不**包装 antd `ConfigProvider`，无 `theme` / `prefixCls` 所有权 → v5+ 必须新增主题注入点，否则库与宿主主题分裂。
 
 ### 5.3 P1 — moment → dayjs（公共 API）
@@ -150,33 +151,33 @@
 | `src/fields/MsRulesConfig/.../TooltipVerifyField` | `moment.isMoment` |
 | `packages/ms-request/src/util/base.ts` | **废弃包**内双日期库；升级主路径可忽略，随包移除一并消失 |
 
-字段封装：`MsDate` / `MsDateRange` / `MsTime` / `MsTimeRange` 会随 antd DatePicker 值类型变为 **Dayjs**。这是 **3.0.0  semver 硬断点**（消费者表单值类型变化）。
+字段封装：`MsDate` / `MsDateRange` / `MsTime` / `MsTimeRange` 会随 antd DatePicker 值类型变为 **Dayjs**。这是 **3.0.0 semver 硬断点**（消费者表单值类型变化）。
 
 ### 5.4 P1 — 深导入 / 内部 Context
 
 运行时深导入（升级时易碎）：
 
-- `antd/es/form/context` → `FormContext`：`MsCollapse/IndentContainer.tsx`、`MsGroup/GroupContainer.tsx`  
-- `antd/es/config-provider` → `ConfigContext`：`MsTableColumnTitle`、`MsTableEditableCell`  
+- `antd/es/form/context` → `FormContext`：`MsCollapse/IndentContainer.tsx`、`MsGroup/GroupContainer.tsx`
+- `antd/es/config-provider` → `ConfigContext`：`MsTableColumnTitle`、`MsTableEditableCell`
 - 另有大量 **类型**深导入（`NamePath`、`ColumnType`、`UploadFile`、`menu/hooks/useItems` 等，55 文件）—— v5/v6 路径可能搬迁，应逐步改为 `antd/es/X` 稳定类型出口或 `import type { X } from 'antd'`。
 
 `getPrefixCls` 运行时调用点：`MsLayout/Menu.tsx`、`MsDigit`、`MsIp`、`MsRichText`、`useExpandable` 等 —— Less 写死 `@ant-prefix: ant` 与运行时 prefix 可能漂移。
 
 ### 5.5 P2 — 组件 API 与静态方法
 
-- 仓库内对 antd `visible=` / `dropdownClassName` 的**直接**透传表面已较少（MsModal/MsDrawer 公共 API 已偏 `open` 命令式）；仍须对 **透传 props**、Table filter、Tag、Slider、Select popup 类名跑 codemod + 人工扫 473 个引用文件。  
-- 未检出 `Comment` / `PageHeader` / `BackTop` / `LocaleProvider` 使用 —— 该项成本低。  
+- 仓库内对 antd `visible=` / `dropdownClassName` 的**直接**透传表面已较少（MsModal/MsDrawer 公共 API 已偏 `open` 命令式）；仍须对 **透传 props**、Table filter、Tag、Slider、Select popup 类名跑 codemod + 人工扫 473 个引用文件。
+- 未检出 `Comment` / `PageHeader` / `BackTop` / `LocaleProvider` 使用 —— 该项成本低。
 - 静态 `message` / `notification`：生产路径见于 `MsFormList`、`MsRulesConfig`、`MsUserPopover`、`MsPartUpload` 及大量 demo；`MsConfigProvider` unmount 时 `destroy()`。v5+ 推荐 `App` / hooks；React 19 场景若曾用 patch，到 v6 删除。
 
 ### 5.6 P2 — Form.List / onFinish（v6 语义）
 
-- `MsFormList` 基于 `Form.List`（`FormListWrapper.tsx`）。  
-- v6：**`onFinish` 不再包含未注册的 Form.List 子树数据**（[migration-v6](https://ant.design/docs/react/migration-v6-cn/)）。  
+- `MsFormList` 基于 `Form.List`（`FormListWrapper.tsx`）。
+- v6：**`onFinish` 不再包含未注册的 Form.List 子树数据**（[migration-v6](https://ant.design/docs/react/migration-v6-cn/)）。
 - `MsForm` 的 `valuesNormal` / 提交转换（`useFormSubmit`、`formValues`）必须加回归用例，覆盖 List 场景。
 
 ### 5.7 P2 — 测试与快照
 
-- **133** 测试文件、**37** snapshot：CSS-in-JS 与 DOM 变更会导致大面积 snap 更新；Table / Form / Upload / Select 单测优先保行为而非像素。  
+- **133** 测试文件、**37** snapshot：CSS-in-JS 与 DOM 变更会导致大面积 snap 更新；Table / Form / Upload / Select 单测优先保行为而非像素。
 - `schema-render` 仍挂 `babel-plugin-import`（dev）—— v5+ 官方不再支持，文档/示例构建需清理。
 
 ### 5.8 P3 — 文档双 antd
@@ -191,8 +192,8 @@
 
 今日三条断开通道（审计结论）：
 
-1. 编译期 `modifyVars`（颜色子集）  
-2. 并行 `designToken` / `global/index.less`（库内几乎未用）  
+1. 编译期 `modifyVars`（颜色子集）
+2. 并行 `designToken` / `global/index.less`（库内几乎未用）
 3. 海量 classname 刺穿（真实视觉系统）
 
 升级后目标：
@@ -211,22 +212,22 @@ MsConfigProvider → antd ConfigProvider theme={{ token, components, algorithm }
 
 当前 `src/design/modifyVars/index.ts` 键 → v5+ `theme.token`（对照官方 Less→Token 表与 Seed Token 命名）：
 
-| Less（现网） | 建议 token | 现网色值 |
-| --- | --- | --- |
-| `primary-color` | `colorPrimary` | `#006EFF` |
-| `primary-color-hover` | `colorPrimaryHover` | `#2e90ff` |
-| `primary-color-active` | `colorPrimaryActive` | `#0054ad` |
-| `link-color` | `colorLink` | `#006EFF` |
-| `success-color` | `colorSuccess` | `#12b02c` |
-| `warning-color` | `colorWarning` | `#ff8800` |
-| `error-color` | `colorError` | `#f54545` |
-| `*-outline` / `*-deprecated-bg` | 对应 `color*Outline` / `color*Bg` 或交算法推导 | 见文件 |
+| Less（现网）                    | 建议 token                                     | 现网色值  |
+| ------------------------------- | ---------------------------------------------- | --------- |
+| `primary-color`                 | `colorPrimary`                                 | `#006EFF` |
+| `primary-color-hover`           | `colorPrimaryHover`                            | `#2e90ff` |
+| `primary-color-active`          | `colorPrimaryActive`                           | `#0054ad` |
+| `link-color`                    | `colorLink`                                    | `#006EFF` |
+| `success-color`                 | `colorSuccess`                                 | `#12b02c` |
+| `warning-color`                 | `colorWarning`                                 | `#ff8800` |
+| `error-color`                   | `colorError`                                   | `#f54545` |
+| `*-outline` / `*-deprecated-bg` | 对应 `color*Outline` / `color*Bg` 或交算法推导 | 见文件    |
 
 实现要点：
 
 - 导出 **`theme` 对象**（或 `getAntdTheme()`），供宿主：  
-  ` <ConfigProvider theme={antdMsTheme}>` 或经扩展后的 `MsConfigProvider`。  
-- 废弃文档中的 `less-loader modifyVars` 路径；过渡期可用 `@ant-design/compatible` 的 `convertLegacyToken` **仅**服务仍停在 Less 的宿主应用（官方 migration-v5 less 迁移节），**库自身**不再依赖。  
+  ` <ConfigProvider theme={antdMsTheme}>` 或经扩展后的 `MsConfigProvider`。
+- 废弃文档中的 `less-loader modifyVars` 路径；过渡期可用 `@ant-design/compatible` 的 `convertLegacyToken` **仅**服务仍停在 Less 的宿主应用（官方 migration-v5 less 迁移节），**库自身**不再依赖。
 - 将 `design/global` 的 fontSize / space / borderRadius 对齐进 `token`（`fontSize`、`borderRadius`、`margin*`/`padding*`），消灭「文档站 `#106FFB` / 产品 `#006EFF`」双主色（升级后 docs 与产品统一 `#006EFF`）。
 
 ### 6.3 覆盖层级 L1–L4（可执行定义）
@@ -285,51 +286,54 @@ MsConfigProvider → antd ConfigProvider theme={{ token, components, algorithm }
 
 执行注意（落地 PR 时，非本文）：
 
-- 先清导出、locale、demo、CI、`.dumirc` alias、changeset 包列表，再删目录。  
-- `MsDropdown` 等若依赖 Devops 内工具函数，需先迁出（如 `attachPropertiesToComponent`）再删布局。  
-- `MsForm` / `MsTable` 中对 devops layout context 的分支一并拆除。  
+- 先清导出、locale、demo、CI、`.dumirc` alias、changeset 包列表，再删目录。
+- `MsDropdown` 等若依赖 Devops 内工具函数，需先迁出（如 `attachPropertiesToComponent`）再删布局。
+- `MsForm` / `MsTable` 中对 devops layout context 的分支一并拆除。
 - A0 完成后重测 §2.2 指标，作为 Phase B 基线；**不再**为 ms-flow/ms-gantt 做 antd6 peer。
+
+**A0 之后计划外追加删除（用户拍板，非上表原清单）：**  
+`MsTabs`、`MsDropdown`、`MsVerify`、`MsDocTips`、`MsInstance`；以及 fields 文档「展示」分组：`MsAvatar`、`MsImage`、`MsProgress`、`MsRate`。`MsRequest` 文档页与主包再导出已移除（与 request-ms 废弃一致）。业务 fields（Resource* / User* / PartUpload）**另案确认后再删**。
 
 ### Phase A — 盘点与门禁（仍在 2.x / antd4）
 
-- 固化本文件指标：Less 刺穿列表、深导入列表、moment 公共出口、测试基线（**建议在 A0 之后重测一次**）。  
-- 决定 `MsConfigProvider` 扩展草案（类型加 `theme?` / `prefixCls?`，内部包一层 antd `ConfigProvider` + 建议包 `App`）。  
+- 固化本文件指标：Less 刺穿列表、深导入列表、moment 公共出口、测试基线（**建议在 A0 之后重测一次**）。
+- 决定 `MsConfigProvider` 扩展草案（类型加 `theme?` / `prefixCls?`，内部包一层 antd `ConfigProvider` + 建议包 `App`）。
 - 文档标注：即将废弃 `modifyVars` 消费方式（可先 `deprecated` 提示，不删 2.x 导出）。
 
 ### Phase B — 内部升到 **最新 antd5**（不发布给外人，或仅 private tag）
 
 爆炸半径：样式引擎 + dayjs + API 改名 + 文档构建（**仅针对 A0 后保留组件**）。
 
-1. 依赖：`antd@5.29.3`（或当时 latest-5）、`@ant-design/icons@^5`；移除对 antd less 的引用。  
-2. `npx -p @ant-design/codemod-v5 antd5-codemod src packages`（先 commit）。  
-3. moment 公共路径改为 dayjs；测试从 `moment.isMoment` 迁到 dayjs。  
-4. 按 §6 L1–L4 重写高危 Less；**保留面**优先 Table / Layout Menu / Tabs / Upload / Modal / Dropdown。  
-5. 深导入改为稳定入口；验证 `FormContext` / `ConfigContext`。  
-6. 去掉 demo/docs 对 `antd.less` / babel-plugin-import 的依赖；**临时**可让 dumi 与库同用 antd5，删除 `antd5` alias 或反转为「只剩一套」。  
+1. 依赖：`antd@5.29.3`（或当时 latest-5）、`@ant-design/icons@^5`；移除对 antd less 的引用。
+2. `npx -p @ant-design/codemod-v5 antd5-codemod src packages`（先 commit）。
+3. moment 公共路径改为 dayjs；测试从 `moment.isMoment` 迁到 dayjs。
+4. 按 §6 L1–L4 重写高危 Less；**保留面**优先 Table / Layout Menu / Tabs / Upload / Modal / Dropdown。
+5. 深导入改为稳定入口；验证 `FormContext` / `ConfigContext`。
+6. 去掉 demo/docs 对 `antd.less` / babel-plugin-import 的依赖；**临时**可让 dumi 与库同用 antd5，删除 `antd5` alias 或反转为「只剩一套」。
 7. `pnpm lint:type` / `pnpm test` / `pnpm build` / `pnpm build:docs` 全绿。
 
 ### Phase C — 内部再升到 **antd6**（仍可不对外）
 
 爆炸半径：icons@6、DOM、Form.List、废弃 API。
 
-1. 确认已在最新 5.x 且 warning 清完。  
-2. 同提交：`antd@6` + `@ant-design/icons@6`。  
-3. Ant Design CLI / 控制台：把将在 v7 删除的 API 尽量改完（库要当废弃=错误）。  
-4. 回归 Form.List `onFinish`；Tag margin；Modal/Drawer mask；Table/Menu DOM 相关 Less。  
+1. 确认已在最新 5.x 且 warning 清完。
+2. 同提交：`antd@6` + `@ant-design/icons@6`。
+3. Ant Design CLI / 控制台：把将在 v7 删除的 API 尽量改完（库要当废弃=错误）。
+4. 回归 Form.List `onFinish`；Tag margin；Modal/Drawer mask；Table/Menu DOM 相关 Less。
 5. peer 草案落地到分支：`antd: ^6.0.0`，`@ant-design/icons: ^6.0.0`，`react: >=18`。
 
 ### Phase D — 包装与洋葱发布 → 对外 **`3.0.0`**
 
-1. 根包：`antd`（及 icons）从 `dependencies` 移到 **`peerDependencies` + `devDependencies`**；father **externals** 排除（见 §8）；**去掉**对 `@jaytam/request-ms` 的 dependency 与 `src/utils` 再导出（与废弃配套，可同 major 或先行 PR）。  
-2. **不对** `request-ms` / 已在 A0 删除的 ms-flow、ms-gantt 做 antd 升级或 peer 对齐。  
-3. 发布顺序：**icons（若需）→ schema-render → antd-ms@3.0.0**。  
-4. CHANGELOG / 迁移指南：peer 安装、`ConfigProvider`/`MsConfigProvider` 主题、dayjs、已删 `modifyVars` 路径、破坏性 props、**request-ms / MsRequest 再导出移除**、**A0 删除组件列表**。  
+1. 根包：`antd`（及 icons）从 `dependencies` 移到 **`peerDependencies` + `devDependencies`**；father **externals** 排除（见 §8）；**去掉**对 `@jaytam/request-ms` 的 dependency 与 `src/utils` 再导出（与废弃配套，可同 major 或先行 PR）。
+2. **不对** `request-ms` / 已在 A0 删除的 ms-flow、ms-gantt 做 antd 升级或 peer 对齐。
+3. 发布顺序：**icons（若需）→ schema-render → antd-ms@3.0.0**。
+4. CHANGELOG / 迁移指南：peer 安装、`ConfigProvider`/`MsConfigProvider` 主题、dayjs、已删 `modifyVars` 路径、破坏性 props、**request-ms / MsRequest 再导出移除**、**A0 删除组件列表**。
 5. **2.x**：继续 antd4；不在同一 package 版本上双支持。
 
 ### Phase E — 收尾（3.x 线内）
 
-- 清剩余 L4 刺穿；snapshot 降噪。  
-- 监控 antd7 前置废弃项。  
+- 清剩余 L4 刺穿；snapshot 降噪。
+- 监控 antd7 前置废弃项。
 - Non-goal 外的增强（React 19 文档、CSS variables 深度定制）按需。
 
 ```text
@@ -370,15 +374,15 @@ extraExternals: ['antd', '@ant-design/icons', 'react', 'react-dom'],
 
 antd major 变更时（**修订洋葱**，相对 ADR-0003 去掉 request-ms）：
 
-1. 先发 **不依赖 antd** 或仅改 peer 声明的包（icons、schema-render）。  
-2. 再发 **`@jaytam/antd-ms@3.0.0`**。  
+1. 先发 **不依赖 antd** 或仅改 peer 声明的包（icons、schema-render）。
+2. 再发 **`@jaytam/antd-ms@3.0.0`**。
 3. **`request-ms` / ms-flow / ms-gantt`：** 不参与上述链；A0 删除或单独 npm deprecate，并在主包移除相关再导出。
 
 叶子/主包发布失败则整链阻塞（ADR-0003 后果条款对剩余包仍然适用）。
 
 ### 8.4 文档站点依赖
 
-- 删除 `antd5` npm alias 与按 issuer 解析插件（`.dumirc.ts`）。  
+- 删除 `antd5` npm alias 与按 issuer 解析插件（`.dumirc.ts`）。
 - `dumi-theme-antd` 的 packageExtensions 改为与 antd6 兼容的范围（升级时验证主题包是否已支持 antd6；若不支持，需换主题策略或钉兼容版本并隔离）。
 
 ---
@@ -401,14 +405,14 @@ antd major 变更时（**修订洋葱**，相对 ADR-0003 去掉 request-ms）�
 
 ### 9.2 Non-goals
 
-- **不**实现本次升级编码（本文仅为计划；**含**不在本 PR 删除 §7 A0 清单组件）。  
-- **不**升级 / 维护 Vue 封装。  
-- **不**升级或继续发布 **`@jaytam/request-ms`**（已拍板废弃；从 antd6 洋葱链移除）。  
-- **不**为 Phase A0 计划删除的组件/子包做 antd5/6 迁移或 peer 对齐。  
-- **不**在同一 major 内双支持 antd4 + antd6。  
-- **不**把「应用内 npm alias 多版本共存」当作库的推荐架构。  
-- **不**以日历人天估时；工作量以 §5 爆炸半径与 §7 阶段门禁为准。  
-- **不**强制宿主升级 React 19（v6 支持 ≥18 即可）。  
+- **不**实现本次升级编码（本文仅为计划；**含**不在本 PR 删除 §7 A0 清单组件）。
+- **不**升级 / 维护 Vue 封装。
+- **不**升级或继续发布 **`@jaytam/request-ms`**（已拍板废弃；从 antd6 洋葱链移除）。
+- **不**为 Phase A0 计划删除的组件/子包做 antd5/6 迁移或 peer 对齐。
+- **不**在同一 major 内双支持 antd4 + antd6。
+- **不**把「应用内 npm alias 多版本共存」当作库的推荐架构。
+- **不**以日历人天估时；工作量以 §5 爆炸半径与 §7 阶段门禁为准。
+- **不**强制宿主升级 React 19（v6 支持 ≥18 即可）。
 - **不**在 3.0.0 范围重做业务组件 API 无关的 UX 改版（除非 antd DOM 逼迫）。
 
 ---
@@ -417,38 +421,38 @@ antd major 变更时（**修订洋葱**，相对 ADR-0003 去掉 request-ms）�
 
 ### 官方 Ant Design
 
-| 资源 | URL |
-| --- | --- |
-| Changelog（含 6.7.2 / 2026-11-23） | https://ant.design/changelog/ |
-| npm `antd`（`latest` 元数据） | https://www.npmjs.com/package/antd |
-| 从 v4 到 v5（中文） | https://5x.ant.design/docs/react/migration-v5-cn/ |
-| V4 to V5（英文） | https://5x.ant.design/docs/react/migration-v5/ |
-| 从 v5 到 v6（中文） | https://ant.design/docs/react/migration-v6-cn/ |
-| From v5 to v6（英文） | https://ant.design/docs/react/migration-v6/ |
-| Less → Component Token | https://5x.ant.design/docs/react/migrate-less-variables/ |
-| 定制主题 / Design Token | https://5x.ant.design/docs/react/customize-theme/ |
-| 样式兼容 StyleProvider | https://5x.ant.design/docs/react/compatible-style/ |
-| codemod-v5 | https://github.com/ant-design/codemod-v5 |
-| `@ant-design/compatible` | https://www.npmjs.com/package/@ant-design/compatible |
-| v5 文档站 | https://5x.ant.design/ |
-| GitHub Releases | https://github.com/ant-design/ant-design/releases |
+| 资源                               | URL                                                      |
+| ---------------------------------- | -------------------------------------------------------- |
+| Changelog（含 6.7.2 / 2026-11-23） | https://ant.design/changelog/                            |
+| npm `antd`（`latest` 元数据）      | https://www.npmjs.com/package/antd                       |
+| 从 v4 到 v5（中文）                | https://5x.ant.design/docs/react/migration-v5-cn/        |
+| V4 to V5（英文）                   | https://5x.ant.design/docs/react/migration-v5/           |
+| 从 v5 到 v6（中文）                | https://ant.design/docs/react/migration-v6-cn/           |
+| From v5 to v6（英文）              | https://ant.design/docs/react/migration-v6/              |
+| Less → Component Token             | https://5x.ant.design/docs/react/migrate-less-variables/ |
+| 定制主题 / Design Token            | https://5x.ant.design/docs/react/customize-theme/        |
+| 样式兼容 StyleProvider             | https://5x.ant.design/docs/react/compatible-style/       |
+| codemod-v5                         | https://github.com/ant-design/codemod-v5                 |
+| `@ant-design/compatible`           | https://www.npmjs.com/package/@ant-design/compatible     |
+| v5 文档站                          | https://5x.ant.design/                                   |
+| GitHub Releases                    | https://github.com/ant-design/ant-design/releases        |
 
 ### 本仓库
 
-| 资源 | 路径 |
-| --- | --- |
-| 根包依赖与 peer | `package.json` |
-| father 配置 | `.fatherrc.ts` |
-| dumi / 双 antd 主题 | `.dumirc.ts`、`.dumi/global.less` |
-| modifyVars | `src/design/modifyVars/index.ts` |
-| designToken | `src/design/global/index.ts`、`src/design/global/index.less` |
-| 设计文档（消费者契约） | `src/docs/guide/design.md` |
-| MsConfigProvider | `src/components/MsConfigProvider/provider.tsx` |
-| 洋葱发布 ADR | `docs/adr/0003-onion-publish-subpackages-first.md` |
-| 子包独立 ADR | `docs/adr/0004-subpackages-are-independent.md` |
-| 产物布局 ADR | `docs/adr/0007-publish-readiness-and-antd-layout.md` |
-| 样式审计（补充） | `docs/research/antd-style-customization-audit.md` |
-| 旧迁移简报（已由本文取代） | `docs/research/antd-v4-to-latest-migration.md` |
+| 资源                       | 路径                                                         |
+| -------------------------- | ------------------------------------------------------------ |
+| 根包依赖与 peer            | `package.json`                                               |
+| father 配置                | `.fatherrc.ts`                                               |
+| dumi / 双 antd 主题        | `.dumirc.ts`、`.dumi/global.less`                            |
+| modifyVars                 | `src/design/modifyVars/index.ts`                             |
+| designToken                | `src/design/global/index.ts`、`src/design/global/index.less` |
+| 设计文档（消费者契约）     | `src/docs/guide/design.md`                                   |
+| MsConfigProvider           | `src/components/MsConfigProvider/provider.tsx`               |
+| 洋葱发布 ADR               | `docs/adr/0003-onion-publish-subpackages-first.md`           |
+| 子包独立 ADR               | `docs/adr/0004-subpackages-are-independent.md`               |
+| 产物布局 ADR               | `docs/adr/0007-publish-readiness-and-antd-layout.md`         |
+| 样式审计（补充）           | `docs/research/antd-style-customization-audit.md`            |
+| 旧迁移简报（已由本文取代） | `docs/research/antd-v4-to-latest-migration.md`               |
 
 ### 检索命令备忘（复验指标）
 
@@ -462,4 +466,4 @@ npm view antd dist-tags --json
 
 ---
 
-*Primary-source 声明：antd 版本与迁移条款取自 ant.design / npm（检索日 2026-12-06）；仓库数字取自同日工作区 `rg`/`find` 实测。社区讨论仅用于 peer/重复安装实践补充，不替代官方迁移指南。*
+_Primary-source 声明：antd 版本与迁移条款取自 ant.design / npm（检索日 2026-12-06）；仓库数字取自同日工作区 `rg`/`find` 实测。社区讨论仅用于 peer/重复安装实践补充，不替代官方迁移指南。_

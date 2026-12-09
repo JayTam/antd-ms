@@ -88,7 +88,7 @@ export const SELECT_PLACEHOLDER_VALUE_TYPES = [
 ];
 
 /** 使用组件原始宽度组件类型 */
-export const ORIGIN_WIDTH_VALUE_TYPES = ['switch', 'avatar', 'image'];
+export const ORIGIN_WIDTH_VALUE_TYPES = ['switch'];
 
 /** 资源标签 */
 export const RESOURCE_TAGS_VALUE_TYPES = ['resourceTags', 'presetResourceTags'];

@@ -1,4 +1,4 @@
-import type { MsTabsProps } from '@jaytam/antd-ms';
+import type { TabsProps } from 'antd';
 import { MsShutOutlined } from '@jaytam/icons';
 import { Popconfirm, Typography } from 'antd';
 
@@ -9,7 +9,7 @@ import { useLocale } from '@jaytam/antd-ms/locale';
 
 type ArrayElementType<ArrayType> = ArrayType extends (infer ElementType)[] ? ElementType : never;
 
-type BoxTabProps = ArrayElementType<MsTabsProps['items']> & {
+type BoxTabProps = ArrayElementType<TabsProps['items']> & {
   onClick?: any;
   onClickDelete?: any;
   tabsId?: number;

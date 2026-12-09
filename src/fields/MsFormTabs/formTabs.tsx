@@ -2,7 +2,7 @@ import { Form } from 'antd';
 import React from 'react';
 import FormListWrapper from '../MsFormList/components/FormListWrapper';
 import type { FormTabsProps } from './types';
-import type { MsTabsProps } from '@jaytam/antd-ms';
+import type { TabsProps } from 'antd';
 import FormTabPage from './components/FormTabPage';
 import TabsCompose from './components/TabsCompose';
 import { useControllableValue } from 'ahooks';
@@ -35,7 +35,7 @@ const FormTabs = React.forwardRef<HTMLDivElement, FormTabsProps>((props, ref) =>
          * @param tabKey
          * @param tabAction 新增或删除
          */
-        const handleEdit: MsTabsProps['onEdit'] = (tabKey, tabAction) => {
+        const handleEdit: TabsProps['onEdit'] = (tabKey, tabAction) => {
           if (tabAction === 'add') {
             // 聚焦到新增的 tab
             action.add().then((isSuccess) => {

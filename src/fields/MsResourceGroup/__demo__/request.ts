@@ -1,5 +1,8 @@
 import axios from 'axios';
-import request from '../../../utils/request/__demo__/request';
+import { MsRequest } from '@jaytam/request-ms';
+
+/** demo 专用：原 src/utils/request 文档页已移除，本地保留最小 MsRequest 实例 */
+const request = new MsRequest({ apiVerify: true });
 
 export const organization = () => {
   return request.get('/api/v1/organization/all-organization');

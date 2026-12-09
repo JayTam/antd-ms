@@ -215,38 +215,6 @@ export default () => {
       ],
     },
     {
-      title: '展示类组件',
-      valueType: 'group',
-      columns: [
-        {
-          title: '评分',
-          dataIndex: 'rate',
-          valueType: 'rate',
-        },
-        {
-          title: '进度条',
-          dataIndex: 'progress',
-          valueType: 'progress',
-        },
-        {
-          title: '头像',
-          dataIndex: 'avatar',
-          valueType: 'avatar',
-          fieldProps: {
-            src: 'https://example.com/svgs/logo.svg',
-          },
-        },
-        {
-          title: '图片',
-          dataIndex: 'image',
-          valueType: 'image',
-          fieldProps: {
-            src: 'https://example.com/svgs/logo.svg',
-          },
-        },
-      ],
-    },
-    {
       title: '列表类组件',
       valueType: 'group',
       columns: [

@@ -5,7 +5,6 @@ import { Button, Col, Form, Row, Space } from 'antd';
 
 import {
   MsAutoComplete,
-  MsAvatar,
   MsCascader,
   MsCheckbox,
   MsCollapse,
@@ -17,16 +16,13 @@ import {
   MsFormTable,
   MsFormTabs,
   MsGroup,
-  MsImage,
   MsInputNumber,
   MsInputSearch,
   MsIp,
   MsPaginationSelect,
   MsPassword,
   MsPresetResourceTags,
-  MsProgress,
   MsRadio,
-  MsRate,
   MsResourceGroup,
   MsResourceType,
   MsRulesConfig,
@@ -122,13 +118,9 @@ type GroupComponentMap = {
   collapse: typeof MsCollapse;
 };
 
-/** 展示类型 */
+/** 展示类型（avatar/image/progress/rate 已移除） */
 type ShowComponentMap = {
   empty: typeof MsEmptyField;
-  rate: typeof MsRate;
-  progress: typeof MsProgress;
-  avatar: typeof MsAvatar;
-  image: typeof MsImage;
 };
 
 /** 业务类型 */
@@ -167,12 +159,8 @@ const components: ComponentsMap = {
   paginationSelect: MsPaginationSelect,
   treeSelect: MsTreeSelect,
   checkbox: MsCheckbox,
-  rate: MsRate,
   radio: MsRadio,
-  progress: MsProgress,
-  avatar: MsAvatar,
   switch: MsSwitch,
-  image: MsImage,
   cascader: MsCascader,
   formItem: Form.Item,
   form: Form,
