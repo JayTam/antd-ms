@@ -8,19 +8,7 @@ type InnerKeys = keyof InnerComponentMap;
 // 前期类型只要基础MsField类型,剔除复杂类型，后期测试在继续支持
 export type RcValueType = keyof Omit<
   ComponentsMap,
-  | InnerKeys
-  | 'textArea'
-  | 'search'
-  | 'upload'
-  | 'group'
-  | 'collapse'
-  | 'empty'
-  | 'resourceTags'
-  | 'presetResourceTags'
-  | 'formList '
-  | 'formTable'
-  | 'partUpload'
-  | 'userGroup'
+  InnerKeys | 'textArea' | 'search' | 'upload' | 'group' | 'collapse' | 'empty' | 'formList' | 'formTable'
 >;
 
 export type MsRulesConfigRef = Ref<HTMLDivElement>;

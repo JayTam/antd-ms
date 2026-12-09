@@ -1,5 +1,5 @@
 import type { GetProps, GetRef } from 'antd';
-import { Input } from 'antd';
+import type { Input } from 'antd';
 import type { Ref } from 'react';
 import type { MsFieldBaseProps } from '../../components/MsField/types';
 

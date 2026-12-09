@@ -9,7 +9,6 @@ import { MULTIPLE_SELECT_MULTIPLE_FILTER, SINGLE_SELECT_TABLE_FILTER } from '../
 import type { MsTableColumns, MsTableComponentProps, QueryType } from '../types';
 import { findSortOrder } from '../utils/sorter';
 import useTableFilterSearch from './useTableFilterSearch';
-import ResourceTagsTableCell from '@jaytam/antd-ms/fields/MsPresetResourceTags/components/ResourceTagsTableCell';
 import type { ReactNode } from 'react';
 import React from 'react';
 import { getMatchedOptions } from '../utils/render';
@@ -17,7 +16,6 @@ import { getMatchedOptions } from '../utils/render';
 type ExtraProps = {
   query: QueryType;
   requestValeEnumMap: any;
-  onSearch: () => void;
 };
 
 /**
@@ -25,11 +23,10 @@ type ExtraProps = {
  * 1. 默认超长省略
  * 2. 列宽度默认 90 px
  * 3. 重写渲染函数
- * 4. 集成资源标签
  */
 function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraProps: ExtraProps) {
   const { tableColumns, columnEmptyText = '-', editable } = props;
-  const { query, requestValeEnumMap, onSearch } = extraProps;
+  const { query, requestValeEnumMap } = extraProps;
 
   const { getColumnSearchProps } = useTableFilterSearch();
 
@@ -145,7 +142,7 @@ function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraPr
       const originRender = column.render;
 
       column.render = (...args) => {
-        const [text, record] = args;
+        const [text] = args;
 
         // 自定义渲染
         if (isFunction(originRender)) {
@@ -161,20 +158,6 @@ function useTableColumns<P, R, D>(props: MsTableComponentProps<P, R, D>, extraPr
         // request 方式获取 valueEnum，loading动画
         if (isFunction(column.request) && isNil(column.valueEnum)) {
           return <Skeleton.Button active block size="small" />;
-        }
-
-        // 渲染资源标签类型（业务组件）的Cell
-        if (column.valueType === 'presetResourceTags' || column.valueType === 'resourceTags') {
-          return (
-            <ResourceTagsTableCell
-              resource={record.resource}
-              onRefresh={onSearch}
-              // 资源中心使用，隐藏编辑按钮
-              hideEditInTable={(column.fieldProps as any)?.hideEditInTable}
-              // 气泡弹窗的展示方向
-              popoverProps={(column.fieldProps as any)?.popoverProps}
-            />
-          );
         }
 
         //  -------------------上面优先级高直接返回---------------------------------

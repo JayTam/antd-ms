@@ -8,7 +8,7 @@ import type {
   PopconfirmProps,
   RowProps,
 } from 'antd';
-import { Form } from 'antd';
+import type { Form } from 'antd';
 import type { NamePath } from 'rc-field-form/lib/interface';
 import type { ReactNode, Ref } from 'react';
 import type { MsFieldBaseProps } from '../../components/MsField/types';

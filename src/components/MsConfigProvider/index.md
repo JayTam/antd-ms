@@ -40,7 +40,7 @@ export default Demo;
 | iconScriptUrl | 额外的 icon 资源 | `string \| string[]` | - |
 | locale | 国际化文案 | `LocaleType` | 中文包资源 | 2.24.0 |
 | sentryInfo | sentry 相关配置 | `SentryInterface` | - |
-| resourceApiVersion | 资源接口版本号，影响业务组件 resourceTags 和 presetResourceTags | `v1 \| v2` | v1 |
+| resourceApiVersion | 资源接口版本号（历史业务字段配置；resourceTags / presetResourceTags 已移除） | `v1 \| v2` | v1 |
 | pageAutoBack | 是否开启 MsPage 返回按钮自动返回功能 | `boolean` | - | 2.21.12 |
 | prefixCls | 透传 antd `ConfigProvider` 的组件类名前缀 | `string` | `ant` | 升级 Phase A |
 | theme | antd v5+ Design Token（`ConfigProvider.theme`）；未传时默认 `antdMsTheme`。antd4 下仅存入 context，不注入 | `AntdMsTheme \| object` | `antdMsTheme` | 升级 Phase A |

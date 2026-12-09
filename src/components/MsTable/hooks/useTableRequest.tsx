@@ -1,11 +1,8 @@
 import { omitEmptyDeep, omitNilDeep, omitPrivateDeep, trimValuesDeep } from '@jaytam/antd-ms/utils';
 import { useRequest, useUpdateEffect } from 'ahooks';
 
-import type { FormInstance } from 'antd';
 import { cloneDeep, isFunction, isNil, isObject, merge, omit } from 'lodash-es';
 import { useLayoutEffect, useRef, useState } from 'react';
-import { usePresetTag } from '../../../fields/MsPresetResourceTags/hooks';
-import { useResourceTag } from '../../../fields/MsResourceTags/hooks';
 import {
   CURRENT_KEY,
   DEFAULT_PAGINATION_FIELD_NAMES,
@@ -21,8 +18,6 @@ import { transformPrimitiveType } from '../utils';
 import { parseSorter } from '../utils/sorter';
 
 type ExtraProps = {
-  // setSelectedRowKeys: any;
-  form: FormInstance;
   handleRefresh: (resetPageIndex: boolean, page?: number) => void;
   query: QueryType;
 };
@@ -42,7 +37,6 @@ const DEFAULT_POLLING_PARAMS = {
  * 1层：request
  * 2层：postedRequest 处理请求参数和返回参数
  * 3层：frontPaginationRequest 处理前端分页
- * 4层：mergedRequest 处理资源标签请求
  * @param props
  */
 function useTableRequest<P, R, D>(props: MsTableProps<P, R, D>, extraProps: ExtraProps) {
@@ -71,7 +65,7 @@ function useTableRequest<P, R, D>(props: MsTableProps<P, R, D>, extraProps: Extr
     onLoad,
     search,
   } = props;
-  const { form, query, handleRefresh } = extraProps;
+  const { query, handleRefresh } = extraProps;
   const FIELD_NAMES = merge({ ...DEFAULT_PAGINATION_FIELD_NAMES }, fieldNames);
   const SORT_NAMES = merge({ ...DEFAULT_SORT_NAMES }, sortNames);
   // useRequest的请求轮询参数
@@ -185,20 +179,11 @@ function useTableRequest<P, R, D>(props: MsTableProps<P, R, D>, extraProps: Extr
     }
   };
 
-  /** 第二层：资源标签合并请求，过渡阶段有两个组件 */
-  const { mergedRequest: resourceTagsRequest } = useResourceTag({
-    request: frontPaginationRequest,
-    form,
-    columns,
-  });
-  const { mergedRequest } = usePresetTag({ request: resourceTagsRequest, form, columns });
-
   /**
-   * 表格请求，请求分为几部分，按洋葱模型解释分开3层：
+   * 表格请求，请求分为几部分，按洋葱模型解释：
    * 1. 请求参数解析以及组装，tableRequest 属于第一层
-   * 2. 资源标签合并请求
-   * 3. 前端请求逻辑处理
-   * 4. 处理请求参数和响应数据
+   * 2. 前端请求逻辑处理
+   * 3. 处理请求参数和响应数据
    * @param tableRequestPrams
    * @returns
    */
@@ -231,7 +216,7 @@ function useTableRequest<P, R, D>(props: MsTableProps<P, R, D>, extraProps: Extr
       ? transformFn(transformedPrimitiveType)
       : transformedPrimitiveType;
 
-    const res = await mergedRequest(handledRequestParams);
+    const res = await frontPaginationRequest(handledRequestParams);
     return res.data ?? [];
   };
 
