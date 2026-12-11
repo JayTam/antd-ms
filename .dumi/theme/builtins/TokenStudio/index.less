@@ -1,0 +1,115 @@
+.ams-token-studio {
+  margin: 18px 0 36px;
+  color: var(--site-fg);
+  font-family: var(--ams-sans);
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+.ams-ts-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 20px;
+}
+
+.ams-ts-panel {
+  border-radius: 16px;
+  padding: 22px;
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  box-shadow: var(--site-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.ams-ts-presets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ams-ts-preset-btn {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--site-border);
+  background: var(--site-well);
+  color: var(--site-fg);
+  font-size: 12.5px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &.is-active {
+    background: var(--site-surface);
+    border-color: var(--site-accent);
+    font-weight: 600;
+    box-shadow: 0 0 0 1px var(--site-accent);
+  }
+}
+
+.ams-ts-radii {
+  display: flex;
+  gap: 8px;
+
+  button {
+    flex: 1;
+    height: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--site-border);
+    background: var(--site-well);
+    color: var(--site-muted);
+    font-family: var(--ams-mono);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+
+    &.is-active {
+      background: var(--site-accent-soft);
+      border-color: var(--site-accent);
+      color: var(--site-accent);
+      font-weight: 700;
+    }
+  }
+}
+
+.ams-ts-swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.ams-ts-swatch-card {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--site-border);
+  background: var(--site-surface);
+  box-shadow: var(--site-shadow-sm);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--site-accent);
+  }
+}
+
+@media only screen and (max-width: 960px) {
+  .ams-ts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ams-ts-swatches {
+    grid-template-columns: 1fr 1fr;
+  }
+}

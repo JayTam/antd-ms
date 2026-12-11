@@ -8,9 +8,13 @@ group:
   order: -1
 ---
 
-# 字段组件
+# 字段原语总览
 
-字段组件是用户界面中用于收集用户输入的交互元素，每个组件负责处理特定类型的数据输入或选择。在 Schema 表单设计中，字段组件的关键特性之一是从配置字符串映射到具体的 UI 组件。
+字段组件是用户界面中用于收集用户输入的强语义交互原语，在 Schema 驱动架构中通过 `valueType` 字符串同步映射至 `MsTable`、`MsForm`、`MsDescriptions` 与 `MsField`。
+
+<ComponentOverview></ComponentOverview>
+
+## 映射机制说明
 
 通过简单的字符串标识，系统能够自动选择并实例化相应的字段组件。例如：
 
