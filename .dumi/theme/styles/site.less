@@ -4,7 +4,7 @@
  */
 
 html.dumi-theme-antd-root {
-  --site-max-width: 1360px;
+  --site-max-width: 1680px;
   --site-bg: #ffffff;
   --site-well: #f4f7fb;
   --site-surface: #ffffff;
@@ -403,6 +403,7 @@ html.dumi-theme-antd-root main {
     .dumi-default-previewer-demo,
     .code-box-demo {
       background: var(--site-surface) !important;
+      overflow-x: auto;
     }
 
     .dumi-default-previewer-meta,
@@ -429,7 +430,19 @@ html.dumi-theme-antd-root main {
 /* ---------- Right Anchor TOC & Content Padding Alignment ---------- */
 .dumi-theme-antd-root {
   @media only screen and (min-width: 993px) {
-    /* Dock fixed right TOC to the right edge of the 1360px container */
+    /* Keep desktop sidebar compact (240px) so enterprise demos like MsTable get maximum width */
+    main > .ant-col:has(.ant-menu-root) {
+      flex: 0 0 240px !important;
+      max-width: 240px !important;
+    }
+
+    main > .ant-col:has(> article) {
+      flex: 1 1 0 !important;
+      max-width: none !important;
+      min-width: 0 !important;
+    }
+
+    /* Dock fixed right TOC to the right edge of the 1680px container */
     main .ant-col section:has(.ant-anchor) {
       inset-inline-end: ~'max(16px, calc((100% - var(--site-max-width)) / 2 + 16px))' !important;
       margin-inline-end: 0 !important;
@@ -441,8 +454,8 @@ html.dumi-theme-antd-root main {
     main
       .ant-col:has(section .ant-anchor-link)
       > div:not(.prev-next-nav):not(.ams-footer):not(:has(section .ant-anchor)) {
-      padding-left: 40px !important;
-      padding-right: 192px !important;
+      padding-left: 36px !important;
+      padding-right: 184px !important;
     }
 
     /* Pages WITHOUT TOC links (e.g. /components, /fields overview): flush with 24px container right edge */
@@ -450,7 +463,7 @@ html.dumi-theme-antd-root main {
     main
       .ant-col:not(:has(section .ant-anchor-link))
       > div:not(.prev-next-nav):not(.ams-footer):not(:has(section .ant-anchor)) {
-      padding-left: 40px !important;
+      padding-left: 36px !important;
       padding-right: 24px !important;
     }
   }
