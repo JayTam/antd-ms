@@ -74,12 +74,9 @@ export default defineConfig({
     },
     theme: {
       token: {
-        colorPrimary: '#006EFF',
-        colorInfo: '#006EFF',
-        colorLink: '#006EFF',
-        colorText: '#0f1c2a',
-        colorTextHeading: '#0f1c2a',
-        colorTextSecondary: '#5b6b7c',
+        colorPrimary: '#0066FF',
+        colorInfo: '#0066FF',
+        colorLink: '#0066FF',
         borderRadius: 8,
         fontSize: 14,
       },

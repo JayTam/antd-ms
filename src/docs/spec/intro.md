@@ -4,7 +4,11 @@ toc: content
 order: 1
 ---
 
-# 总览
+# 设计系统与动态主题
+
+基于 Ant Design 6 CSS-in-JS Token 架构构建，通过 `MsConfigProvider` 与 `getAntdTheme()` 统一管理中台品牌色、圆角与全局交互契约。
+
+<TokenStudio></TokenStudio>
 
 ## 设计规范的优势
 
