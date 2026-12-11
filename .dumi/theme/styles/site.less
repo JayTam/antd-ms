@@ -4,6 +4,7 @@
  */
 
 html.dumi-theme-antd-root {
+  --site-max-width: 1360px;
   --site-bg: #ffffff;
   --site-well: #f4f7fb;
   --site-surface: #ffffff;
@@ -86,16 +87,29 @@ body {
   font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
 }
 
-/* ---------- Main container ---------- */
+/* ---------- Main container (unified 1360px site grid) ---------- */
 .dumi-theme-antd-root {
   main {
+    width: 100%;
+    max-width: var(--site-max-width);
+    margin: 0 auto !important;
     background: var(--site-bg) !important;
-    margin-top: 0 !important;
+    box-sizing: border-box;
+  }
+
+  .ams-page-container {
+    width: 100%;
+    max-width: var(--site-max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+    flex: 1;
   }
 }
 
 html.dumi-theme-antd-root main {
   margin-top: 0 !important;
+  margin-inline: auto !important;
 }
 
 /* ---------- Left Documentation Sidebar ---------- */
@@ -115,7 +129,7 @@ html.dumi-theme-antd-root main {
   .ant-menu.ant-menu-root.ant-menu-inline {
     background: transparent !important;
     border-inline-end: none !important;
-    padding: 4px 12px 48px;
+    padding: 4px 12px 48px 14px;
 
     .ant-menu-item-group-title {
       margin: 18px 0 6px;
@@ -347,6 +361,8 @@ html.dumi-theme-antd-root main {
     }
 
     table {
+      width: 100%;
+      max-width: 100%;
       font-size: 13px;
       border-color: var(--site-border) !important;
 
@@ -362,6 +378,12 @@ html.dumi-theme-antd-root main {
         color: var(--site-fg) !important;
         border-color: var(--site-border) !important;
         vertical-align: top;
+        word-break: break-word;
+
+        code {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
       }
     }
   }
@@ -404,8 +426,35 @@ html.dumi-theme-antd-root main {
   }
 }
 
-/* ---------- Right Anchor TOC ---------- */
+/* ---------- Right Anchor TOC & Content Padding Alignment ---------- */
 .dumi-theme-antd-root {
+  @media only screen and (min-width: 993px) {
+    /* Dock fixed right TOC to the right edge of the 1360px container */
+    main .ant-col section:has(.ant-anchor) {
+      inset-inline-end: ~'max(16px, calc((100% - var(--site-max-width)) / 2 + 16px))' !important;
+      margin-inline-end: 0 !important;
+      top: 76px !important;
+    }
+
+    /* Pages WITH TOC links: balanced left padding + clear right gutter for 160px TOC */
+    main .ant-col:has(section .ant-anchor-link) > article:not(.ams-surface),
+    main
+      .ant-col:has(section .ant-anchor-link)
+      > div:not(.prev-next-nav):not(.ams-footer):not(:has(section .ant-anchor)) {
+      padding-left: 40px !important;
+      padding-right: 192px !important;
+    }
+
+    /* Pages WITHOUT TOC links (e.g. /components, /fields overview): flush with 24px container right edge */
+    main .ant-col:not(:has(section .ant-anchor-link)) > article:not(.ams-surface),
+    main
+      .ant-col:not(:has(section .ant-anchor-link))
+      > div:not(.prev-next-nav):not(.ams-footer):not(:has(section .ant-anchor)) {
+      padding-left: 40px !important;
+      padding-right: 24px !important;
+    }
+  }
+
   .ant-anchor {
     .ant-anchor-ink-ball {
       border-color: var(--site-accent) !important;
