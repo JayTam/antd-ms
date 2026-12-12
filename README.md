@@ -23,7 +23,7 @@
 - 🎨 **Ant Design 6 运行时主题** —— 纯 CSS-in-JS Design Token，通过 `NeoConfigProvider` 与 `getAntdTheme()` 零 Less 动态换肤。
 - 🛡 **TypeScript** —— 全量 TypeScript 源码与完整类型推导。
 - 🌍 **国际化** —— 内置简体中文与英文语言包，支持按需扩展。
-- 🔄 **平滑兼容** —— 3.0 正式启用独立品牌 `antd-neo` 与 `Neo*` 前缀导出，同时完整保留 `Ms*` 兼容别名。
+- 🔄 **平滑兼容** —— 1.0 Beta 正式启用独立品牌 `antd-neo` 与 `Neo*` 前缀导出，同时完整保留 `Ms*` 兼容别名。
 
 ## 🖥 浏览器支持
 
@@ -38,13 +38,13 @@
 
 ```bash
 # pnpm（推荐）
-pnpm add antd-neo
+pnpm add antd-neo@beta
 
 # npm
-npm install antd-neo
+npm install antd-neo@beta
 
 # yarn
-yarn add antd-neo
+yarn add antd-neo@beta
 ```
 
 ## 🔨 使用
@@ -79,7 +79,7 @@ export default () => (
 | --- | --- |
 | [`@jaytam/icons`](./packages/ms-icons) | 图标库 |
 | [`@jaytam/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
-| [`@jaytam/request-ms`](./packages/ms-request) | 请求封装（**已废弃**，将在 3.0.0 移除） |
+| [`@jaytam/request-ms`](./packages/ms-request) | 请求封装（**已废弃**，将在 1.0 正式版移除） |
 
 ## 🔗 相关链接
 

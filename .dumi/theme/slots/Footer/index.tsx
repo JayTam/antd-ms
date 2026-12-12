@@ -21,7 +21,7 @@ export default function Footer() {
                 <BrandLogo size={24} />
                 <span>Antd Neo</span>
               </Link>
-              <span className="ams-footer-pkg-tag">antd-neo@3.0.0</span>
+              <span className="ams-footer-pkg-tag">antd-neo@1.0.0-beta.1</span>
             </div>
             <p className="ams-footer-lead">
               面向中后台与云原生控制台的 Schema 驱动 React 业务组件系统。基于 Ant Design 6 CSS-in-JS

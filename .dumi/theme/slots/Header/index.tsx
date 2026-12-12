@@ -113,8 +113,8 @@ const Header: FC = () => {
             <BrandLogo size={26} />
             <span className="ams-brand-wordmark">Antd Neo</span>
           </Link>
-          <span className="ams-version-badge" title="antd-neo v3.0.0 · Ant Design 6">
-            v3.0
+          <span className="ams-version-badge" title="antd-neo 1.0.0-beta.1 · Ant Design 6">
+            v1.0-beta
           </span>
         </div>
 

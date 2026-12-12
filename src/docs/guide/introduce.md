@@ -7,7 +7,7 @@ group:
   order: 1
 ---
 
-# Antd Neo 3.0 介绍
+# Antd Neo 介绍
 
 **Antd Neo**（`antd-neo`）是面向企业级中后台与云原生控制台的 **Schema 驱动 React 业务组件系统**。它构建于 **Ant Design 6** 原生 CSS-in-JS 架构之上，提供 **19 个中台高阶业务容器** 与 **28 种强语义字段原语**，让研发团队用一份 `columns` 契约同时驱动列表页、表单页与详情页。
 
@@ -54,6 +54,6 @@ Antd Neo **不是** Ant Design 的替代品，而是针对中后台高频场景�
 ## 下一步
 
 - 5 分钟跑通第一个页面 → [快速上手](/guide/install)
-- 从 2.x（Ant Design 4）升级 → [从 2.x 升级到 3.0](/guide/migration)
+- 从旧版 `@jaytam/antd-ms@2.x`（Ant Design 4）迁移 → [从 Antd-MS 2.x 迁移到 1.0 Beta](/guide/migration)
 - 深入理解 `columns` 与 `valueType` → [Schema 驱动与字段体系](/guide/schema)
 - 调试实时主题与 Design Tokens → [设计系统总览](/spec/intro)

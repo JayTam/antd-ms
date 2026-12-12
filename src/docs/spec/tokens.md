@@ -6,7 +6,7 @@ toc: content
 
 # 色彩、排版与 Design Tokens
 
-Antd Neo 3.0 全面拥抱 **Ant Design 6 运行时 Design Token**，无需编译期 Less 变量注入，即可在全局或局部子树中完成品牌色定制与亮/暗色切换。
+Antd Neo 全面拥抱 **Ant Design 6 运行时 Design Token**，无需编译期 Less 变量注入，即可在全局或局部子树中完成品牌色定制与亮/暗色切换。
 
 ## 1. 接入方式
 

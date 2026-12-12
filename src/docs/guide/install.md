@@ -9,11 +9,11 @@ group:
 
 # 快速上手
 
-本指南帮助你在 5 分钟内完成 `antd-neo@3.x` 的安装、全局主题接入，并编写第一个 Schema 驱动的中台页面。
+本指南帮助你在 5 分钟内完成 `antd-neo@1.0-beta` 的安装、全局主题接入，并编写第一个 Schema 驱动的中台页面。
 
 ## 1. 环境与前置依赖
 
-`antd-neo@3.0.0` 基于 **Ant Design 6** 与 **React 18+** 构建，请确认宿主项目满足以下 Peer Dependencies：
+`antd-neo@1.0.0-beta.1` 基于 **Ant Design 6** 与 **React 18+** 构建，请确认宿主项目满足以下 Peer Dependencies：
 
 ```json
 {
@@ -25,7 +25,7 @@ group:
 }
 ```
 
-> 若项目仍停留在 `@jaytam/antd-ms@2.x`（`antd@4.x`），请先阅读 [从 2.x 升级到 3.0](/guide/migration)。
+> 若项目仍停留在 `@jaytam/antd-ms@2.x`（`antd@4.x`），请先阅读 [从 Antd-MS 2.x 迁移到 1.0 Beta](/guide/migration)。
 
 ## 2. 安装包
 
@@ -34,15 +34,15 @@ group:
 :::code-group
 
 ```bash [pnpm]
-pnpm add antd-neo
+pnpm add antd-neo@beta
 ```
 
 ```bash [npm]
-npm install antd-neo
+npm install antd-neo@beta
 ```
 
 ```bash [yarn]
-yarn add antd-neo
+yarn add antd-neo@beta
 ```
 
 :::

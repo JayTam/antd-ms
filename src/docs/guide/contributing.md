@@ -71,7 +71,7 @@ pnpm run build:docs
 | --- | --- | --- |
 | `feat` | 新增组件、字段或功能特性 | `feat(ms-table): 支持列宽拖拽持久化` |
 | `fix` | 修复 Bug 或样式回归 | `fix(ms-form): 修复分步表单校验状态未重置` |
-| `docs` | 文档、示例或站点 UI 改进 | `docs(guide): 重写快速上手与 3.0 升级指南` |
+| `docs` | 文档、示例或站点 UI 改进 | `docs(guide): 重写快速上手与 1.0 Beta 迁移指南` |
 | `refactor` | 不改变外部行为的代码重构 | `refactor(ms-field): 抽离通用枚举格式化逻辑` |
 | `test` | 补充或修正单元测试 | `test(ms-actions): 补充折叠菜单交互用例` |
 | `chore` | 工程配置、构建或依赖维护 | `chore(deps): 升级 antd 至 6.7.3` |
@@ -80,7 +80,7 @@ pnpm run build:docs
 
 版本发布遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)：
 
-- **主版本号（`X.0.0`）**：包含不兼容的架构或 API 变更（例如 `3.0.0` 升级至 Ant Design 6）；
+- **主版本号（`X.0.0`）**：包含不兼容的架构或 API 变更（例如 `1.0.0` 首个正式版）；
 - **次版本号（`X.Y.0`）**：向下兼容的新组件、新 `valueType` 或新能力；
 - **修订号（`X.Y.Z`）**：向下兼容的问题修复；
 - **预发布版本（`X.Y.Z-beta.N`）**：统一使用 `beta` 标识先行验证，稳定后转为正式版本。
