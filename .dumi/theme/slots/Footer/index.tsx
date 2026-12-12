@@ -17,11 +17,11 @@ export default function Footer() {
         <div className="ams-footer-grid">
           <div>
             <div className="ams-footer-brand-head">
-              <Link to="/" className="ams-footer-brand-link" aria-label="Antd-MS 首页">
+              <Link to="/" className="ams-footer-brand-link" aria-label="Antd Neo 首页">
                 <BrandLogo size={24} />
-                <span>Antd-MS</span>
+                <span>Antd Neo</span>
               </Link>
-              <span className="ams-footer-pkg-tag">@jaytam/antd-ms@3.0.0</span>
+              <span className="ams-footer-pkg-tag">antd-neo@3.0.0</span>
             </div>
             <p className="ams-footer-lead">
               面向中后台与云原生控制台的 Schema 驱动 React 业务组件系统。基于 Ant Design 6 CSS-in-JS

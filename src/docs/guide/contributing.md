@@ -9,7 +9,7 @@ group:
 
 # 贡献与工程规范
 
-欢迎参与 `@jaytam/antd-ms` 的研发与文档建设。本页汇总了仓库目录结构、本地开发命令、提交规范与版本发布约定，帮助你高效提交高质量 PR。
+欢迎参与 `antd-neo` 的研发与文档建设。本页汇总了仓库目录结构、本地开发命令、提交规范与版本发布约定，帮助你高效提交高质量 PR。
 
 ## 1. 仓库目录结构
 
@@ -22,7 +22,7 @@ antd-ms/
 ├── src/
 │   ├── components/         # 19 个中台业务组件（每个组件含源码、__demo__、__test__ 与 index.md）
 │   ├── fields/             # 28 种强语义字段原语
-│   ├── design/             # getAntdTheme()、antdMsTheme 与 designToken
+│   ├── design/             # getAntdTheme()、antdNeoTheme 与 designToken
 │   ├── locale/             # zh_CN / en_US 国际化文案
 │   ├── hooks/              # 公共 React Hooks
 │   ├── utils/              # 工具函数
@@ -55,7 +55,7 @@ pnpm run build
 pnpm run build:docs
 ```
 
-> 需要在业务宿主项目中联调本地改动时，推荐使用 `yalc publish` / `yalc add @jaytam/antd-ms` 替代直接发布临时包。
+> 需要在业务宿主项目中联调本地改动时，推荐使用 `yalc publish` / `yalc add antd-neo` 替代直接发布临时包。
 
 ## 3. Git 提交规范
 

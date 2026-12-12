@@ -21,7 +21,7 @@ const TokenStudio: React.FC = () => {
   const [primary, setPrimary] = useState('#0066FF');
   const [radius, setRadius] = useState(8);
 
-  const jsxSnippet = `<MsConfigProvider
+  const jsxSnippet = `<NeoConfigProvider
   theme={{
     ...getAntdTheme(),
     token: {
@@ -56,7 +56,7 @@ const TokenStudio: React.FC = () => {
             </div>
             <h3 style={{ margin: 0, fontSize: 18, fontWeight: 750 }}>实时主题实验室</h3>
             <p style={{ margin: '6px 0 16px', fontSize: 13, color: 'var(--site-muted)' }}>
-              3.0 彻底告别 webpack less-loader，通过 <code>MsConfigProvider</code> 与{' '}
+              3.0 彻底告别 webpack less-loader，通过 <code>NeoConfigProvider</code> 与{' '}
               <code>getAntdTheme()</code> 纯运行时注入品牌色与圆角。
             </p>
 

@@ -1,9 +1,11 @@
 {
-  "name": "@jaytam/antd-ms",
+  "name": "antd-neo",
   "version": "3.0.0",
-  "description": "让中台开发更简单 -- 基于 Ant Design 二次封装的 React 业务组件库",
+  "description": "Antd Neo — 面向中后台与云原生控制台的 Schema 驱动 React 业务组件库（基于 Ant Design 6）",
   "keywords": [
     "antd",
+    "antd-neo",
+    "neo",
     "antd-ms",
     "react",
     "react-component",

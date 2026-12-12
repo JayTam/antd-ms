@@ -1,9 +1,9 @@
 <div align="center">
   <a name="readme-top"></a>
 
-  <img width="500" src="public/svgs/logo.svg" alt="antd-ms logo">
+  <img width="260" src="public/svgs/logo.svg" alt="Antd Neo logo">
 
-Antd-MS —— 基于 Ant Design 二次封装的 React 业务组件库，让中台开发更简单。
+**Antd Neo**（`antd-neo`）—— 面向企业级中后台与云原生控制台的 Schema 驱动 React 业务组件库，基于 **Ant Design 6** 原生 CSS-in-JS 架构构建。
 
 [![NPM version][npm-image]][npm-url]
 [![NPM downloads][download-image]][download-url]
@@ -18,12 +18,12 @@ Antd-MS —— 基于 Ant Design 二次封装的 React 业务组件库，让中�
 
 ## ✨ 特性
 
-- 📦 **开箱即用** —— 40+ 业务组件、40+ 字段组件，覆盖中后台高频场景。
-- 🛡 **TypeScript** —— 全量 TypeScript 编写，提供完整的类型定义与智能提示。
-- 🎨 **主题定制** —— 基于 less 变量与 ConfigProvider，轻松适配业务品牌色。
-- 🌍 **国际化** —— 内置多语言能力，支持按需扩展。
-- 🧩 **Schema 驱动** —— 配套 schema-render 渲染引擎，配置即页面。
-- 📐 **设计规范** —— 统一的设计语言与交互规范，保持中台一致性。
+- 📦 **开箱即用** —— 19 个高阶中台业务容器 + 28 种强语义字段原语，覆盖列表、表单、详情与云原生运维高频场景。
+- 🧩 **Schema 驱动** —— 定义一次 `columns` 契约，同步驱动 `NeoTable` / `NeoForm` / `NeoDescriptions` 三端界面。
+- 🎨 **Ant Design 6 运行时主题** —— 纯 CSS-in-JS Design Token，通过 `NeoConfigProvider` 与 `getAntdTheme()` 零 Less 动态换肤。
+- 🛡 **TypeScript** —— 全量 TypeScript 源码与完整类型推导。
+- 🌍 **国际化** —— 内置简体中文与英文语言包，支持按需扩展。
+- 🔄 **平滑兼容** —— 3.0 正式启用独立品牌 `antd-neo` 与 `Neo*` 前缀导出，同时完整保留 `Ms*` 兼容别名。
 
 ## 🖥 浏览器支持
 
@@ -37,41 +37,39 @@ Antd-MS —— 基于 Ant Design 二次封装的 React 业务组件库，让中�
 ## 📦 安装
 
 ```bash
+# pnpm（推荐）
+pnpm add antd-neo
+
 # npm
-npm install @jaytam/antd-ms
+npm install antd-neo
 
 # yarn
-yarn add @jaytam/antd-ms
-
-# pnpm（推荐）
-pnpm add @jaytam/antd-ms
+yarn add antd-neo
 ```
 
 ## 🔨 使用
 
 ```tsx
-import { MsForm } from '@jaytam/antd-ms';
+import { NeoConfigProvider, NeoForm, getAntdTheme } from 'antd-neo';
 
-export default () => {
-  return (
-    <MsForm
+export default () => (
+  <NeoConfigProvider theme={getAntdTheme()}>
+    <NeoForm
       columns={[
-        {
-          title: '姓名',
-          dataIndex: 'name',
-        },
+        { title: '集群名称', dataIndex: 'name' },
+        { title: '私网地址', dataIndex: 'ip', valueType: 'ip' },
       ]}
       onFinish={async (values) => {
         console.log(values);
       }}
     />
-  );
-};
+  </NeoConfigProvider>
+);
 ```
 
 ## 🧩 组件概览
 
-`@jaytam/antd-ms` 提供业务组件、字段组件以及布局、Hooks 等多种能力，全部组件与 API 请查阅[组件总览][components-url]。
+`antd-neo` 提供业务容器、字段原语以及布局、Hooks 等多种能力（未来子包将统一归属 `@antd-neo/*` 组织范围），全部组件与 API 请查阅[组件总览][components-url]。
 
 ### 子包
 

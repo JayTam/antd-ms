@@ -37,6 +37,8 @@ export default async () => {
       moduleNameMapper: {
         '^.+\\.(css|less|sass|scss|stylus)$': require.resolve('identity-obj-proxy'),
         '\\.(png|jpg|jpeg|gif)$': 'jest-transform-stub',
+        '^antd-neo$': '<rootDir>/src/index.ts',
+        '^antd-neo/(.*)$': '<rootDir>/src/$1',
         '^@jaytam/antd-ms$': '<rootDir>/src/index.ts',
         '^@jaytam/antd-ms/(.*)$': '<rootDir>/src/$1',
         '^@jaytam/icons$': '<rootDir>/packages/ms-icons/src/index.ts',

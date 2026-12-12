@@ -25,7 +25,8 @@ function ComponentMeta() {
 
   const githubAtomUrl = `https://github.com/JayTam/antd-ms/tree/main/src/${atomUrlName}`;
 
-  const importStatement = meta.frontmatter.import ?? `import { ${atom} } from '@jaytam/antd-ms';`;
+  const neoAtom = atom?.startsWith('Ms') ? `Neo${atom.slice(2)}` : atom;
+  const importStatement = meta.frontmatter.import ?? `import { ${neoAtom} } from 'antd-neo';`;
 
   const catalogMeta = resolveCatalogMeta(atom);
   const fieldValueType =

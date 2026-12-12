@@ -349,11 +349,11 @@ export default function CustomHomePage() {
             <div className="ams-hero-editorial">
               <div className="ams-release-pill">
                 <span className="ams-mono" style={{ color: heroAccent, fontWeight: 700 }}>
-                  @jaytam/antd-ms v3.0
+                  antd-neo v3.0
                 </span>
                 <span>·</span>
                 <span>Ant Design 6 原生 CSS-in-JS 架构</span>
-                <Link to="/guide/install" style={{ color: heroAccent }}>
+                <Link to="/guide/migration" style={{ color: heroAccent }}>
                   升级指南 →
                 </Link>
               </div>
@@ -387,12 +387,12 @@ export default function CustomHomePage() {
                 <button
                   type="button"
                   className="ams-cli-pill"
-                  onClick={() => copyText('pnpm add @jaytam/antd-ms')}
+                  onClick={() => copyText('pnpm add antd-neo')}
                 >
                   <span className="ams-mono" style={{ color: 'var(--site-muted)' }}>
                     $
                   </span>
-                  <code>pnpm add @jaytam/antd-ms</code>
+                  <code>pnpm add antd-neo</code>
                   <span className="ams-cli-copy">复制</span>
                 </button>
               </div>
@@ -2664,7 +2664,7 @@ export default function CustomHomePage() {
             >
               现已发布{' '}
               <code className="ams-mono" style={{ color: '#7dd3fc' }}>
-                @jaytam/antd-ms@3.0.0
+                antd-neo@3.0.0
               </code>
               ，全面拥抱 Ant Design 6 Token 体系与完整 TypeScript 类型推导。
             </p>
