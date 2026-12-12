@@ -433,7 +433,9 @@ html.dumi-theme-antd-root main {
     /* Keep desktop sidebar compact (240px) so enterprise demos like MsTable get maximum width */
     main > .ant-col:has(.ant-menu-root) {
       flex: 0 0 240px !important;
+      width: 240px !important;
       max-width: 240px !important;
+      min-width: 0 !important;
     }
 
     main > .ant-col:has(> article) {
@@ -443,25 +445,25 @@ html.dumi-theme-antd-root main {
     }
 
     /* Dock fixed right TOC to the right edge of the 1680px container */
-    main .ant-col section:has(.ant-anchor) {
+    main > .ant-col:has(> article) section:has(.ant-anchor) {
       inset-inline-end: ~'max(16px, calc((100% - var(--site-max-width)) / 2 + 16px))' !important;
       margin-inline-end: 0 !important;
       top: 76px !important;
     }
 
     /* Pages WITH TOC links: balanced left padding + clear right gutter for 160px TOC */
-    main .ant-col:has(section .ant-anchor-link) > article:not(.ams-surface),
+    main > .ant-col:has(> article):has(section .ant-anchor-link) > article:not(.ams-surface),
     main
-      .ant-col:has(section .ant-anchor-link)
+      > .ant-col:has(> article):has(section .ant-anchor-link)
       > div:not(.prev-next-nav):not(.ams-footer):not(:has(section .ant-anchor)) {
       padding-left: 36px !important;
       padding-right: 184px !important;
     }
 
     /* Pages WITHOUT TOC links (e.g. /components, /fields overview): flush with 24px container right edge */
-    main .ant-col:not(:has(section .ant-anchor-link)) > article:not(.ams-surface),
+    main > .ant-col:has(> article):not(:has(section .ant-anchor-link)) > article:not(.ams-surface),
     main
-      .ant-col:not(:has(section .ant-anchor-link))
+      > .ant-col:has(> article):not(:has(section .ant-anchor-link))
       > div:not(.prev-next-nav):not(.ams-footer):not(:has(section .ant-anchor)) {
       padding-left: 36px !important;
       padding-right: 24px !important;
