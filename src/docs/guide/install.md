@@ -1,50 +1,41 @@
 ---
-title: 安装
+title: 快速上手
+order: 2
 toc: content
 group:
-  title: 如何使用
+  title: 开始使用
   order: 1
 ---
 
-# 安装
+# 快速上手
 
-`@jaytam/antd-ms@2.x` 基于 `antd@4.x`。正在推进 **antd v4→v6** 升级；对外目标为 **`@jaytam/antd-ms@3.0.0`（peer `antd@^6`）**，详见 `docs/research/antd-v4-to-v6-upgrade-plan.md`。2.x 线继续服务 antd4 消费者。
+本指南帮助你在 5 分钟内完成 `@jaytam/antd-ms@3.x` 的安装、全局主题接入，并编写第一个 Schema 驱动的中台页面。
 
-## 前置依赖
+## 1. 环境与前置依赖
 
-请先检查项目中是否已安装以下依赖，已安装 `@jaytam/umiconfig` 则忽略。
+`@jaytam/antd-ms@3.0.0` 基于 **Ant Design 6** 与 **React 18+** 构建，请确认宿主项目满足以下 Peer Dependencies：
 
+```json
+{
+  "react": ">=18.0.0",
+  "react-dom": ">=18.0.0",
+  "antd": "^6.0.0",
+  "@ant-design/icons": "^6.0.0",
+  "react-router-dom": "^6.30.0"
+}
 ```
-"react": ">=16.9.0",
-"react-dom": ">=16.9.0",
-"antd": ">=4.24.0"
-```
 
-## 镜像仓库
+> 若项目仍停留在 `antd@4.x`，请先阅读 [从 2.x 升级到 3.0](/guide/migration)，或继续使用 `@jaytam/antd-ms@2.x`。
 
-`@jaytam/antd-ms` 没有发布到公有的 npm 上，需要先设置公司的私有镜像。
+## 2. 安装包
+
+`@jaytam/antd-ms` 已发布至公有 npm 仓库，直接使用你偏好的包管理器安装即可：
 
 :::code-group
-
-```bash [npm]
-npm config set registry https://registry.npmjs.org
-```
-
-```bash [yarn]
-yarn config set registry https://registry.npmjs.org
-```
 
 ```bash [pnpm]
-pnpm config set registry https://registry.npmjs.org
+pnpm add @jaytam/antd-ms
 ```
-
-:::
-
-## 安装
-
-选择不同的包管理器执行下面的安装命令。
-
-:::code-group
 
 ```bash [npm]
 npm install @jaytam/antd-ms
@@ -54,54 +45,85 @@ npm install @jaytam/antd-ms
 yarn add @jaytam/antd-ms
 ```
 
-```bash [pnpm]
-pnpm add @jaytam/antd-ms
-```
-
 :::
 
-## 配置
+## 3. 全局入口配置
 
-如果 `@jaytam/umiconfig >= 1.1.5` 要注意以下两点：
+在应用根节点包裹 [`MsConfigProvider`](/components/ms-config-provider)。Ant Design 6 采用原生 CSS-in-JS，**无需**再手动引入 `antd.less` 或配置 `less-loader`：
 
-1. 需要单独引入 antd 样式
+```tsx | pure
+import React from 'react';
+import { MsConfigProvider, getAntdTheme } from '@jaytam/antd-ms';
 
-```css
-/** global.less */
-@import '~antd/dist/antd.less';
+export default function App({ children }: { children: React.ReactNode }) {
+  return (
+    <MsConfigProvider theme={getAntdTheme()} withApp>
+      {children}
+    </MsConfigProvider>
+  );
+}
 ```
 
-2. 要确保 antd 样式在 antd-ms 组件之前引入
+- `theme={getAntdTheme()}`：注入 Antd-MS 默认品牌色与组件级 Token，你也可以按需覆盖任意 `token` 字段（详见 [色彩、排版与 Design Tokens](/spec/tokens)）。
+- `withApp`（默认 `true`）：自动用 Ant Design `App` 包裹子树，让静态调用的 `message` / `notification` / `modal` 自动继承主题与暗色模式。
 
-```js
-// app.tsx
-import './global.less';
-// 这里空一行，避免 prettier 自动格式化打乱引入顺序
+## 4. 编写第一个 Schema 页面
 
-import { MsConfigProvider } from '@jaytam/antd-ms';
-```
-
-## 示例
+只需声明一份 `columns`，即可用 [`MsForm`](/components/ms-form) 渲染出包含输入、下拉枚举与 IP 地址校验的完整表单；将同一份 `columns` 交给 [`MsTable`](/components/ms-table) 或 [`MsDescriptions`](/components/ms-descriptions)，即可直接复用为列表页与详情页。
 
 ```tsx | demo
 /**
  * defaultShowCode: true
  */
 import { MsForm } from '@jaytam/antd-ms';
+import { message } from 'antd';
+
+const columns = [
+  {
+    title: '集群名称',
+    dataIndex: 'name',
+    formItemProps: {
+      rules: [{ required: true, message: '请输入集群名称' }],
+    },
+  },
+  {
+    title: '网络类型',
+    dataIndex: 'network',
+    valueType: 'select' as const,
+    valueEnum: {
+      vpc: { text: '专有网络 VPC' },
+      classic: { text: '经典网络' },
+    },
+  },
+  {
+    title: '私网地址',
+    dataIndex: 'ip',
+    valueType: 'ip' as const,
+  },
+];
 
 export default () => {
   return (
     <MsForm
-      columns={[
-        {
-          title: '姓名',
-          dataIndex: 'name',
-        },
-      ]}
+      columns={columns}
       onFinish={async (values) => {
-        console.log(values);
+        message.success(`提交成功：${JSON.stringify(values)}`);
       }}
     />
   );
 };
 ```
+
+## 5. 按需引入重型编辑器
+
+为了保证主包体积精简，`MsCodeEditor`、`MsDiffEditor` 与 `MsRichText` 仅在显式导入时打包：
+
+```tsx | pure
+import { MsCodeEditor, MsDiffEditor, MsRichText } from '@jaytam/antd-ms';
+```
+
+## 下一步
+
+- 了解 `columns` 三端同源机制 → [Schema 驱动与字段体系](/guide/schema)
+- 配置中英文切换与全局图标 → [国际化与全局配置](/guide/locale)
+- 浏览所有 19 个业务组件与 28 种字段 → [组件总览](/components) · [字段总览](/fields)

@@ -3,6 +3,7 @@ import DumiSearchBar from 'dumi/theme-default/slots/SearchBar';
 import SiteContext from 'dumi/theme/slots/SiteContext';
 import React, { useCallback, useContext, useEffect, useState, type FC } from 'react';
 
+import BrandLogo from '../../components/BrandLogo';
 import { COMPONENT_CATALOG, FIELD_CATALOG } from '../../components/SpecimenArtwork';
 import { useLocale as useDemoLocale } from '../../context/locale';
 import './index.less';
@@ -109,28 +110,7 @@ const Header: FC = () => {
         {/* Left: Brand Emblem + Wordmark + v3.0 Badge */}
         <div className="ams-header-left">
           <Link to="/" className="ams-brand-link" aria-label="Antd-MS 首页">
-            <svg width="26" height="18" viewBox="0 0 56 36" fill="none" aria-hidden="true">
-              <rect
-                x="5"
-                y="9"
-                width="14"
-                height="24"
-                rx="7"
-                transform="rotate(-45 5 9)"
-                fill="#0066FF"
-              />
-              <rect
-                x="31"
-                y="9"
-                width="14"
-                height="24"
-                rx="7"
-                transform="rotate(45 31 9)"
-                fill="#0066FF"
-                fillOpacity="0.82"
-              />
-              <path d="M27 8L37 18L27 28L17 18L27 8Z" fill="#06B6D4" />
-            </svg>
+            <BrandLogo size={26} />
             <span className="ams-brand-wordmark">Antd-MS</span>
           </Link>
           <span className="ams-version-badge" title="@jaytam/antd-ms v3.0.0 · Ant Design 6">

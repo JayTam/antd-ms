@@ -6,7 +6,7 @@ toc: content
 
 # 版本迭代
 
-`antd-ms` 遵循 [Semantic Versioning 2.0.0](/guide/standard#版本号规范) 语义化版本规范。结合下面的 [更新日志](/guide/changelog#更新日志)、<a href="https://example.com/wiki" target="_blank">正式版问题</a> 和 <a href="https://example.com/wiki" target="_blank">Breaking Changes</a>，可以更全面地掌握组件库的更新状态与潜在影响。​
+`antd-ms` 遵循 [Semantic Versioning 2.0.0](/guide/contributing#4-语义化版本约定) 语义化版本规范。结合下面的 [更新日志](/guide/changelog#更新日志) 与 [GitHub Releases](https://github.com/JayTam/antd-ms/releases)，可以更全面地掌握组件库的更新状态与潜在影响。
 
 # 发布规则及周期
 

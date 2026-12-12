@@ -1,13 +1,6 @@
 import { css } from '@emotion/react';
 import classNames from 'classnames';
-import {
-  Helmet,
-  Outlet,
-  useLocale,
-  useLocation,
-  useRouteMeta,
-  useSiteData,
-} from 'dumi';
+import { Helmet, Outlet, useLocale, useLocation, useRouteMeta, useSiteData } from 'dumi';
 import React, { useContext, useEffect, useMemo, type FC } from 'react';
 
 import GlobalStyles from 'dumi-theme-antd/dist/common/GlobalStyles';
@@ -34,8 +27,7 @@ const DocLayout: FC = () => {
   const { loading } = useSiteData();
   const { direction } = useContext(SiteContext);
 
-  const isHome =
-    ['', '/'].includes(pathname) || pathname.startsWith('/index');
+  const isHome = ['', '/'].includes(pathname) || pathname.startsWith('/index');
 
   const content = useMemo(() => {
     if (isHome) {
@@ -44,7 +36,7 @@ const DocLayout: FC = () => {
 
     if (routeMeta.frontmatter?.sidebar === false) {
       return (
-        <div>
+        <div className="ams-page-container">
           <Outlet />
         </div>
       );
@@ -78,13 +70,9 @@ const DocLayout: FC = () => {
       if (selected && scroller) {
         const selectedRect = selected.getBoundingClientRect();
         const scrollerRect = scroller.getBoundingClientRect();
-        const selectedTop =
-          selectedRect.top - scrollerRect.top + scroller.scrollTop;
+        const selectedTop = selectedRect.top - scrollerRect.top + scroller.scrollTop;
         const viewHeight = scroller.clientHeight;
-        const target = Math.max(
-          0,
-          selectedTop - viewHeight / 2 + selectedRect.height / 2,
-        );
+        const target = Math.max(0, selectedTop - viewHeight / 2 + selectedRect.height / 2);
         const maxScroll = Math.max(0, scroller.scrollHeight - viewHeight);
         scroller.scrollTop = Math.min(target, maxScroll);
         return;
@@ -113,9 +101,7 @@ const DocLayout: FC = () => {
           data-direction={direction}
           className={classNames(['dumi-theme-antd-root', { rtl: direction === 'rtl' }])}
         />
-        <title>
-          {`${title || 'Antd-MS'}${description ? `-${description}` : ''}`}
-        </title>
+        <title>{`${title || 'Antd-MS'}${description ? `-${description}` : ''}`}</title>
         <meta name="description" content={description} />
       </Helmet>
       <GlobalStyles />
