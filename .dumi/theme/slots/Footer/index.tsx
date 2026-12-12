@@ -53,7 +53,6 @@ export default function Footer() {
               <li>antd-neo</li>
               <li>@jaytam/schema-render</li>
               <li>@jaytam/icons</li>
-              <li>@jaytam/request-ms</li>
             </ul>
           </div>
 

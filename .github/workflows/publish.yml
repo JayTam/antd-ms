@@ -45,7 +45,7 @@ jobs:
       - name: 预检 CHANGELOG 头块
         run: pnpm tsx ./scripts/inject-changelog-header.ts --check
 
-      # 预构建剩余 workspace 包（洋葱：icons → request-ms → schema-render → antd-neo）。
+      # 预构建剩余 workspace 包（洋葱：icons → schema-render → antd-neo）。
       # changeset publish 本身不跑 build，只保证发布拓扑顺序（依赖先发）。
       # 见 ADR-0009 D2（构建顺序 vs 发布顺序）。
       - name: ms-icons 幂等守卫
@@ -60,7 +60,7 @@ jobs:
       # 叶子包 + antd-neo
       - name: 构建（叶子包 + antd-neo）
         run: |
-          pnpm --filter @jaytam/icons --filter @jaytam/request-ms --filter @jaytam/schema-render build
+          pnpm --filter @jaytam/icons --filter @jaytam/schema-render build
           pnpm build
 
       - name: changeset version / publish
@@ -115,7 +115,7 @@ jobs:
 
       - name: 构建（叶子包 + antd-neo）
         run: |
-          pnpm --filter @jaytam/icons --filter @jaytam/request-ms --filter @jaytam/schema-render build
+          pnpm --filter @jaytam/icons --filter @jaytam/schema-render build
           pnpm build
 
       - name: changeset snapshot publish (canary)

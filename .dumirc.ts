@@ -111,7 +111,6 @@ export default defineConfig({
       .set('antd-neo', path.resolve(__dirname, 'src'))
       .set('@jaytam/antd-ms', path.resolve(__dirname, 'src'))
       .set('@jaytam/icons', path.resolve(__dirname, 'packages/ms-icons/src'))
-      .set('@jaytam/request-ms', path.resolve(__dirname, 'packages/ms-request/src'))
       .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));
 
     // Phase C：库与 dumi-theme-antd 统一 antd@6，无需再按 issuer 拆 antd5 alias。

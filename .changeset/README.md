@@ -31,4 +31,4 @@ PR 打上 `snapshot` label → `snapshot.yml` 跑 `changeset publish --snapshot 
 
 ## 版本治理
 
-4 个包（`@jaytam/antd-ms`、`@jaytam/icons`、`@jaytam/request-ms`、`@jaytam/schema-render`）均为**独立版本**，未配 `fixed`/`linked` group。内部依赖（如有）按 `updateInternalDependencies: patch` 跟随 patch bump。`@jaytam/ms-flow` / `@jaytam/ms-gantt` 已在 Phase A0 从 workspace 移除；`@jaytam/request-ms` 已标记废弃。
+3 个包（`antd-neo`、`@jaytam/icons`、`@jaytam/schema-render`）均为**独立版本**，未配 `fixed`/`linked` group。内部依赖（如有）按 `updateInternalDependencies: patch` 跟随 patch bump。`@jaytam/ms-flow` / `@jaytam/ms-gantt` 已在 Phase A0 从 workspace 移除。
