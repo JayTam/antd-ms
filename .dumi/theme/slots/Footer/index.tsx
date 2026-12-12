@@ -9,7 +9,7 @@ import './index.less';
 export default function Footer() {
   const footerText =
     (useLocaleValue('footer') as string) || `Copyright © ${new Date().getFullYear()} JayTam`;
-  const github = (useLocaleValue('github') as string) || 'https://github.com/JayTam/antd-ms';
+  const github = (useLocaleValue('github') as string) || 'https://github.com/JayTam/antd-neo';
 
   return (
     <footer className="ams-footer" aria-label="页脚">
@@ -50,7 +50,7 @@ export default function Footer() {
           <div>
             <p className="ams-footer-col-title">Workspace 子包</p>
             <ul className="ams-footer-list is-mono">
-              <li>@jaytam/antd-ms</li>
+              <li>antd-neo</li>
               <li>@jaytam/schema-render</li>
               <li>@jaytam/icons</li>
               <li>@jaytam/request-ms</li>

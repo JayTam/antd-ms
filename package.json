@@ -20,12 +20,12 @@
   ],
   "homepage": "https://antd-ms.jaytam.cloud",
   "bugs": {
-    "url": "https://github.com/JayTam/antd-ms/issues",
+    "url": "https://github.com/JayTam/antd-neo/issues",
     "email": "1226282476@qq.com"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/JayTam/antd-ms.git",
+    "url": "https://github.com/JayTam/antd-neo.git",
     "directory": "."
   },
   "license": "MIT",

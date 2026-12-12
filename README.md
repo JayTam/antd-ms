@@ -98,8 +98,8 @@ export default () => (
 
 ```bash
 # 克隆仓库
-git clone https://github.com/JayTam/antd-ms.git
-cd antd-ms
+git clone https://github.com/JayTam/antd-neo.git
+cd antd-neo
 
 # 安装依赖
 pnpm install
@@ -147,10 +147,10 @@ pnpm commit
 
 ## 🤝 贡献 [![PRs Welcome][prs-welcome-image]][prs-welcome-url]
 
-欢迎参与共建，让 antd-ms 更好。
+欢迎参与共建，让 Antd Neo 更好。
 
-- 提交 Issue：<https://github.com/JayTam/antd-ms/issues>
-- 提交 Pull Request：<https://github.com/JayTam/antd-ms/pulls>
+- 提交 Issue：<https://github.com/JayTam/antd-neo/issues>
+- 提交 Pull Request：<https://github.com/JayTam/antd-neo/pulls>
 - 提交 PR 前请确保 `pnpm lint` 与 `pnpm test` 通过
 - 请阅读 [Conventional Commits](https://www.conventionalcommits.org/zh-hans/v1.0.0/) 规范后再提交
 
@@ -160,8 +160,8 @@ pnpm commit
 
 ## 💬 讨论
 
-- GitHub Discussions：<https://github.com/JayTam/antd-ms/discussions>
-- GitHub Issues：<https://github.com/JayTam/antd-ms/issues>
+- GitHub Discussions：<https://github.com/JayTam/antd-neo/discussions>
+- GitHub Issues：<https://github.com/JayTam/antd-neo/issues>
 
 ## 📄 开源协议
 
@@ -172,17 +172,17 @@ pnpm commit
 [docs-url]: https://antd-ms.jaytam.cloud
 [components-url]: https://antd-ms.jaytam.cloud/components
 [fields-url]: https://antd-ms.jaytam.cloud/fields
-[github-issues-url]: https://github.com/JayTam/antd-ms/issues
+[github-issues-url]: https://github.com/JayTam/antd-neo/issues
 [prs-welcome-url]: https://makeapullrequest.com
 
-[npm-image]: https://img.shields.io/npm/v/@jaytam/antd-ms.svg?style=flat-square
-[npm-url]: https://npmjs.org/package/@jaytam/antd-ms
-[download-image]: https://img.shields.io/npm/dm/@jaytam/antd-ms.svg?style=flat-square
-[download-url]: https://npmjs.org/package/@jaytam/antd-ms
-[github-action-image]: https://github.com/JayTam/antd-ms/actions/workflows/ci.yml/badge.svg
-[github-action-url]: https://github.com/JayTam/antd-ms/actions/workflows/ci.yml
-[stars-image]: https://img.shields.io/github/stars/JayTam/antd-ms.svg?style=flat-square
-[stars-url]: https://github.com/JayTam/antd-ms
+[npm-image]: https://img.shields.io/npm/v/antd-neo.svg?style=flat-square
+[npm-url]: https://npmjs.org/package/antd-neo
+[download-image]: https://img.shields.io/npm/dm/antd-neo.svg?style=flat-square
+[download-url]: https://npmjs.org/package/antd-neo
+[github-action-image]: https://github.com/JayTam/antd-neo/actions/workflows/ci.yml/badge.svg
+[github-action-url]: https://github.com/JayTam/antd-neo/actions/workflows/ci.yml
+[stars-image]: https://img.shields.io/github/stars/JayTam/antd-neo.svg?style=flat-square
+[stars-url]: https://github.com/JayTam/antd-neo
 [license-image]: https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square
-[license-url]: https://github.com/JayTam/antd-ms/blob/main/LICENSE
+[license-url]: https://github.com/JayTam/antd-neo/blob/main/LICENSE
 [prs-welcome-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square

@@ -5,13 +5,13 @@
   "keywords": [
     "icons"
   ],
-  "homepage": "https://github.com/JayTam/antd-ms",
+  "homepage": "https://github.com/JayTam/antd-neo",
   "bugs": {
-    "url": "https://github.com/JayTam/antd-ms/issues"
+    "url": "https://github.com/JayTam/antd-neo/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/JayTam/antd-ms.git"
+    "url": "https://github.com/JayTam/antd-neo.git"
   },
   "license": "MIT",
   "author": "JayTam",

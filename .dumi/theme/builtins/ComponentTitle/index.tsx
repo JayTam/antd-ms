@@ -21,7 +21,7 @@ function ComponentTitle() {
     type === 'component' ? 'components/' + atom : type === 'field' ? 'fields/' + atom : undefined;
 
   /** 文档链接 */
-  const docUrl = 'https://github.com/JayTam/antd-ms/edit/main/src/' + atomUrlName + '/index.md';
+  const docUrl = 'https://github.com/JayTam/antd-neo/edit/main/src/' + atomUrlName + '/index.md';
 
   return (
     <>

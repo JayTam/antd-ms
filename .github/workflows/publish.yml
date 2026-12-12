@@ -113,7 +113,7 @@ jobs:
             exit 1
           fi
 
-      - name: 构建（叶子包 + antd-ms）
+      - name: 构建（叶子包 + antd-neo）
         run: |
           pnpm --filter @jaytam/icons --filter @jaytam/request-ms --filter @jaytam/schema-render build
           pnpm build
@@ -139,7 +139,7 @@ jobs:
               '',
               ...lines,
               '',
-              '安装：`npm install @jaytam/antd-ms@canary`（或指定上述版本号）',
+              '安装：`npm install antd-neo@canary`（或指定上述版本号）',
             ].join('\n');
             await github.rest.issues.createComment({
               owner: context.repo.owner,

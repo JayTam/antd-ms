@@ -23,7 +23,7 @@ function ComponentMeta() {
   const atomUrlName =
     type === 'component' ? `components/${atom}` : type === 'field' ? `fields/${atom}` : undefined;
 
-  const githubAtomUrl = `https://github.com/JayTam/antd-ms/tree/main/src/${atomUrlName}`;
+  const githubAtomUrl = `https://github.com/JayTam/antd-neo/tree/main/src/${atomUrlName}`;
 
   const neoAtom = atom?.startsWith('Ms') ? `Neo${atom.slice(2)}` : atom;
   const importStatement = meta.frontmatter.import ?? `import { ${neoAtom} } from 'antd-neo';`;
