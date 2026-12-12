@@ -79,7 +79,6 @@ export default () => (
 | --- | --- |
 | [`@jaytam/icons`](./packages/ms-icons) | 图标库 |
 | [`@jaytam/schema-render`](./packages/schema-render) | Schema 渲染引擎 |
-| [`@jaytam/request-ms`](./packages/ms-request) | 请求封装（**已废弃**，将在 1.0 正式版移除） |
 
 ## 🔗 相关链接
 

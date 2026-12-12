@@ -19,8 +19,6 @@
       "@jaytam/antd-ms/utils/*": ["src/utils/*"],
       "@jaytam/icons": ["packages/ms-icons/src"],
       "@jaytam/icons/*": ["packages/ms-icons/src/*"],
-      "@jaytam/request-ms": ["packages/ms-request/src"],
-      "@jaytam/request-ms/*": ["packages/ms-request/src/*"],
       "@jaytam/schema-render": ["packages/schema-render/src"],
       "@jaytam/schema-render/*": ["packages/schema-render/src/*"]
     }

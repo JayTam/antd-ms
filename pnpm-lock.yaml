@@ -13,9 +13,6 @@ importers:
       '@jaytam/icons':
         specifier: ^0.1.0
         version: link:packages/ms-icons
-      '@jaytam/request-ms':
-        specifier: workspace:*
-        version: link:packages/ms-request
       '@jaytam/schema-render':
         specifier: ^0.0.1
         version: link:packages/schema-render
@@ -34,9 +31,6 @@ importers:
       ahooks:
         specifier: ^3.7.2
         version: 3.9.7(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      axios:
-        specifier: ^1.2.0
-        version: 1.18.1
       classnames:
         specifier: ^2.3.2
         version: 2.5.1
@@ -58,9 +52,6 @@ importers:
       lodash-es:
         specifier: ^4.17.21
         version: 4.18.1
-      moment:
-        specifier: ^2.29.2
-        version: 2.30.1
       monaco-editor:
         specifier: ^0.30.1
         version: 0.30.1
@@ -169,7 +160,7 @@ importers:
         version: 0.4.4(@babel/core@7.29.7)(@types/react@18.3.31)(antd@6.7.3(date-fns@2.30.0)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(date-fns@2.30.0)(dumi@2.4.57(@babel/core@7.29.7)(@swc/helpers@0.5.23)(@types/node@22.20.7)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.70.1)(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(tsx@4.23.15)(type-fest@1.4.0)(typescript@5.9.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))(yaml@2.9.1))(immer@9.0.6)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1)
       father:
         specifier: ^4.6.45
-        version: 4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@11.1.0(less@4.1.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.1.3)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@5.3.11(@babel/core@7.29.7)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
+        version: 4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@12.3.3(less@4.6.7)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.6.7)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@16.0.8(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@5.3.11(@babel/core@7.29.7)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
       fs-extra:
         specifier: ^11.2.0
         version: 11.3.6
@@ -191,6 +182,9 @@ importers:
       lint-staged:
         specifier: ^17.7.0
         version: 17.7.0
+      moment:
+        specifier: ^2.29.2
+        version: 2.30.1
       prettier:
         specifier: ^2.8.8
         version: 2.8.8
@@ -268,49 +262,6 @@ importers:
         specifier: ^5
         version: 5.9.3
 
-  packages/ms-request:
-    dependencies:
-      antd:
-        specifier: 5.29.3
-        version: 5.29.3(date-fns@2.30.0)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      axios:
-        specifier: ^1.2.0
-        version: 1.18.1
-      crypto-js:
-        specifier: ^4.1.1
-        version: 4.2.0
-      dayjs:
-        specifier: 1.11.13
-        version: 1.11.13
-      lodash-es:
-        specifier: ^4.17.21
-        version: 4.18.1
-      moment:
-        specifier: ^2.29.2
-        version: 2.30.1
-      react:
-        specifier: ^18.0.0
-        version: 18.3.1
-      react-dom:
-        specifier: ^18.0.0
-        version: 18.3.1(react@18.3.1)
-    devDependencies:
-      '@types/crypto-js':
-        specifier: ^4.1.1
-        version: 4.2.2
-      '@types/lodash':
-        specifier: ^4.17.6
-        version: 4.17.24
-      cross-env:
-        specifier: ^7
-        version: 7.0.3
-      father:
-        specifier: ^4.6.45
-        version: 4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@12.3.3(less@4.6.7)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.6.7)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@16.0.8(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@6.4.3(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
-      typescript:
-        specifier: ^5
-        version: 5.9.3
-
   packages/schema-render:
     dependencies:
       react:
@@ -334,7 +285,7 @@ importers:
         version: 2.4.57(@babel/core@7.29.7)(@swc/helpers@0.5.23)(@types/node@22.20.7)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.70.1)(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(tsx@4.23.15)(type-fest@1.4.0)(typescript@5.9.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))(yaml@2.9.1)
       father:
         specifier: ^4.6.45
-        version: 4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@12.3.3(less@4.6.7)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.6.7)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@16.0.8(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@6.4.3(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
+        version: 4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@11.1.0(less@4.1.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.1.3)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@6.4.3(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
 
 packages:
 
@@ -4357,9 +4308,6 @@ packages:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
 
-  axios@1.18.1:
-    resolution: {integrity: sha512-3nTvFlvpn9Zu/RkHUqtc7/+al4UpRW5az71ap5zccp6e8RAYEzhMTecX8Dz1wWDYrPpUoB1HAQEGEAEvUr7S9g==}
-
   babel-jest@29.7.0:
     resolution: {integrity: sha512-BrvGY3xZSwEcCzKvKsCi2GgHqDqsYkOP4/by5xCgIwGXQxIEh+8ew3gmrE1y7XRR6LHZIj6yLYnUi/mm2KXKBg==}
     engines: {node: ^14.15.0 || ^16.10.0 || >=18.0.0}
@@ -6003,15 +5951,6 @@ packages:
 
   flatted@3.4.2:
     resolution: {integrity: sha512-PjDse7RzhcPkIJwy5t7KPWQSZ9cAbzQXcafsetQoD7sOJRQlGikNbx7yZp2OotDnJyrDcbyRq3Ttb18iYOqkxA==}
-
-  follow-redirects@1.16.0:
-    resolution: {integrity: sha512-y5rN/uOsadFT/JfYwhxRS5R7Qce+g3zG97+JrtFZlC9klX/W5hD7iiLzScI4nZqUS7DNUdhPgw4xI8W2LuXlUw==}
-    engines: {node: '>=4.0'}
-    peerDependencies:
-      debug: '*'
-    peerDependenciesMeta:
-      debug:
-        optional: true
 
   for-each@0.3.5:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
@@ -8596,10 +8535,6 @@ packages:
   proxy-addr@2.0.7:
     resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   prr@1.0.1:
     resolution: {integrity: sha512-yPw4Sng1gWghHQWj0B3ZggWUm4qVbPwPFcRG8KyxiU7J2OHFSoEHKS+EZ3fv5l1t9CyCiop6l/ZYeWbrgoQejw==}
@@ -14806,7 +14741,7 @@ snapshots:
       postcss: 8.5.19
       resolve-url-loader: 5.0.0
       sass: 1.54.0
-      sass-loader: 13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
+      sass-loader: 13.2.0(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
     transitivePeerDependencies:
       - '@types/webpack'
       - bufferutil
@@ -15316,7 +15251,7 @@ snapshots:
       postcss: 8.5.19
       resolve-url-loader: 5.0.0
       sass: 1.54.0
-      sass-loader: 13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
+      sass-loader: 13.2.0(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
       semver: 7.8.5
       styled-jsx: 5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1)
       ws: 8.21.1
@@ -16069,16 +16004,6 @@ snapshots:
   available-typed-arrays@1.0.7:
     dependencies:
       possible-typed-array-names: 1.1.0
-
-  axios@1.18.1:
-    dependencies:
-      follow-redirects: 1.16.0
-      form-data: 4.0.6
-      https-proxy-agent: 5.0.1
-      proxy-from-env: 2.1.0
-    transitivePeerDependencies:
-      - debug
-      - supports-color
 
   babel-jest@29.7.0(@babel/core@7.29.7):
     dependencies:
@@ -18191,7 +18116,7 @@ snapshots:
     dependencies:
       reusify: 1.1.0
 
-  father@4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@11.1.0(less@4.1.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.1.3)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@5.3.11(@babel/core@7.29.7)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)):
+  father@4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@11.1.0(less@4.1.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.1.3)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@6.4.3(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)):
     dependencies:
       '@microsoft/api-extractor': 7.43.7(@types/node@22.20.7)
       '@umijs/babel-preset-umi': 4.7.44
@@ -18201,6 +18126,53 @@ snapshots:
       '@umijs/core': 4.7.44
       '@umijs/utils': 4.7.44
       '@utoo/pack': 1.6.12(less-loader@11.1.0(less@4.1.3)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.1.3)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))
+      '@vercel/ncc': 0.33.3
+      babel-plugin-dynamic-import-node: 2.3.3
+      babel-plugin-module-resolver: 4.1.0
+      babel-plugin-styled-components: 2.1.4(@babel/core@7.29.7)(styled-components@6.4.3(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      babel-plugin-transform-define: 2.0.1
+      enhanced-resolve: 5.9.3
+      esbuild: 0.17.19
+      fast-glob: 3.2.12
+      file-system-cache: 2.0.0
+      loader-runner: 4.2.0
+      minimatch: 3.1.2
+      piscina: 4.9.3
+      tsconfig-paths: 4.0.0
+      typescript: 5.4.2
+      typescript-transform-paths: 3.4.7(typescript@5.4.2)
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@types/node'
+      - '@types/webpack'
+      - bufferutil
+      - less
+      - less-loader
+      - postcss
+      - resolve-url-loader
+      - sass
+      - sass-loader
+      - sockjs-client
+      - styled-components
+      - styled-jsx
+      - supports-color
+      - type-fest
+      - utf-8-validate
+      - webpack
+      - webpack-dev-server
+      - webpack-hot-middleware
+      - webpack-plugin-serve
+
+  father@4.6.45(@babel/core@7.29.7)(@types/node@22.20.7)(less-loader@12.3.3(less@4.6.7)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.6.7)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@16.0.8(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-components@5.3.11(@babel/core@7.29.7)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1))(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))(type-fest@1.4.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)):
+    dependencies:
+      '@microsoft/api-extractor': 7.43.7(@types/node@22.20.7)
+      '@umijs/babel-preset-umi': 4.7.44
+      '@umijs/bundler-utils': 4.7.44
+      '@umijs/bundler-webpack': 4.7.44(type-fest@1.4.0)(typescript@5.4.2)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19))
+      '@umijs/case-sensitive-paths-webpack-plugin': 1.0.1
+      '@umijs/core': 4.7.44
+      '@umijs/utils': 4.7.44
+      '@utoo/pack': 1.6.12(less-loader@12.3.3(less@4.6.7)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(less@4.6.7)(postcss@8.5.19)(resolve-url-loader@5.0.0)(sass-loader@16.0.8(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)))(sass@1.101.0)(styled-jsx@5.1.7(@babel/core@7.29.7)(babel-plugin-macros@3.1.0)(react@18.3.1))
       '@vercel/ncc': 0.33.3
       babel-plugin-dynamic-import-node: 2.3.3
       babel-plugin-module-resolver: 4.1.0
@@ -18394,8 +18366,6 @@ snapshots:
       rimraf: 3.0.2
 
   flatted@3.4.2: {}
-
-  follow-redirects@1.16.0: {}
 
   for-each@0.3.5:
     dependencies:
@@ -21516,8 +21486,6 @@ snapshots:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
 
-  proxy-from-env@2.1.0: {}
-
   prr@1.0.1:
     optional: true
 
@@ -23068,14 +23036,6 @@ snapshots:
       webpack: 5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)
     optionalDependencies:
       sass: 1.101.0
-
-  sass-loader@13.2.0(sass@1.54.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)):
-    dependencies:
-      klona: 2.0.6
-      neo-async: 2.6.2
-      webpack: 5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)
-    optionalDependencies:
-      sass: 1.54.0
 
   sass-loader@16.0.8(sass@1.101.0)(webpack@5.108.4(@swc/core@1.9.2(@swc/helpers@0.5.23))(lightningcss@1.22.1)(postcss@8.5.19)):
     dependencies:
