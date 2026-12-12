@@ -5,7 +5,7 @@ import MonacoWebpackPlugin from 'monaco-editor-webpack-plugin';
 import remarkMeta from './.dumi/remarkMeta';
 
 export default defineConfig({
-  favicons: ['/favicon.ico'],
+  favicons: ['/favicon.svg', '/favicon.ico'],
   outputPath: 'dist',
   hash: true,
   title: 'Antd-MS 让中台开发更简单的组件库',

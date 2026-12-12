@@ -2,6 +2,8 @@ import { Link } from 'dumi';
 import useLocaleValue from 'dumi-theme-antd/dist/hooks/useLocaleValue';
 import React from 'react';
 
+import BrandLogo from '../../components/BrandLogo';
+
 import './index.less';
 
 export default function Footer() {
@@ -16,28 +18,7 @@ export default function Footer() {
           <div>
             <div className="ams-footer-brand-head">
               <Link to="/" className="ams-footer-brand-link" aria-label="Antd-MS 首页">
-                <svg width="24" height="17" viewBox="0 0 56 36" fill="none" aria-hidden="true">
-                  <rect
-                    x="5"
-                    y="9"
-                    width="14"
-                    height="24"
-                    rx="7"
-                    transform="rotate(-45 5 9)"
-                    fill="#0066FF"
-                  />
-                  <rect
-                    x="31"
-                    y="9"
-                    width="14"
-                    height="24"
-                    rx="7"
-                    transform="rotate(45 31 9)"
-                    fill="#0066FF"
-                    fillOpacity="0.82"
-                  />
-                  <path d="M27 8L37 18L27 28L17 18L27 8Z" fill="#06B6D4" />
-                </svg>
+                <BrandLogo size={24} />
                 <span>Antd-MS</span>
               </Link>
               <span className="ams-footer-pkg-tag">@jaytam/antd-ms@3.0.0</span>
