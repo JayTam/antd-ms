@@ -21,34 +21,6 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
 
   const [focused, setFocused] = useState(false);
 
-  /**
-   * 点击新增
-   * @param event
-   */
-  const handleClickPlus: React.MouseEventHandler<HTMLSpanElement> = (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    const upElement = innerRef.current?.parentElement?.parentElement?.querySelector(
-      `.${prefixCls}-input-number-handler-wrap .${prefixCls}-input-number-handler-up`,
-    );
-    upElement?.dispatchEvent(new MouseEvent('mousedown', { bubbles: true, cancelable: true }));
-    upElement?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, cancelable: true }));
-  };
-
-  /**
-   * 点击减少
-   * @param event
-   */
-  const handleClickMinus: React.MouseEventHandler<HTMLSpanElement> = (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    const downElement = innerRef.current?.parentElement?.parentElement?.querySelector(
-      `.${prefixCls}-input-number-handler-wrap .${prefixCls}-input-number-handler-down`,
-    );
-    downElement?.dispatchEvent(new MouseEvent('mousedown', { bubbles: true, cancelable: true }));
-    downElement?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, cancelable: true }));
-  };
-
   const disabledMinus = useMemo(() => {
     if (isNil(value)) return false;
     return Number(value) <= min;
@@ -58,6 +30,49 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
     if (isNil(value)) return false;
     return Number(value) >= max;
   }, [value, max]);
+
+  const findHandler = (direction: 'up' | 'down') => {
+    const native = innerRef.current?.nativeElement;
+    const scope =
+      native?.closest?.(`.${prefixCls}-input-number`) ??
+      native ??
+      // legacy: input → wrap → input-number root
+      innerRef.current?.parentElement?.parentElement ??
+      null;
+
+    return (
+      scope?.querySelector(
+        `.${prefixCls}-input-number-handler-wrap .${prefixCls}-input-number-handler-${direction}`,
+      ) ??
+      scope?.querySelector(
+        `.${prefixCls}-input-number-actions .${prefixCls}-input-number-action-${direction}`,
+      )
+    );
+  };
+
+  /**
+   * 点击新增：触发 InputNumber 内置 handler，保留非受控/精度/step 行为
+   */
+  const handleClickPlus: React.MouseEventHandler<HTMLSpanElement> = (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    if (disabled || disabledPlus) return;
+    const upElement = findHandler('up');
+    upElement?.dispatchEvent(new MouseEvent('mousedown', { bubbles: true, cancelable: true }));
+    upElement?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, cancelable: true }));
+  };
+
+  /**
+   * 点击减少
+   */
+  const handleClickMinus: React.MouseEventHandler<HTMLSpanElement> = (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    if (disabled || disabledMinus) return;
+    const downElement = findHandler('down');
+    downElement?.dispatchEvent(new MouseEvent('mousedown', { bubbles: true, cancelable: true }));
+    downElement?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, cancelable: true }));
+  };
 
   /**
    * 当范围变化时，如果超过范围自动重置到最接近的范围
@@ -79,9 +94,8 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
     <span
       className={cls(
         'ms-digit',
-        `${prefixCls}-input-affix-wrapper`,
-        focused ? `${prefixCls}-input-affix-wrapper-focused` : undefined,
-        disabled ? `${prefixCls}-input-affix-wrapper-disabled` : undefined,
+        focused ? 'ms-digit-focused' : undefined,
+        disabled ? 'ms-digit-disabled' : undefined,
         className,
       )}
       style={style}
@@ -97,8 +111,8 @@ const Digit = forwardRef((props: DigitProps, ref: Ref<MsDigitRef>) => {
       />
       <InputNumber
         {...omit(props, 'onSearch')}
-        bordered={false}
-        controls={true}
+        variant="borderless"
+        controls
         className="ms-digit-input"
         ref={composeRef}
         onChange={(event) => {
