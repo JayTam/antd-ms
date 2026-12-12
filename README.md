@@ -169,9 +169,9 @@ pnpm commit
 
 <!-- link & image definitions -->
 
-[docs-url]: https://antd-ms.jaytam.cloud
-[components-url]: https://antd-ms.jaytam.cloud/components
-[fields-url]: https://antd-ms.jaytam.cloud/fields
+[docs-url]: https://antd-neo.jaytam.cloud
+[components-url]: https://antd-neo.jaytam.cloud/components
+[fields-url]: https://antd-neo.jaytam.cloud/fields
 [github-issues-url]: https://github.com/JayTam/antd-neo/issues
 [prs-welcome-url]: https://makeapullrequest.com
 
