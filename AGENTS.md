@@ -2,7 +2,7 @@
 
 ### Issue 追踪
 
-Issue 存放在 GitHub（`JayTam/antd-ms`）；所有操作走 `gh` CLI。详见 `docs/agents/issue-tracker.md`。
+Issue 存放在 GitHub（`JayTam/antd-neo`）；所有操作走 `gh` CLI。详见 `docs/agents/issue-tracker.md`。
 
 ### Triage 标签
 

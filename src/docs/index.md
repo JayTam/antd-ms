@@ -7,7 +7,7 @@ hero:
     - text: 立即上手
       link: /guide/install
     - text: GitHub
-      link: https://github.com/JayTam/antd-ms
+      link: https://github.com/JayTam/antd-neo
 ---
 
 <!-- 首页特性与 CTA 由 .dumi/theme/layouts/CustomHomePage 提供 -->

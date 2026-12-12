@@ -16,7 +16,7 @@ group:
 本仓库使用 **pnpm** 管理依赖、**Dumi 2** 驱动文档站与组件调试、**Father 4** 以 bundless 模式同时产出 `es/` 与 `lib/` 双产物：
 
 ```text
-antd-ms/
+antd-neo/
 ├── .dumi/                  # 文档站主题覆盖、自定义首页、Slot 与 Design Token 实验室
 ├── public/                 # 文档站静态资源（favicon.svg、logo.svg 等）
 ├── src/

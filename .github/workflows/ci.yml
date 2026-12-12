@@ -63,9 +63,9 @@ jobs:
             git diff --stat -- packages/ms-icons/src/icons
             exit 1
           fi
-      # 洋葱拓扑：icons / request-ms（已废弃，仍构建）/ schema-render → antd-ms。
-      # @jaytam/antd-ms 是根 package 不在 workspace 里，--filter 匹配不到，用 pnpm build 直接跑。
-      - name: 构建（叶子包 + antd-ms）
+      # 洋葱拓扑：icons / request-ms（已废弃，仍构建）/ schema-render → antd-neo。
+      # antd-neo 是根 package 不在 workspace 里，--filter 匹配不到，用 pnpm build 直接跑。
+      - name: 构建（叶子包 + antd-neo）
         run: |
           pnpm --filter @jaytam/icons --filter @jaytam/request-ms --filter @jaytam/schema-render build
           pnpm build

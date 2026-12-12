@@ -15,9 +15,9 @@ export default defineConfig({
     logo: '/svgs/logo.svg',
     title: 'Antd Neo',
     description: '定义一次字段契约，同步驱动列表、表单与详情三端界面',
-    github: 'https://github.com/JayTam/antd-ms',
+    github: 'https://github.com/JayTam/antd-neo',
     footer: 'Copyright © 2026 JayTam',
-    socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
+    socialLinks: { github: 'https://github.com/JayTam/antd-neo' },
     // 组件侧栏分组默认展开，避免全部折叠
     sidebarGroupModePath: true,
     nav: [
@@ -40,7 +40,7 @@ export default defineConfig({
     ],
     actions: [
       { type: 'primary', text: '立即上手', link: '/guide/install' },
-      { text: 'GitHub', link: 'https://github.com/JayTam/antd-ms' },
+      { text: 'GitHub', link: 'https://github.com/JayTam/antd-neo' },
     ],
     features: [
       {
