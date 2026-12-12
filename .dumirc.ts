@@ -61,7 +61,7 @@ export default defineConfig({
       },
     ],
     docVersions: {
-      '2.25.0': '',
+      '3.0.0-beta.1': '',
     },
     rtl: false,
     showLineNum: true,
