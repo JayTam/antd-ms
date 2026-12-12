@@ -8,13 +8,13 @@ export default defineConfig({
   favicons: ['/favicon.svg', '/favicon.ico'],
   outputPath: 'dist',
   hash: true,
-  title: 'Antd-MS 让中台开发更简单的组件库',
+  title: 'Antd Neo — 基于 Ant Design 6 的 Schema 驱动中台组件库',
   themeConfig: defineThemeConfig({
-    // logo.svg 已含「Antd-MS」字标，不再重复 name，避免顶栏双品牌
+    // logo.svg 已含「Antd Neo」字标，不再重复 name，避免顶栏双品牌
     name: '',
     logo: '/svgs/logo.svg',
-    title: 'Antd-MS',
-    description: '改一行 valueType，同一字段在表单 / 表格 / 描述里一起变',
+    title: 'Antd Neo',
+    description: '定义一次字段契约，同步驱动列表、表单与详情三端界面',
     github: 'https://github.com/JayTam/antd-ms',
     footer: 'Copyright © 2026 JayTam',
     socialLinks: { github: 'https://github.com/JayTam/antd-ms' },
@@ -108,6 +108,8 @@ export default defineConfig({
     // 仅对 dumi 生效，father build 走自己的解析、不受影响。
     const path = require('path');
     memo.resolve.alias
+      .set('antd-neo', path.resolve(__dirname, 'src'))
+      .set('@jaytam/antd-ms', path.resolve(__dirname, 'src'))
       .set('@jaytam/icons', path.resolve(__dirname, 'packages/ms-icons/src'))
       .set('@jaytam/request-ms', path.resolve(__dirname, 'packages/ms-request/src'))
       .set('@jaytam/schema-render', path.resolve(__dirname, 'packages/schema-render/src'));

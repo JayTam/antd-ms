@@ -286,7 +286,7 @@ export default function CustomHomePage() {
     primValueJson = JSON.stringify(
       {
         baseline: 'v2.4.0-prod',
-        modified: 'v3.0.0-rc1',
+        modified: 'v1.0.0-beta.1',
         changedLines: 2,
         status: isPrimRead ? 'audit_locked' : 'editable_target',
       },
@@ -349,12 +349,12 @@ export default function CustomHomePage() {
             <div className="ams-hero-editorial">
               <div className="ams-release-pill">
                 <span className="ams-mono" style={{ color: heroAccent, fontWeight: 700 }}>
-                  @jaytam/antd-ms v3.0
+                  antd-neo v1.0-beta
                 </span>
                 <span>·</span>
                 <span>Ant Design 6 原生 CSS-in-JS 架构</span>
-                <Link to="/guide/install" style={{ color: heroAccent }}>
-                  升级指南 →
+                <Link to="/guide/migration" style={{ color: heroAccent }}>
+                  迁移指南 →
                 </Link>
               </div>
 
@@ -379,7 +379,7 @@ export default function CustomHomePage() {
                     boxShadow: `0 8px 20px -4px color-mix(in srgb, ${heroAccent} 42%, transparent)`,
                   }}
                 >
-                  快速开始 v3.0
+                  快速开始 Beta
                 </Link>
                 <Link to="/components" className="ams-cta-secondary">
                   浏览组件与字段
@@ -387,12 +387,12 @@ export default function CustomHomePage() {
                 <button
                   type="button"
                   className="ams-cli-pill"
-                  onClick={() => copyText('pnpm add @jaytam/antd-ms')}
+                  onClick={() => copyText('pnpm add antd-neo@beta')}
                 >
                   <span className="ams-mono" style={{ color: 'var(--site-muted)' }}>
                     $
                   </span>
-                  <code>pnpm add @jaytam/antd-ms</code>
+                  <code>pnpm add antd-neo@beta</code>
                   <span className="ams-cli-copy">复制</span>
                 </button>
               </div>
@@ -531,7 +531,7 @@ export default function CustomHomePage() {
                   }}
                 >
                   <span>MsLayout</span>
-                  <span>v3</span>
+                  <span>v1-beta</span>
                 </div>
               </div>
 
@@ -1580,7 +1580,7 @@ export default function CustomHomePage() {
                             color: '#059669',
                           }}
                         >
-                          + v3.0 待发布变更
+                          + v1.0-beta 待发布变更
                         </span>
                       </div>
                       <button
@@ -2662,9 +2662,9 @@ export default function CustomHomePage() {
                 color: 'var(--site-cta-muted)',
               }}
             >
-              现已发布{' '}
+              当前处于 Beta 预览阶段{' '}
               <code className="ams-mono" style={{ color: '#7dd3fc' }}>
-                @jaytam/antd-ms@3.0.0
+                antd-neo@1.0.0-beta.1
               </code>
               ，全面拥抱 Ant Design 6 Token 体系与完整 TypeScript 类型推导。
             </p>
@@ -2681,7 +2681,7 @@ export default function CustomHomePage() {
                 boxShadow: '0 8px 20px -4px rgba(0, 102, 255, 0.45)',
               }}
             >
-              阅读 3.0 接入指南
+              阅读快速上手指南
             </Link>
             <Link
               to="/spec/intro"

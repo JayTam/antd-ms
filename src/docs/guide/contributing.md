@@ -9,7 +9,7 @@ group:
 
 # 贡献与工程规范
 
-欢迎参与 `@jaytam/antd-ms` 的研发与文档建设。本页汇总了仓库目录结构、本地开发命令、提交规范与版本发布约定，帮助你高效提交高质量 PR。
+欢迎参与 `antd-neo` 的研发与文档建设。本页汇总了仓库目录结构、本地开发命令、提交规范与版本发布约定，帮助你高效提交高质量 PR。
 
 ## 1. 仓库目录结构
 
@@ -22,7 +22,7 @@ antd-ms/
 ├── src/
 │   ├── components/         # 19 个中台业务组件（每个组件含源码、__demo__、__test__ 与 index.md）
 │   ├── fields/             # 28 种强语义字段原语
-│   ├── design/             # getAntdTheme()、antdMsTheme 与 designToken
+│   ├── design/             # getAntdTheme()、antdNeoTheme 与 designToken
 │   ├── locale/             # zh_CN / en_US 国际化文案
 │   ├── hooks/              # 公共 React Hooks
 │   ├── utils/              # 工具函数
@@ -55,7 +55,7 @@ pnpm run build
 pnpm run build:docs
 ```
 
-> 需要在业务宿主项目中联调本地改动时，推荐使用 `yalc publish` / `yalc add @jaytam/antd-ms` 替代直接发布临时包。
+> 需要在业务宿主项目中联调本地改动时，推荐使用 `yalc publish` / `yalc add antd-neo` 替代直接发布临时包。
 
 ## 3. Git 提交规范
 
@@ -71,7 +71,7 @@ pnpm run build:docs
 | --- | --- | --- |
 | `feat` | 新增组件、字段或功能特性 | `feat(ms-table): 支持列宽拖拽持久化` |
 | `fix` | 修复 Bug 或样式回归 | `fix(ms-form): 修复分步表单校验状态未重置` |
-| `docs` | 文档、示例或站点 UI 改进 | `docs(guide): 重写快速上手与 3.0 升级指南` |
+| `docs` | 文档、示例或站点 UI 改进 | `docs(guide): 重写快速上手与 1.0 Beta 迁移指南` |
 | `refactor` | 不改变外部行为的代码重构 | `refactor(ms-field): 抽离通用枚举格式化逻辑` |
 | `test` | 补充或修正单元测试 | `test(ms-actions): 补充折叠菜单交互用例` |
 | `chore` | 工程配置、构建或依赖维护 | `chore(deps): 升级 antd 至 6.7.3` |
@@ -80,7 +80,7 @@ pnpm run build:docs
 
 版本发布遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)：
 
-- **主版本号（`X.0.0`）**：包含不兼容的架构或 API 变更（例如 `3.0.0` 升级至 Ant Design 6）；
+- **主版本号（`X.0.0`）**：包含不兼容的架构或 API 变更（例如 `1.0.0` 首个正式版）；
 - **次版本号（`X.Y.0`）**：向下兼容的新组件、新 `valueType` 或新能力；
 - **修订号（`X.Y.Z`）**：向下兼容的问题修复；
 - **预发布版本（`X.Y.Z-beta.N`）**：统一使用 `beta` 标识先行验证，稳定后转为正式版本。

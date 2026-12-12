@@ -32,7 +32,7 @@ const Loading: FC = () => {
         <span className="ams-loading-logo-wrap">
           <BrandLogo size={18} />
         </span>
-        <span className="ams-loading-status-text">Antd-MS 正在加载</span>
+        <span className="ams-loading-status-text">Antd Neo 正在加载</span>
         <span className="ams-loading-dots" aria-hidden="true">
           <i />
           <i />

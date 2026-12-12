@@ -6,22 +6,22 @@ toc: content
 
 # 色彩、排版与 Design Tokens
 
-Antd-MS 3.0 全面拥抱 **Ant Design 6 运行时 Design Token**，无需编译期 Less 变量注入，即可在全局或局部子树中完成品牌色定制与亮/暗色切换。
+Antd Neo 全面拥抱 **Ant Design 6 运行时 Design Token**，无需编译期 Less 变量注入，即可在全局或局部子树中完成品牌色定制与亮/暗色切换。
 
 ## 1. 接入方式
 
 ### 方式一：通过 `getAntdTheme()` 注入全局主题（推荐）
 
-`getAntdTheme()` 返回与 Antd-MS 设计规范对齐的完整 Ant Design 6 `ThemeConfig`（默认导出为 `antdMsTheme`），传入 `MsConfigProvider` 即可生效：
+`getAntdTheme()` 返回与 Antd Neo 设计规范对齐的完整 Ant Design 6 `ThemeConfig`（默认导出为 `antdNeoTheme`），传入 `NeoConfigProvider` 即可生效：
 
 ```tsx | pure
-import { MsConfigProvider, getAntdTheme } from '@jaytam/antd-ms';
+import { NeoConfigProvider, getAntdTheme } from 'antd-neo';
 
 const baseTheme = getAntdTheme();
 
 export default function App({ children }: { children: React.ReactNode }) {
   return (
-    <MsConfigProvider
+    <NeoConfigProvider
       theme={{
         ...baseTheme,
         token: {
@@ -32,7 +32,7 @@ export default function App({ children }: { children: React.ReactNode }) {
       }}
     >
       {children}
-    </MsConfigProvider>
+    </NeoConfigProvider>
   );
 }
 ```
@@ -67,7 +67,7 @@ export function StatCard({ title, value }: { title: string; value: string }) {
 对于非动态换肤场景（如图表默认配色、静态导出配置），仍可直接导入 `designToken`：
 
 ```ts
-import { designToken } from '@jaytam/antd-ms';
+import { designToken } from 'antd-neo';
 // designToken.color.primary -> '#006EFF'
 // designToken.space.md -> '16px'
 ```
@@ -88,7 +88,7 @@ import { designToken } from '@jaytam/antd-ms';
 
 ### 语义功能色
 
-在中台系统中严格绑定状态含义，配合 [`MsStatus`](/components/ms-status) 与反馈组件使用，避免混用：
+在中台系统中严格绑定状态含义，配合 [`NeoStatus`](/components/ms-status) 与反馈组件使用，避免混用：
 
 | 色板 | 语义 | 主色值 | 浅底色 | Antd Token | 典型场景 |
 | --- | --- | --- | --- | --- | --- |
@@ -116,8 +116,8 @@ import { designToken } from '@jaytam/antd-ms';
 
 | 级别 | 字号 | 字重 | `designToken` | 使用场景 |
 | --- | --- | --- | --- | --- |
-| 页面大标题 | `20px` | `600` | `fontSize.large` | `MsPage` 页头标题、大卡片核心指标 |
-| 模块标题 | `16px` | `600` | `fontSize.medium` | 分组标题（`MsTitle`）、弹窗/抽屉标题 |
+| 页面大标题 | `20px` | `600` | `fontSize.large` | `NeoPage` 页头标题、大卡片核心指标 |
+| 模块标题 | `16px` | `600` | `fontSize.medium` | 分组标题（`NeoTitle`）、弹窗/抽屉标题 |
 | 常规正文 | `14px` | `400` / `500` | `fontSize.normal` | 表单输入、表格内容、按钮与常规文案 |
 | 辅助信息 | `12px` | `400` | `fontSize.small` | 表头说明、标签、页脚、时间与提示文案 |
 
@@ -145,4 +145,4 @@ import { designToken } from '@jaytam/antd-ms';
 
 沿用 Ant Design 24 栅格体系（标准列间距 `16px` 或 `24px`）：
 - **表单页**：单列短表单建议限宽 `640px–720px`；多字段配置表单采用 `2` 列（`span={12}`）或 `3` 列（`span={8}`）栅格分组。
-- **详情页**：`MsDescriptions` 默认 `3` 列排布，长文本字段（如备注、规则 JSON）单独占满整行（`span={3}`）。
+- **详情页**：`NeoDescriptions` 默认 `3` 列排布，长文本字段（如备注、规则 JSON）单独占满整行（`span={3}`）。

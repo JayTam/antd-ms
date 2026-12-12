@@ -101,7 +101,7 @@ const DocLayout: FC = () => {
           data-direction={direction}
           className={classNames(['dumi-theme-antd-root', { rtl: direction === 'rtl' }])}
         />
-        <title>{`${title || 'Antd-MS'}${description ? `-${description}` : ''}`}</title>
+        <title>{`${title || 'Antd Neo'}${description ? ` - ${description}` : ''}`}</title>
         <meta name="description" content={description} />
       </Helmet>
       <GlobalStyles />

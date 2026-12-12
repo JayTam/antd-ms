@@ -109,12 +109,12 @@ const Header: FC = () => {
       <div className="ams-header-inner">
         {/* Left: Brand Emblem + Wordmark + v3.0 Badge */}
         <div className="ams-header-left">
-          <Link to="/" className="ams-brand-link" aria-label="Antd-MS 首页">
+          <Link to="/" className="ams-brand-link" aria-label="Antd Neo 首页">
             <BrandLogo size={26} />
-            <span className="ams-brand-wordmark">Antd-MS</span>
+            <span className="ams-brand-wordmark">Antd Neo</span>
           </Link>
-          <span className="ams-version-badge" title="@jaytam/antd-ms v3.0.0 · Ant Design 6">
-            v3.0
+          <span className="ams-version-badge" title="antd-neo 1.0.0-beta.1 · Ant Design 6">
+            v1.0-beta
           </span>
         </div>
 

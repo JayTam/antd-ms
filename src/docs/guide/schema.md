@@ -9,11 +9,11 @@ group:
 
 # Schema 驱动与字段体系
 
-Antd-MS 围绕 **「一份字段契约，三端同源渲染」** 与 **「状态与行为下沉至容器」** 两条核心原则设计，帮助团队彻底告别中后台页面中重复的表单项、单元格格式化与分页状态样板代码。
+Antd Neo 围绕 **「一份字段契约，三端同源渲染」** 与 **「状态与行为下沉至容器」** 两条核心原则设计，帮助团队彻底告别中后台页面中重复的表单项、单元格格式化与分页状态样板代码。
 
 ## 1. 统一的 `columns` 字段契约
 
-在 Antd-MS 中，业务实体的每个字段通过统一的 `Column` 对象描述：
+在 Antd Neo 中，业务实体的每个字段通过统一的 `Column` 对象描述：
 
 ```tsx | pure
 const columns = [
@@ -49,19 +49,19 @@ const columns = [
 
 ### 三端自动映射规则
 
-同一份 `columns` 传入不同业务容器时，底层由 [`MsField`](/components/ms-field) 自动切换 `mode`（`'read'` / `'edit'`）：
+同一份 `columns` 传入不同业务容器时，底层由 [`NeoField`](/components/ms-field) 自动切换 `mode`（`'read'` / `'edit'`）：
 
 | 容器组件 | 渲染模式 | 自动生成的界面能力 |
 | --- | --- | --- |
-| [`MsTable`](/components/ms-table) | 顶部 `edit` + 表格 `read` | 自动生成筛选查询表单、表格列展示、状态圆点、一键复制与省略提示 |
-| [`MsForm`](/components/ms-form) | `edit` | 自动渲染对应输入控件、校验规则、表单栅格与字段联动 |
-| [`MsDescriptions`](/components/ms-descriptions) | `read`（支持切换 `edit`） | 自动分组呈现详情字段，开启编辑配置后可直接在详情页行内修改 |
+| [`NeoTable`](/components/ms-table) | 顶部 `edit` + 表格 `read` | 自动生成筛选查询表单、表格列展示、状态圆点、一键复制与省略提示 |
+| [`NeoForm`](/components/ms-form) | `edit` | 自动渲染对应输入控件、校验规则、表单栅格与字段联动 |
+| [`NeoDescriptions`](/components/ms-descriptions) | `read`（支持切换 `edit`） | 自动分组呈现详情字段，开启编辑配置后可直接在详情页行内修改 |
 
 当某个字段仅在特定视图展示时，可通过声明式开关精确控制：`hideInSearch`、`hideInTable`、`hideInForm`、`hideInDescriptions`。
 
 ## 2. 28 种内置强语义字段原语
 
-相比手写 `Input` + 正则校验 + 自定义格式化，Antd-MS 内置了 28 种高频中台字段原语，按业务语义分为 5 大类：
+相比手写 `Input` + 正则校验 + 自定义格式化，Antd Neo 内置了 28 种高频中台字段原语，按业务语义分为 5 大类：
 
 | 分类 | 代表 `valueType` | 典型中台场景 |
 | --- | --- | --- |
@@ -75,10 +75,10 @@ const columns = [
 
 ## 3. 异步状态托管（`request` 协议）
 
-中后台列表页最繁琐的逻辑往往是重复维护 `dataSource`、`loading`、`current`、`pageSize`、`sorter` 与搜索参数同步。[`MsTable`](/components/ms-table) 与下拉类字段（如 `MsSelect`、`MsCascader`）统一抽象了 `request` 协议：
+中后台列表页最繁琐的逻辑往往是重复维护 `dataSource`、`loading`、`current`、`pageSize`、`sorter` 与搜索参数同步。[`NeoTable`](/components/ms-table) 与下拉类字段（如 `MsSelect`、`MsCascader`）统一抽象了 `request` 协议：
 
 ```tsx | pure
-<MsTable
+<NeoTable
   rowKey="id"
   columns={columns}
   request={async (params) => {
@@ -101,4 +101,4 @@ const columns = [
 
 预设覆盖 80% 的高频中台场景，遇到特殊业务字段时无需抛弃框架，可通过以下方式平滑扩展：
 - **单列定制**：在单条 `column` 中传入 `render`（只读态）或 `renderFormItem`（编辑态）；
-- **全局复用**：通过 [`MsField`](/components/ms-field) 扩展机制注册自定义 `valueType`，全站表格与表单均可直接复用。
+- **全局复用**：通过 [`NeoField`](/components/ms-field) 扩展机制注册自定义 `valueType`，全站表格与表单均可直接复用。
