@@ -51,6 +51,7 @@
     "start": "NODE_OPTIONS=--max-old-space-size=8192 dumi dev",
     "build": "father build",
     "build:docs": "NODE_OPTIONS=--max-old-space-size=8192 dumi build",
+    "version-packages": "changeset version && tsx ./scripts/inject-changelog-header.ts",
     "commit": "cz",
     "llms": "tsx ./scripts/llms.ts",
     "prepare": "husky",

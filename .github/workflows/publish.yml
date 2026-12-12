@@ -3,8 +3,6 @@ name: publish
 # 单一 workflow 覆盖 stable + canary 两条发布流。
 # 见 ADR-0009 D7 + ADR-0010（NPM_TOKEN 过渡方案）。
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
   pull_request:
     types: [labeled]
@@ -15,10 +13,10 @@ permissions:
 
 jobs:
   # ──────────────────────────────────────────────
-  # stable：main 合入时跑 changesets canonical 流
+  # stable：手动触发（workflow_dispatch）时跑 changesets 发布流，避免未配置 npm 发布前每次合入 main 误报红
   # ──────────────────────────────────────────────
   stable:
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     environment: release # GitHub 部署保护（可选配 required reviewers）
     concurrency:
@@ -47,10 +45,9 @@ jobs:
       - name: 预检 CHANGELOG 头块
         run: pnpm tsx ./scripts/inject-changelog-header.ts --check
 
-      # 预构建剩余 workspace 包（洋葱：icons → request-ms → schema-render → antd-ms）。
+      # 预构建剩余 workspace 包（洋葱：icons → request-ms → schema-render → antd-neo）。
       # changeset publish 本身不跑 build，只保证发布拓扑顺序（依赖先发）。
       # 见 ADR-0009 D2（构建顺序 vs 发布顺序）。
-      # Phase A0 已移除 ms-flow / ms-gantt；request-ms 已废弃但仍参与 2.x 构建直至 3.0 移除。
       - name: ms-icons 幂等守卫
         run: |
           pnpm --filter @jaytam/icons icons
@@ -60,10 +57,8 @@ jobs:
             exit 1
           fi
 
-      # 叶子包 + antd-ms（icons / request-ms / schema-render / antd-ms）
-      # 注意：@jaytam/antd-ms 是根 package，不在 pnpm-workspace.yaml 的 packages/* 里，
-      # --filter 匹配不到，必须用 pnpm build 直接在根目录跑。
-      - name: 构建（叶子包 + antd-ms）
+      # 叶子包 + antd-neo
+      - name: 构建（叶子包 + antd-neo）
         run: |
           pnpm --filter @jaytam/icons --filter @jaytam/request-ms --filter @jaytam/schema-render build
           pnpm build
@@ -72,9 +67,8 @@ jobs:
         id: changesets
         uses: changesets/action@v1
         with:
-          # version 步骤：跑 changeset version 后立即把 dumi frontmatter 头重提到顶
-          # （changeset version 会把新条目插到顶，挤走 frontmatter，见 inject 脚本注释）。
-          version: pnpm changeset version && pnpm tsx ./scripts/inject-changelog-header.ts
+          # 通过单条 pnpm script 执行 changeset version + 头块置顶，避免 changesets/action 直接拆分 && 参数
+          version: pnpm run version-packages
           publish: pnpm changeset publish
           commit: 'chore(release): version packages'
           title: Version Packages
